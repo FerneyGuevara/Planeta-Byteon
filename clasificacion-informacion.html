@@ -1648,19 +1648,11 @@
     }
 
     .report-org {
-      font-size: 8pt;
+      font-size: 14pt;
       font-weight: 800;
       letter-spacing: .5px;
       color: #14213D;
       text-transform: uppercase;
-    }
-
-    .report-center {
-      font-size: 13pt;
-      font-weight: 900;
-      color: #14213D;
-      margin: 2px 0;
-      line-height: 1.15;
     }
 
     .report-competencia {
@@ -1957,45 +1949,6 @@
       color: #991B1B !important;
     }
 
-    .report-signatures {
-      margin-top: 14px;
-      page-break-inside: avoid;
-      break-inside: avoid;
-    }
-
-    .report-obs {
-      font-size: 8pt;
-      margin-bottom: 12px;
-    }
-
-    .obs-lines {
-      border-bottom: 1px dashed #999;
-      height: 16px;
-      margin-top: 4px;
-    }
-
-    .sig-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-top: 16px;
-    }
-
-    .sig-box {
-      text-align: center;
-    }
-
-    .sig-line {
-      border-bottom: 1px solid #333;
-      margin-bottom: 4px;
-    }
-
-    .sig-label {
-      font-size: 8pt;
-      font-weight: 700;
-      color: #14213D;
-    }
-
     /* ---------- Mapa mental ---------- */
     .mapamental-header {
       display: flex;
@@ -2199,14 +2152,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="caracteristicas">Características</button>
         <button data-section="clasificacion">Clasificación</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="presencial">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2238,90 +2190,46 @@
           <div class="quick-links">
             <button data-goto="lucia">🤖 LucIA — tu guía de Inteligencia Artificial</button>
             <button data-goto="principal">📖 Material Principal — Información y clasificarla (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 3 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — 5 documentos de referencia</button>
             <button data-goto="caracteristicas">🧬 Características — validez, vigencia, importancia,
               significado</button>
             <button data-goto="clasificacion">🗂️ Clasificación — formato, confidencialidad, flujo y normativa</button>
             <button data-goto="evaluador">🧭 Evaluador — cuestionario mixto de conocimientos</button>
-            <button data-goto="juego">🎮 Juego — clasifica 12 ejemplos por nivel de confidencialidad</button>
+            <button data-goto="juego">🎮 Juego — clasifica 8 ejemplos por nivel de confidencialidad</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="presencial">✋ Actividad presencial — el semáforo de clasificación</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental — esquema conceptual completo</button>
             <button data-goto="aduana">🛃 Aduana — Control y verificación de aprendizajes</button>
           </div>
         </div>
       </div>
 
-      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
-      <div class="intro-docs-grid">
-        <!-- CUADRO IZQUIERDO: Información y Clasificación Investigación Byteon -->
-        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
-          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
-            <div class="material-icon">📄</div>
-            <div class="material-body" style="flex:1;">
-              <span class="tag">DOCUMENTO / INVESTIGACIÓN HTML</span>
-              <a href="Informacion_y_Clasificacion_Investigacion_Byteon.html" target="_blank"
-                style="text-decoration:none; color:inherit;">
-                <h3 style="margin: 2px 0 6px;">Información y Clasificación — Investigación Byteon</h3>
-              </a>
-              <p style="margin-bottom: 0;">Investigación completa sobre la información en Talento Humano: atributos
-                esenciales (validez, vigencia, importancia, significado), pirámide de datos a sabiduría y marco
-                normativo.</p>
-            </div>
+      <!-- MAPA MENTAL -->
+      <div style="margin-top:26px;">
+<div class="mapamental-header">
+          <div>
+            <span class="tag">ESQUEMA CONCEPTUAL</span>
+            <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Tratamiento y Clasificación de la Información</h2>
+            <p style="color:var(--ink-soft);margin-bottom:0;">Estructura visual de las características, formatos,
+              niveles de confidencialidad, flujo y normativa vistos en esta misión.</p>
           </div>
-          <div class="doc-card-actions">
-            <a href="Informacion_y_Clasificacion_Investigacion_Byteon.html" target="_blank"
-              class="doc-btn doc-btn-open">
-              ⤴ Abrir en pestaña nueva
-            </a>
-            <a href="Informacion_y_Clasificacion_Investigacion_Byteon.html"
-              download="Informacion_y_Clasificacion_Investigacion_Byteon.html" class="doc-btn doc-btn-dl">
-              ⬇ Descargar HTML
-            </a>
-            <button type="button"
-              onclick="printDocFrame('previewInvestigacion', 'Informacion_y_Clasificacion_Investigacion_Byteon.html')"
-              class="doc-btn doc-btn-print">
-              🖨️ Imprimir
-            </button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="previewInvestigacion" class="doc-preview-frame"
-              src="Informacion_y_Clasificacion_Investigacion_Byteon.html"
-              title="Previsualización de Información y Clasificación Investigación Byteon"></iframe>
+          <div class="mapamental-actions">
+            <button type="button" class="mapa-btn-dl" id="downloadSvgBtn">⬇ Descargar mapa mental (SVG)</button>
           </div>
         </div>
-
-        <!-- CUADRO DERECHO: Byteon Data Classification Protocol (Presentación PDF) -->
-        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--coral);">
-          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
-            <div class="material-icon">📊</div>
-            <div class="material-body" style="flex:1;">
-              <span class="tag">PRESENTACIÓN EN PDF</span>
-              <a href="Byteon_Data_Classification_Protocol.pdf" target="_blank"
-                style="text-decoration:none; color:inherit;">
-                <h3 style="margin: 2px 0 6px;">Byteon Data Classification Protocol</h3>
-              </a>
-              <p style="margin-bottom: 0;">Presentación ejecutiva del protocolo de clasificación de datos corporativos:
-                niveles de acceso, confidencialidad, controles de seguridad y tratamiento institucional.</p>
+  
+        <div class="mapamental-card">
+          <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar">
+            <div id="mindmapSvgWrap"></div>
+            <div class="mapa-zoom-overlay">🔍 <span>Clic para ampliar</span></div>
+          </div>
+          <div class="mapamental-footer">
+            <div class="mapa-badges">
+              <span class="mapa-badge b-publica">Pública</span>
+              <span class="mapa-badge b-privada">Privada</span>
+              <span class="mapa-badge b-confidencial">Confidencial</span>
+              <span class="mapa-badge b-personal">Personal</span>
             </div>
-          </div>
-          <div class="doc-card-actions">
-            <a href="Byteon_Data_Classification_Protocol.pdf" target="_blank" class="doc-btn doc-btn-open">
-              ⤴ Abrir en pestaña nueva
-            </a>
-            <a href="Byteon_Data_Classification_Protocol.pdf" download="Byteon_Data_Classification_Protocol.pdf"
-              class="doc-btn doc-btn-dl">
-              ⬇ Descargar PDF
-            </a>
-            <button type="button" onclick="printDocFrame('previewProtocolo', 'Byteon_Data_Classification_Protocol.pdf')"
-              class="doc-btn doc-btn-print">
-              🖨️ Imprimir
-            </button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="previewProtocolo" class="doc-preview-frame"
-              src="Byteon_Data_Classification_Protocol.pdf#toolbar=1&navpanes=0"
-              title="Previsualización de Byteon Data Classification Protocol"></iframe>
+            <span class="mapa-note">Diagrama generado a partir del contenido de la misión.</span>
           </div>
         </div>
       </div>
@@ -2413,7 +2321,7 @@
 
     <!-- MATERIAL DE APOYO -->
     <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
       <div
         style="max-width:290px;margin:12px 0 14px;border-radius:8px;overflow:hidden;box-shadow:0 3px 12px rgba(20,33,61,.1);">
         <img src="tratamiento3.png" alt="Material de apoyo y lecturas complementarias"
@@ -2421,6 +2329,80 @@
       </div>
       <p style="color:var(--ink-soft);margin-bottom:14px;">Documentos de referencia sobre las cualidades de la buena
         información y sobre el marco normativo colombiano de clasificación y protección de datos.</p>
+
+      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
+      <div class="intro-docs-grid">
+        <!-- CUADRO IZQUIERDO: Información y Clasificación Investigación Byteon -->
+        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
+          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
+            <div class="material-icon">📄</div>
+            <div class="material-body" style="flex:1;">
+              <span class="tag">DOCUMENTO / INVESTIGACIÓN HTML</span>
+              <a href="Informacion_y_Clasificacion_Investigacion_Byteon.html" target="_blank"
+                style="text-decoration:none; color:inherit;">
+                <h3 style="margin: 2px 0 6px;">Información y Clasificación — Investigación Byteon</h3>
+              </a>
+              <p style="margin-bottom: 0;">Investigación completa sobre la información en Talento Humano: atributos
+                esenciales (validez, vigencia, importancia, significado), pirámide de datos a sabiduría y marco
+                normativo.</p>
+            </div>
+          </div>
+          <div class="doc-card-actions">
+            <a href="Informacion_y_Clasificacion_Investigacion_Byteon.html" target="_blank"
+              class="doc-btn doc-btn-open">
+              ⤴ Abrir en pestaña nueva
+            </a>
+            <a href="Informacion_y_Clasificacion_Investigacion_Byteon.html"
+              download="Informacion_y_Clasificacion_Investigacion_Byteon.html" class="doc-btn doc-btn-dl">
+              ⬇ Descargar HTML
+            </a>
+            <button type="button"
+              onclick="printDocFrame('previewInvestigacion', 'Informacion_y_Clasificacion_Investigacion_Byteon.html')"
+              class="doc-btn doc-btn-print">
+              🖨️ Imprimir
+            </button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="previewInvestigacion" class="doc-preview-frame"
+              src="Informacion_y_Clasificacion_Investigacion_Byteon.html"
+              title="Previsualización de Información y Clasificación Investigación Byteon"></iframe>
+          </div>
+        </div>
+
+        <!-- CUADRO DERECHO: Byteon Data Classification Protocol (Presentación PDF) -->
+        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--coral);">
+          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
+            <div class="material-icon">📊</div>
+            <div class="material-body" style="flex:1;">
+              <span class="tag">PRESENTACIÓN EN PDF</span>
+              <a href="Byteon_Data_Classification_Protocol.pdf" target="_blank"
+                style="text-decoration:none; color:inherit;">
+                <h3 style="margin: 2px 0 6px;">Byteon Data Classification Protocol</h3>
+              </a>
+              <p style="margin-bottom: 0;">Presentación ejecutiva del protocolo de clasificación de datos corporativos:
+                niveles de acceso, confidencialidad, controles de seguridad y tratamiento institucional.</p>
+            </div>
+          </div>
+          <div class="doc-card-actions">
+            <a href="Byteon_Data_Classification_Protocol.pdf" target="_blank" class="doc-btn doc-btn-open">
+              ⤴ Abrir en pestaña nueva
+            </a>
+            <a href="Byteon_Data_Classification_Protocol.pdf" download="Byteon_Data_Classification_Protocol.pdf"
+              class="doc-btn doc-btn-dl">
+              ⬇ Descargar PDF
+            </a>
+            <button type="button" onclick="printDocFrame('previewProtocolo', 'Byteon_Data_Classification_Protocol.pdf')"
+              class="doc-btn doc-btn-print">
+              🖨️ Imprimir
+            </button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="previewProtocolo" class="doc-preview-frame"
+              src="Byteon_Data_Classification_Protocol.pdf#toolbar=1&navpanes=0"
+              title="Previsualización de Byteon Data Classification Protocol"></iframe>
+          </div>
+        </div>
+      </div>
 
       <div class="material-grid">
         <a href="Reporte de Clasificación de Información.pdf" target="_blank" class="material-card">
@@ -2735,7 +2717,7 @@
 
       <div class="game-wrap">
         <div class="game-progress">
-          <span id="gameProgressText">Pregunta 1 de 12</span>
+          <span id="gameProgressText">Pregunta 1 de 8</span>
           <span id="gameScoreText">Aciertos: 0</span>
         </div>
         <div class="game-bar">
@@ -2756,7 +2738,7 @@
 
         <div class="game-end" id="gameEnd" style="display:none;">
           <p style="color:var(--ink-soft);margin-bottom:6px;">Resultado final</p>
-          <div class="score"><span id="gameFinalScore">0</span>/12</div>
+          <div class="score"><span id="gameFinalScore">0</span>/8</div>
           <p id="gameFinalMsg" style="margin-top:10px;"></p>
           <button class="primary" id="gameReplayBtn">Jugar de nuevo</button>
         </div>
@@ -2908,37 +2890,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Tratamiento y Clasificación de la Información</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">Estructura visual de las características, formatos,
-            niveles de confidencialidad, flujo y normativa vistos en esta misión.</p>
-        </div>
-        <div class="mapamental-actions">
-          <button type="button" class="mapa-btn-dl" id="downloadSvgBtn">⬇ Descargar mapa mental (SVG)</button>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar">
-          <div id="mindmapSvgWrap"></div>
-          <div class="mapa-zoom-overlay">🔍 <span>Clic para ampliar</span></div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-publica">Pública</span>
-            <span class="mapa-badge b-privada">Privada</span>
-            <span class="mapa-badge b-confidencial">Confidencial</span>
-            <span class="mapa-badge b-personal">Personal</span>
-          </div>
-          <span class="mapa-note">Diagrama generado a partir del contenido de la misión.</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA -->
     <section data-section="aduana">
       <div class="aduana-wrapper aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -2980,8 +2931,7 @@
     <div class="report-header">
       <div class="report-header-top">
         <div>
-          <div class="report-org">Servicio Nacional de Aprendizaje SENA • Regional Distrito Capital</div>
-          <div class="report-center">Centro de Gestión Administrativa</div>
+          <div class="report-org">Servicio Nacional de Aprendizaje</div>
           <div class="report-competencia"><strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORMÁTICAS
             Y DIGITALES DE ACUERDO CON PROTOCOLOS Y MANUALES TÉCNICOS</div>
         </div>
@@ -3016,10 +2966,10 @@
         <div class="report-field"><span class="label">Ficha:</span><span class="reg-val" id="repFicha"></span></div>
         <div class="report-field"><span class="label">Programa:</span><span class="reg-val">Programa Técnico en Talento
             Humano</span></div>
-        <div class="report-field"><span class="label">Centro de formación:</span><span class="reg-val">Centro de Gestión
-            Administrativa</span></div>
-        <div class="report-field"><span class="label">Regional:</span><span class="reg-val">Regional Distrito
-            Capital</span></div>
+        <div class="report-field"><span class="label">Centro de formación:</span><span class="reg-val"
+            id="repCentro"></span></div>
+        <div class="report-field"><span class="label">Regional:</span><span class="reg-val"
+            id="repRegional"></span></div>
         <div class="report-field"><span class="label">Fecha y hora de emisión:</span><span class="reg-val"
             id="repFecha"></span></div>
         <div class="report-field"><span class="label">Instructor / Evaluador:</span><span class="reg-val"
@@ -3107,23 +3057,6 @@
       <tbody id="repGameTableBody"></tbody>
     </table>
 
-    <div class="report-signatures">
-      <div class="report-obs">
-        <strong>Observaciones y recomendaciones del instructor / evaluador:</strong>
-        <div class="obs-lines"></div>
-        <div class="obs-lines"></div>
-      </div>
-      <div class="sig-grid">
-        <div class="sig-box">
-          <div class="sig-line">&nbsp;</div>
-          <div class="sig-label">Firma del aprendiz</div>
-        </div>
-        <div class="sig-box">
-          <div class="sig-line">&nbsp;</div>
-          <div class="sig-label">Firma del instructor / evaluador</div>
-        </div>
-      </div>
-    </div>
   </div>
 
   <!-- Modal Lightbox para el Mapa Mental -->
@@ -3143,6 +3076,18 @@
       { text: "La escala salarial interna de la corporación.", type: "privada", explain: "Pertenece a la empresa y su fuga daría ventaja a la competencia: información privada/interna." },
       { text: "Investigaciones en curso sobre acoso laboral entre Neógenos.", type: "confidencial", explain: "Su divulgación puede causar demandas y daños reputacionales: información confidencial (Nivel 3)." },
       { text: "El número de identificación y la huella dactilar de un Neógeno empleado.", type: "personal", explain: "Identifica directamente a un individuo: dato personal (PII), protegido por ley." },
+      { text: "Estrategias de despidos masivos aún no anunciadas.", type: "confidencial", explain: "Alta sensibilidad, limitada a la alta dirección: información confidencial." },
+      { text: "La dirección de residencia y la información bancaria de un empleado.", type: "personal", explain: "Identifica y afecta directamente a una persona: dato personal (PII)." },
+      { text: "La declaración de misión y visión publicada en el sitio web corporativo.", type: "publica", explain: "De libre acceso para cualquier entidad: información pública." },
+      { text: "Los manuales de procesos de la empresa.", type: "privada", explain: "Accesibles solo para colaboradores autorizados: información privada/interna." }
+    ];
+
+    // Banco extendido para la actividad presencial (16 tarjetas)
+    const PRESENCIAL_ITEMS = [
+      { text: "Las ofertas de empleo publicadas en los portales de trabajo de Byteon.", type: "publica", explain: "Es de libre acceso y su divulgación mejora la imagen corporativa: información pública (Nivel 0)." },
+      { text: "La escala salarial interna de la corporación.", type: "privada", explain: "Pertenece a la empresa y su fuga daría ventaja a la competencia: información privada/interna." },
+      { text: "Investigaciones en curso sobre acoso laboral entre Neógenos.", type: "confidencial", explain: "Su divulgación puede causar demandas y daños reputacionales: información confidencial (Nivel 3)." },
+      { text: "El número de identificación y la huella dactilar de un Neógeno empleado.", type: "personal", explain: "Identifica directamente a un individuo: dato personal (PII), protegido por ley." },
       { text: "El reporte anual de sostenibilidad y diversidad de la empresa.", type: "publica", explain: "Se publica intencionalmente para mejorar la imagen corporativa: información pública." },
       { text: "El presupuesto anual para capacitaciones del departamento de RR.HH.", type: "privada", explain: "Solo lo conocen colaboradores autorizados: información privada/interna." },
       { text: "Estrategias de despidos masivos aún no anunciadas.", type: "confidencial", explain: "Alta sensibilidad, limitada a la alta dirección: información confidencial." },
@@ -3151,10 +3096,7 @@
       { text: "Los manuales internos de procesos de selección de personal.", type: "privada", explain: "Accesibles solo para colaboradores autorizados: información privada/interna." },
       { text: "El historial de mantenimiento médico y psicológico de un Neógeno.", type: "confidencial", explain: "Historial médico/psicológico: altamente sensible, información confidencial." },
       { text: "El correo electrónico y número de celular de una persona que solicita información.", type: "personal", explain: "Identifica indirectamente a una persona: dato personal (PII)." }
-    ];
-
-    // Banco extendido para la actividad presencial (16 tarjetas)
-    const PRESENCIAL_ITEMS = ITEMS.concat([
+    ].concat([
       { text: "Los resultados financieros trimestrales, aún no publicados a los accionistas.", type: "confidencial" },
       { text: "El código de vestuario y las políticas generales publicadas en la intranet abierta a visitantes.", type: "publica" },
       { text: "El número de cuenta bancaria y la dirección de residencia registrados en la base de datos de nómina.", type: "personal" },
@@ -3167,17 +3109,17 @@
       caracteristicas: {
         title: "Características de la Información",
         items: [
-          { id: "c1", type: "tf", prompt: "La validez de la información depende de que provenga de fuentes verificadas y libres de sesgos.", correct: true, explain: "Correcto: la validez es el grado de exactitud y confiabilidad de un dato." },
-          { id: "c2", type: "single", prompt: "Un certificado de calibración de maquinaria que venció hace 6 meses ha perdido principalmente su...", options: ["Validez", "Vigencia", "Importancia", "Significado"], correct: 1, explain: "Vigencia: es el tiempo de vida útil del dato; uno vencido ya no es aplicable." },
+          { id: "c1", type: "tf", prompt: "La validez de la información depende de que provenga de fuentes verificadas y libres de sesgos.", correct: true, explain: "Correcto: la validez es el grado de certeza y objetividad de un dato." },
+          { id: "c2", type: "single", prompt: "Un certificado de calibración que expiró hace 6 meses ha perdido principalmente su...", options: ["Validez", "Vigencia", "Importancia", "Significado"], correct: 1, explain: "Vigencia: es el tiempo de vida útil del dato; uno vencido ya no es aplicable." },
           { id: "c3", type: "select", prompt: 'El dato "la tasa de rotación es del 15%" solo adquiere ____ cuando se compara con el promedio del sector.', options: ["Vigencia", "Significado", "Importancia", "Validez"], correct: 1, explain: "Significado: un dato aislado no dice nada; requiere interpretación en contexto." },
           { id: "c4", type: "single", prompt: "Que las horas extra sean cruciales para Nómina pero irrelevantes para Selección de Personal demuestra que la importancia de un dato...", options: ["Es fija y no cambia", "Depende solo de su vigencia", "Varía según el usuario y el propósito", "Depende del formato del archivo"], correct: 2, explain: "La importancia varía según quién use el dato y para qué lo necesite." },
-          { id: "c5", type: "select", prompt: "Complete: la ____ es el grado de certeza y objetividad de un dato; refleja qué tan fiable es su fuente.", options: ["Validez", "Vigencia", "Importancia", "Significado"], correct: 0, explain: "La validez se refiere a la exactitud y confiabilidad de la información." },
+          { id: "c5", type: "select", prompt: "Complete: la ____ es el grado de certeza y objetividad de un dato; refleja qué tan fiable es su fuente.", options: ["Validez", "Vigencia", "Importancia", "Significado"], correct: 0, explain: "La validez es el grado de certeza y objetividad de un dato." },
           { id: "c6", type: "tf", prompt: 'Según los criterios de buena información, un informe puede volverse "papel mojado" si llega con retraso, aunque sus datos sean exactos.', correct: true, explain: "Correcto: la puntualidad importa tanto como la exactitud." },
           { id: "c7", type: "single", prompt: "Cuando un informe incluye demasiados datos innecesarios, la característica más afectada es la...", options: ["Relevancia", "Confianza en la fuente", "Puntualidad", "Comprensión"], correct: 0, explain: "La relevancia exige incluir solo los datos que reducen la incertidumbre, no acumular de más." },
           {
             id: "match", type: "match", prompt: "Relaciona cada característica con el ejemplo que mejor la ilustra.", pairs: [
-              { term: "Validez", def: "Prueba técnica de código en un entorno controlado y verificado" },
-              { term: "Vigencia", def: "Licencia de maquinaria pesada que expiró hace 6 meses" },
+              { term: "Validez", def: "Prueba técnica de código en un entorno controlado" },
+              { term: "Vigencia", def: "Licencia de operación que expiró hace 6 meses" },
               { term: "Importancia", def: "Horas extra: decisivas para Nómina, irrelevantes para Selección" },
               { term: "Significado", def: "Tasa de rotación del 15% comparada con el promedio del sector" }
             ]
@@ -3190,8 +3132,8 @@
           { id: "l1", type: "single", prompt: "El expediente electrónico de un colaborador, guardado en la nube corporativa, corresponde a información...", options: ["Física", "Digital", "Reservada", "Terciaria"], correct: 1, explain: "Es digital: se gestiona en medios electrónicos (servidores, nube, bases de datos)." },
           { id: "l2", type: "tf", prompt: "Un contrato laboral firmado con tinta y archivado en una carpeta de oficina es un ejemplo de información física.", correct: true, explain: "Correcto: documentos impresos y expedientes tangibles son información física." },
           { id: "l3", type: "select", prompt: "Según la Ley 1712 de 2014, la información que puede negarse por afectar la intimidad, la salud o los secretos comerciales se denomina información pública ____.", options: ["Reservada", "Clasificada", "Abierta", "General"], correct: 1, explain: "Información Pública Clasificada: protege derechos particulares como intimidad, salud o secretos comerciales." },
-          { id: "l4", type: "single", prompt: "El plan nacional de inteligencia y los documentos de contrainteligencia son ejemplos de información pública...", options: ["Clasificada", "Reservada", "Semiprivada", "Privada"], correct: 1, explain: "Información Pública Reservada: se exceptúa de acceso ciudadano por proteger intereses públicos." },
-          { id: "l5", type: "select", prompt: "Complete: los datos que revelan origen étnico, orientación política, convicciones religiosas, salud o vida sexual se llaman datos ____.", options: ["Sensibles", "Personales", "Semiprivados", "Públicos"], correct: 0, explain: "Los datos sensibles afectan la intimidad y su uso indebido puede generar discriminación." },
+          { id: "l4", type: "single", prompt: "El plan nacional de inteligencia es un ejemplo de información pública...", options: ["Clasificada", "Reservada", "Semiprivada", "Privada"], correct: 1, explain: "Información Pública Reservada: acceso negado por proteger bienes o intereses públicos (Ley 1712, art. 19)." },
+          { id: "l5", type: "select", prompt: "Complete: los datos que revelan origen étnico, orientación política, salud o vida sexual se llaman datos ____.", options: ["Sensibles", "Personales", "Semiprivados", "Públicos"], correct: 0, explain: "Los datos sensibles afectan la intimidad y su uso indebido puede generar discriminación." },
           { id: "l6", type: "tf", prompt: "Los datos personales de niños, niñas y adolescentes pueden tratarse sin ninguna restricción especial, igual que los de un adulto.", correct: false, explain: "Falso: tienen protección constitucional reforzada; su tratamiento queda proscrito salvo datos públicos." },
           { id: "l7", type: "single", prompt: "La escala salarial interna y los manuales de procesos, accesibles solo para colaboradores autorizados, se clasifican como información...", options: ["Pública", "Privada o interna", "Personal (PII)", "Externa"], correct: 1, explain: "Es privada/interna: pertenece a la empresa y su fuga podría afectarla." },
           {
@@ -3199,7 +3141,7 @@
               { term: "Información Pública", def: "Oferta de empleo publicada en un portal de trabajo" },
               { term: "Información Confidencial", def: "Investigación en curso sobre acoso laboral" },
               { term: "Dato Personal (PII)", def: "Número de identificación y huella dactilar de un empleado" },
-              { term: "Información Externa", def: "Estudio de salarios de la competencia (benchmarking)" }
+              { term: "Información Externa", def: "Estudio de salarios de la competencia" }
             ]
           }
         ]
@@ -3604,6 +3546,28 @@
       }
     }
 
+    // ---------- Registro del aprendiz (capturado en index.html) ----------
+    const INDEX_REG_KEY = 'sena_registro_aprendiz';
+    function loadIndexRegistro() {
+      try {
+        const match = location.hash.match(/^#registro=(.+)$/);
+        if (match) {
+          const registro = JSON.parse(decodeURIComponent(match[1]));
+          if (registro && registro.nombre) {
+            try { localStorage.setItem(INDEX_REG_KEY, JSON.stringify(registro)); } catch (e) { }
+            try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
+            return registro;
+          }
+        }
+      } catch (e) { }
+      try {
+        const raw = localStorage.getItem(INDEX_REG_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) { }
+      return null;
+    }
+    let INDEX_REGISTRO = loadIndexRegistro();
+
     // ---------- Registro del aprendiz (persistido en localStorage) ----------
     const REG_KEY = 'ci_registro_aprendiz_v1';
     function loadRegistro() {
@@ -3778,7 +3742,7 @@
         '<div class="stat-card"><div class="stat-value">' + evalHistory.length + '</div><div class="stat-label">Evaluaciones</div></div>' +
         '<div class="stat-card"><div class="stat-value">' + (avgConfiabilidad !== null ? avgConfiabilidad + '%' : '-') + '</div><div class="stat-label">Dominio promedio</div></div>' +
         '<div class="stat-card"><div class="stat-value">' + gameHistory.length + '</div><div class="stat-label">Partidas jugadas</div></div>' +
-        '<div class="stat-card"><div class="stat-value">' + (avgGameScore !== null ? avgGameScore.toFixed(1) + '/12' : '-') + '</div><div class="stat-label">Aciertos promedio</div></div>' +
+        '<div class="stat-card"><div class="stat-value">' + (avgGameScore !== null ? avgGameScore.toFixed(1) + '/8' : '-') + '</div><div class="stat-label">Aciertos promedio</div></div>' +
         '<div class="stat-card"><div class="stat-value">' + (accuracyPct !== null ? accuracyPct + '%' : '-') + '</div><div class="stat-label">Precisión global</div></div>';
 
       renderBarChart('chartGameBar', gameHistory.map((_, i) => 'P' + (i + 1)), [{ name: 'Aciertos', color: '#1F7A6C', data: gameHistory.map(g => g.score) }], ITEMS.length);
@@ -3808,7 +3772,7 @@
       if (gameHistory.length === 0) analysisGame.textContent = 'Aún no has jugado ninguna partida de "Clasifica la información".';
       else {
         const worstType = Object.entries(typeStats).sort((a, b) => (b[1].wrong || 0) - (a[1].wrong || 0))[0];
-        analysisGame.textContent = 'Has jugado ' + gameHistory.length + ' partida(s), con un promedio de ' + avgGameScore.toFixed(1) + '/12 aciertos. ' +
+        analysisGame.textContent = 'Has jugado ' + gameHistory.length + ' partida(s), con un promedio de ' + avgGameScore.toFixed(1) + '/8 aciertos. ' +
           (worstType[1].wrong > 0 ? 'La categoría con más errores es "' + ZONE_LABEL[worstType[0]] + '" (' + worstType[1].wrong + ' error(es)); repásala en la pestaña Clasificación.' : 'No se registran errores por categoría: muy buen desempeño.');
       }
 
@@ -3845,10 +3809,13 @@
 
     function populatePrintReport() {
       const reg = saveRegistro();
-      document.getElementById('repNombre').textContent = reg.nombre || '________________________';
-      document.getElementById('repDocumento').textContent = reg.documento || '____________';
-      document.getElementById('repFicha').textContent = reg.ficha || '____________';
-      document.getElementById('repInstructor').textContent = reg.instructor || '____________';
+      INDEX_REGISTRO = loadIndexRegistro() || INDEX_REGISTRO || {};
+      document.getElementById('repNombre').textContent = INDEX_REGISTRO.nombre || reg.nombre || '________________________';
+      document.getElementById('repDocumento').textContent = INDEX_REGISTRO.documento || reg.documento || '____________';
+      document.getElementById('repFicha').textContent = INDEX_REGISTRO.ficha || reg.ficha || '____________';
+      document.getElementById('repInstructor').textContent = INDEX_REGISTRO.instructor || reg.instructor || '____________';
+      document.getElementById('repCentro').textContent = INDEX_REGISTRO.centro || 'Centro de Gestión Administrativa';
+      document.getElementById('repRegional').textContent = INDEX_REGISTRO.regional || 'Regional Distrito Capital';
       document.getElementById('repFecha').textContent = new Date().toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' }) + ' a las ' + new Date().toLocaleTimeString('es-CO', { hour: 'numeric', minute: '2-digit' });
 
       const evalHistory = DASH.evalHistory, gameHistory = DASH.gameHistory, typeStats = DASH.typeStats;
@@ -3863,7 +3830,7 @@
         '<div class="report-stat-card"><div class="report-stat-value">' + evalHistory.length + '</div><div class="report-stat-label">Evaluaciones</div></div>' +
         '<div class="report-stat-card"><div class="report-stat-value">' + avgConfiabilidad + '%</div><div class="report-stat-label">Dominio promedio</div></div>' +
         '<div class="report-stat-card"><div class="report-stat-value">' + gameHistory.length + '</div><div class="report-stat-label">Partidas jugadas</div></div>' +
-        '<div class="report-stat-card"><div class="report-stat-value">' + avgGameScore.toFixed(1) + '/12</div><div class="report-stat-label">Aciertos promedio</div></div>' +
+        '<div class="report-stat-card"><div class="report-stat-value">' + avgGameScore.toFixed(1) + '/8</div><div class="report-stat-label">Aciertos promedio</div></div>' +
         '<div class="report-stat-card"><div class="report-stat-value">' + accuracyPct + '%</div><div class="report-stat-label">Precisión global</div></div>';
 
       const NEX_MAX = 80000, NEX_EVAL = 40000, NEX_GAME = 40000;
@@ -3904,7 +3871,7 @@
       if (gameHistory.length === 0) repAnalysisGame.textContent = ' Aún no se ha jugado ninguna partida.';
       else {
         const worstType = Object.entries(typeStats).sort((a, b) => (b[1].wrong || 0) - (a[1].wrong || 0))[0];
-        repAnalysisGame.textContent = ' Se jugaron ' + gameHistory.length + ' partida(s), con un promedio de ' + avgGameScore.toFixed(1) + '/12 aciertos (' + Math.round((avgGameScore / ITEMS.length) * 100) + '%). ' +
+        repAnalysisGame.textContent = ' Se jugaron ' + gameHistory.length + ' partida(s), con un promedio de ' + avgGameScore.toFixed(1) + '/8 aciertos (' + Math.round((avgGameScore / ITEMS.length) * 100) + '%). ' +
           (worstType[1].wrong > 0 ? 'La categoría que más se confunde es "' + ZONE_LABEL[worstType[0]] + '", con ' + worstType[1].wrong + ' error(es) registrado(s).' : 'No se registran errores por categoría.');
       }
 

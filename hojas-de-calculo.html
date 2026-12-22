@@ -1346,19 +1346,11 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
         text-transform: uppercase;
-      }
-
-      .report-center {
-        font-size: 13pt;
-        font-weight: 900;
-        color: #14213D;
-        margin: 2px 0;
-        line-height: 1.15;
       }
 
       .report-competencia {
@@ -1615,45 +1607,6 @@
       .badge-low {
         background: #FEE2E2 !important;
         color: #991B1B !important;
-      }
-
-      .report-signatures {
-        margin-top: 14px;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-
-      .report-obs {
-        font-size: 8pt;
-        margin-bottom: 12px;
-      }
-
-      .obs-lines {
-        border-bottom: 1px dashed #999;
-        height: 16px;
-        margin-top: 4px;
-      }
-
-      .sig-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 24px;
-        margin-top: 16px;
-      }
-
-      .sig-box {
-        text-align: center;
-      }
-
-      .sig-line {
-        border-bottom: 1px solid #333;
-        margin-bottom: 4px;
-      }
-
-      .sig-label {
-        font-size: 8pt;
-        font-weight: 700;
-        color: #14213D;
       }
 
       /* Registro del aprendiz */
@@ -2902,7 +2855,7 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Herramientas y clases</button>
         <button data-section="informatica">Funcionalidad</button>
         <button data-section="evaluador">Evaluador</button>
@@ -2910,7 +2863,6 @@
         <button data-section="tallers">Talleres</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2943,89 +2895,75 @@
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial y la estación de hojas de
               cálculo</button>
             <button data-goto="principal">📖 Material Principal — Informe analítico 2024–2026 (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 3 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — 3 documentos de referencia en PDF</button>
             <button data-goto="tipos">🧰 Herramientas y clases — Excel, Sheets, Calc, Numbers, Lotus 1-2-3</button>
             <button data-goto="informatica">💻 Funcionalidad — fórmulas, datos, formato, análisis y calidad</button>
             <button data-goto="evaluador">🧭 Evaluador — mide la calidad de una hoja de cálculo</button>
             <button data-goto="juego">🎮 Juego — 12 preguntas con estilos interactivos distintos</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — versión física del juego</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental - Esquema conceptual y diagrama completo</button>
             <button data-goto="aduana">🛃 Aduana — Control y verificación de aprendizajes</button>
           </div>
         </div>
       </div>
 
-      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
-      <div class="intro-docs-grid">
-        <!-- CUADRO IZQUIERDO: Hoja_de_Calculo_Investigacion_Byteon.html -->
-        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
-          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
-            <div class="material-icon">📄</div>
-            <div class="material-body" style="flex:1;">
-              <span class="tag">DOCUMENTO / INVESTIGACIÓN HTML</span>
-              <a href="Hoja_de_Calculo_Investigacion_Byteon.html" target="_blank"
-                style="text-decoration:none; color:inherit;">
-                <h3 style="margin: 2px 0 6px;">Hoja de Cálculo - Investigación Byteon</h3>
-              </a>
-              <p style="margin-bottom: 0;">Investigación completa sobre la hoja de cálculo en Talento Humano:
-                definición, historia, tipos, características, fórmulas, funciones, clases y buenas prácticas.</p>
-            </div>
-          </div>
-          <div class="doc-card-actions">
-            <a href="Hoja_de_Calculo_Investigacion_Byteon.html" target="_blank" class="doc-btn doc-btn-open">
-              ↗ Abrir en pestaña nueva
-            </a>
-            <a href="Hoja_de_Calculo_Investigacion_Byteon.html" download="Hoja_de_Calculo_Investigacion_Byteon.html"
-              class="doc-btn doc-btn-dl">
-              ⬇ Descargar HTML
-            </a>
-            <button type="button"
-              onclick="printDocFrame('previewInvestigacion', 'Hoja_de_Calculo_Investigacion_Byteon.html')"
-              class="doc-btn doc-btn-print">
-              🖨️ Imprimir
-            </button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="previewInvestigacion" class="doc-preview-frame" src="Hoja_de_Calculo_Investigacion_Byteon.html"
-              title="Previsualización de Hoja de Cálculo - Investigación Byteon"></iframe>
+      <!-- MAPA MENTAL -->
+      <div style="margin-top:28px;">
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Hojas de cálculo</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Estructura visual completa de la definición, características, clases, ejemplos, herramientas, funcionalidad
+            y
+            calidad de las hojas de cálculo, y sus relaciones.
+          </p>
+        </div>
+        <div class="mapamental-actions">
+          <a href="#" data-mm="href" target="_blank" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            Abrir original
+          </a>
+          <a href="#" data-mm="href" download="MAPA-MENTAL-HOJAS-DE-CALCULO.svg" class="mapa-btn-dl"
+            title="Descargar imagen">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar
+          </a>
+        </div>
+      </div>
+      <div class="mapamental-card">
+        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+          <img src="" data-mm="src" alt="Mapa Mental - Hojas de cálculo" class="mapamental-img" id="mapaImg">
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
           </div>
         </div>
-
-        <!-- CUADRO DERECHO: Hojas_de_Cálculo_para_Talento_Humano.pdf -->
-        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--coral);">
-          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
-            <div class="material-icon">📊</div>
-            <div class="material-body" style="flex:1;">
-              <span class="tag">PRESENTACIÓN EN PDF</span>
-              <a href="Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf" target="_blank"
-                style="text-decoration:none; color:inherit;">
-                <h3 style="margin: 2px 0 6px;">Hojas de Cálculo para Talento Humano</h3>
-              </a>
-              <p style="margin-bottom: 0;">Presentación ejecutiva y formativa sobre el manejo de hojas de cálculo
-                aplicado a la gestión del Talento Humano: herramientas, funcionalidad y productividad.</p>
-            </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Conceptos</span>
+            <span class="mapa-badge b-secondary">Herramientas</span>
+            <span class="mapa-badge b-tertiary">Calidad e IA</span>
           </div>
-          <div class="doc-card-actions">
-            <a href="Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf" target="_blank" class="doc-btn doc-btn-open">
-              ↗ Abrir en pestaña nueva
-            </a>
-            <a href="Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf" download="Hojas_de_Cálculo_para_Talento_Humano.pdf"
-              class="doc-btn doc-btn-dl">
-              ⬇ Descargar PDF
-            </a>
-            <button type="button"
-              onclick="printDocFrame('previewPresentacion', 'Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf')"
-              class="doc-btn doc-btn-print">
-              🖨️ Imprimir
-            </button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="previewPresentacion" class="doc-preview-frame"
-              src="Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf#toolbar=1&navpanes=0"
-              title="Previsualización de Hojas de Cálculo para Talento Humano"></iframe>
-          </div>
+          <span class="mapa-note">Imagen: MAPA-MENTAL-HOJAS-DE-CALCULO.SVG</span>
         </div>
+      </div>
       </div>
     </section>
 
@@ -3103,6 +3041,78 @@
             <span class="material-btn">Abrir documento PDF ↗</span>
           </div>
         </a>
+      </div>
+
+      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
+      <div class="intro-docs-grid">
+        <!-- CUADRO IZQUIERDO: Hoja_de_Calculo_Investigacion_Byteon.html -->
+        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
+          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
+            <div class="material-icon">📄</div>
+            <div class="material-body" style="flex:1;">
+              <span class="tag">DOCUMENTO / INVESTIGACIÓN HTML</span>
+              <a href="Hoja_de_Calculo_Investigacion_Byteon.html" target="_blank"
+                style="text-decoration:none; color:inherit;">
+                <h3 style="margin: 2px 0 6px;">Hoja de Cálculo - Investigación Byteon</h3>
+              </a>
+              <p style="margin-bottom: 0;">Investigación completa sobre la hoja de cálculo en Talento Humano:
+                definición, historia, tipos, características, fórmulas, funciones, clases y buenas prácticas.</p>
+            </div>
+          </div>
+          <div class="doc-card-actions">
+            <a href="Hoja_de_Calculo_Investigacion_Byteon.html" target="_blank" class="doc-btn doc-btn-open">
+              ↗ Abrir en pestaña nueva
+            </a>
+            <a href="Hoja_de_Calculo_Investigacion_Byteon.html" download="Hoja_de_Calculo_Investigacion_Byteon.html"
+              class="doc-btn doc-btn-dl">
+              ⬇ Descargar HTML
+            </a>
+            <button type="button"
+              onclick="printDocFrame('previewInvestigacion', 'Hoja_de_Calculo_Investigacion_Byteon.html')"
+              class="doc-btn doc-btn-print">
+              🖨️ Imprimir
+            </button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="previewInvestigacion" class="doc-preview-frame" src="Hoja_de_Calculo_Investigacion_Byteon.html"
+              title="Previsualización de Hoja de Cálculo - Investigación Byteon"></iframe>
+          </div>
+        </div>
+
+        <!-- CUADRO DERECHO: Hojas_de_Cálculo_para_Talento_Humano.pdf -->
+        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--coral);">
+          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
+            <div class="material-icon">📊</div>
+            <div class="material-body" style="flex:1;">
+              <span class="tag">PRESENTACIÓN EN PDF</span>
+              <a href="Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf" target="_blank"
+                style="text-decoration:none; color:inherit;">
+                <h3 style="margin: 2px 0 6px;">Hojas de Cálculo para Talento Humano</h3>
+              </a>
+              <p style="margin-bottom: 0;">Presentación ejecutiva y formativa sobre el manejo de hojas de cálculo
+                aplicado a la gestión del Talento Humano: herramientas, funcionalidad y productividad.</p>
+            </div>
+          </div>
+          <div class="doc-card-actions">
+            <a href="Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf" target="_blank" class="doc-btn doc-btn-open">
+              ↗ Abrir en pestaña nueva
+            </a>
+            <a href="Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf" download="Hojas_de_Cálculo_para_Talento_Humano.pdf"
+              class="doc-btn doc-btn-dl">
+              ⬇ Descargar PDF
+            </a>
+            <button type="button"
+              onclick="printDocFrame('previewPresentacion', 'Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf')"
+              class="doc-btn doc-btn-print">
+              🖨️ Imprimir
+            </button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="previewPresentacion" class="doc-preview-frame"
+              src="Hojas_de_C%C3%A1lculo_para_Talento_Humano.pdf#toolbar=1&navpanes=0"
+              title="Previsualización de Hojas de Cálculo para Talento Humano"></iframe>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -3436,8 +3446,7 @@
           </div>
           <div class="criteria">
             <h4>2. Tabla de datos limpia</h4>
-            <p>¿Los datos fuente están en una tabla única, con encabezados claros, sin celdas combinadas, filas
-              decorativas ni subtotales intercalados?</p>
+            <p>¿Los datos fuente están en una tabla única y limpia, sin celdas combinadas, filas decorativas ni subtotales intercalados?</p>
             <div class="scale">
               <label><input type="radio" name="g2" value="0"> No</label>
               <label><input type="radio" name="g2" value="1"> Parcialmente</label>
@@ -3455,8 +3464,7 @@
           </div>
           <div class="criteria">
             <h4>4. Fórmulas verificables</h4>
-            <p>¿Las fórmulas son comprensibles, usan referencias adecuadas y se comprobaron con muestras o resultados
-              esperados?</p>
+            <p>¿Las fórmulas se revisaron con muestras y resultados esperados (en archivos críticos, con una segunda persona)?</p>
             <div class="scale">
               <label><input type="radio" name="g4" value="0"> No</label>
               <label><input type="radio" name="g4" value="1"> Parcialmente</label>
@@ -3465,8 +3473,7 @@
           </div>
           <div class="criteria">
             <h4>5. Validación y formato</h4>
-            <p>¿Hay validación de datos (por ejemplo, listas para la etapa), formatos homogéneos de fecha y reglas
-              condicionales para detectar anomalías?</p>
+            <p>¿Hay validación de datos, formatos homogéneos y reglas condicionales para detectar anomalías?</p>
             <div class="scale">
               <label><input type="radio" name="g5" value="0"> No</label>
               <label><input type="radio" name="g5" value="1"> Parcialmente</label>
@@ -3475,7 +3482,7 @@
           </div>
           <div class="criteria">
             <h4>6. Presentación y gráficos</h4>
-            <p>¿Los gráficos son pertinentes, están rotulados y permiten interpretar los hallazgos con claridad?</p>
+            <p>¿Se usan gráficos y diagramas que ayuden a visualizar los datos con claridad?</p>
             <div class="scale">
               <label><input type="radio" name="g6" value="0"> No</label>
               <label><input type="radio" name="g6" value="1"> Parcialmente</label>
@@ -3498,8 +3505,7 @@
         <form id="evalFormTecnico" data-max="14" data-kind="tecnico">
           <div class="criteria">
             <h4>1. Petición clara a la IA</h4>
-            <p>¿La solicitud describe con claridad lo que se necesita (por ejemplo: «resume el gasto mensual por área y
-              señala variaciones superiores al 10 %»)?</p>
+            <p>¿La solicitud en lenguaje natural describe con claridad lo que se necesita (fórmulas, resúmenes, gráficos o tablas dinámicas)?</p>
             <div class="scale">
               <label><input type="radio" name="t1" value="0"> No</label>
               <label><input type="radio" name="t1" value="1"> Parcialmente</label>
@@ -3507,8 +3513,8 @@
             </div>
           </div>
           <div class="criteria">
-            <h4>2. Comprensión previa del dato</h4>
-            <p>¿Se entienden el dato y el cálculo antes de usar IA para acelerar, explorar o documentar el análisis?</p>
+            <h4>2. Criterio propio</h4>
+            <p>¿Se usa la IA como apoyo al razonamiento, sin que sustituya el criterio?</p>
             <div class="scale">
               <label><input type="radio" name="t2" value="0"> No</label>
               <label><input type="radio" name="t2" value="1"> Parcialmente</label>
@@ -3517,8 +3523,7 @@
           </div>
           <div class="criteria">
             <h4>3. Verificación del resultado</h4>
-            <p>¿Se comprobaron el rango, el criterio de inclusión y la interpretación de la fórmula, el resumen o el
-              gráfico propuesto?</p>
+            <p>¿Se validaron las fórmulas, las fuentes y los resultados propuestos por la IA?</p>
             <div class="scale">
               <label><input type="radio" name="t3" value="0"> No</label>
               <label><input type="radio" name="t3" value="1"> Parcialmente</label>
@@ -3526,8 +3531,8 @@
             </div>
           </div>
           <div class="criteria">
-            <h4>4. Datos editables conservados</h4>
-            <p>¿Se conservan los datos originales editables y se revisa cada cambio propuesto por la IA?</p>
+            <h4>4. Supervisión humana</h4>
+            <p>¿Hay supervisión humana para detectar información incorrecta pero plausible generada por la IA?</p>
             <div class="scale">
               <label><input type="radio" name="t4" value="0"> No</label>
               <label><input type="radio" name="t4" value="1"> Parcialmente</label>
@@ -3536,8 +3541,7 @@
           </div>
           <div class="criteria">
             <h4>5. Privacidad y minimización</h4>
-            <p>¿Se minimizan los datos personales (códigos en lugar de nombres completos) antes de compartir la hoja o
-              usar IA?</p>
+            <p>¿Se minimizan los datos personales antes de compartir la hoja?</p>
             <div class="scale">
               <label><input type="radio" name="t5" value="0"> No</label>
               <label><input type="radio" name="t5" value="1"> Parcialmente</label>
@@ -3555,9 +3559,8 @@
             </div>
           </div>
           <div class="criteria">
-            <h4>7. Revisión de sesgos y decisión humana</h4>
-            <p>¿Se revisan los sesgos antes de usar un indicador y la decisión final sobre personas la toma un
-              responsable humano?</p>
+            <h4>7. Revisión de sesgos</h4>
+            <p>¿Se revisan los posibles sesgos de lo propuesto por la IA antes de tomar una decisión?</p>
             <div class="scale">
               <label><input type="radio" name="t7" value="0"> No</label>
               <label><input type="radio" name="t7" value="1"> Parcialmente</label>
@@ -3763,65 +3766,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Hojas de cálculo</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual completa de la definición, características, clases, ejemplos, herramientas, funcionalidad
-            y
-            calidad de las hojas de cálculo, y sus relaciones.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <a href="#" data-mm="href" target="_blank" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original
-          </a>
-          <a href="#" data-mm="href" download="MAPA-MENTAL-HOJAS-DE-CALCULO.svg" class="mapa-btn-dl"
-            title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar
-          </a>
-        </div>
-      </div>
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <img src="" data-mm="src" alt="Mapa Mental - Hojas de cálculo" class="mapamental-img" id="mapaImg">
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Conceptos</span>
-            <span class="mapa-badge b-secondary">Herramientas</span>
-            <span class="mapa-badge b-tertiary">Calidad e IA</span>
-          </div>
-          <span class="mapa-note">Imagen: MAPA-MENTAL-HOJAS-DE-CALCULO.SVG</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA -->
     <section data-section="aduana">
       <div class="aduana-wrapper aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -3858,8 +3802,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON
             PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -3902,7 +3845,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span>
           </div>
         </div>
       </div>
@@ -3939,23 +3883,6 @@
       <div class="report-card">
         <h3 class="report-card-title">Historial de Partidas en el Simulador</h3>
         <div id="reportGameTable"></div>
-      </div>
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top: 6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
       </div>
     </div><!-- /.report-body -->
   </div><!-- /#printReport -->
@@ -3996,14 +3923,14 @@
     const QUESTIONS = [
       {
         type: 'single', axis: 'conceptos', style: 'Única respuesta',
-        prompt: 'Según el Reto No 5, ¿qué es una hoja de cálculo?',
+        prompt: '¿Cómo se describe hoy una hoja de cálculo en la práctica?',
         options: [
-          { t: 'Una herramienta informática que permite organizar, calcular y analizar datos en una tabla de filas y columnas', ok: true },
-          { t: 'Un editor de texto para redactar documentos con párrafos y encabezados' },
+          { t: 'Un entorno de trabajo colaborativo, una interfaz de análisis asistido por IA y un activo de información que requiere controles', ok: true },
+          { t: 'Solo una tabla para hacer cálculos, sin necesidad de controles' },
           { t: 'Un programa exclusivo para crear presentaciones con diapositivas' },
           { t: 'Un sistema operativo para administrar archivos y carpetas' }
         ],
-        explain: 'El Reto No 5 la define como una herramienta informática que organiza, calcula y analiza datos en una tabla de filas y columnas, donde cada celda puede contener texto, números o fórmulas.'
+        explain: 'Ya no es solo una tabla para hacer cálculos: es un entorno colaborativo, una interfaz para el análisis asistido por IA y un activo de información que requiere calidad, trazabilidad, privacidad y validación humana.'
       },
       {
         type: 'multi', axis: 'conceptos', style: 'Múltiple respuesta',
@@ -4036,7 +3963,7 @@
         pairs: [
           { l: 'Excel', r: 'Desarrollada por Microsoft; es la más utilizada y ofrece una amplia gama de funciones y gráficos' },
           { l: 'Google Sheets', r: 'Opción en línea que permite la colaboración en tiempo real' },
-          { l: 'LibreOffice Calc', r: 'Parte del paquete LibreOffice; alternativa gratuita y de código abierto' },
+          { l: 'LibreOffice Calc', r: 'Alternativa gratuita y de código abierto' },
           { l: 'Numbers', r: 'Desarrollada por Apple y optimizada para sus dispositivos' },
           { l: 'Lotus 1-2-3', r: 'Una de las primeras hojas de cálculo, desarrollada por IBM' }
         ],
@@ -4063,22 +3990,15 @@
       },
       {
         type: 'order', axis: 'herramientas', style: 'Ordenamiento o secuenciación',
-        prompt: 'Ordena los pasos para guardar una hoja de cálculo de Calc en otro formato (Guía de iniciación de LibreOffice).',
-        steps: [
-          'Guardar la hoja en formato Calc (*.ods) como medida preventiva',
-          'Elegir Archivo > Guardar como',
-          'Seleccionar la carpeta donde se guardará el archivo',
-          'Escribir el nombre del archivo',
-          'Elegir en la lista Tipo el formato de hoja de cálculo deseado',
-          'Hacer clic en Guardar'
-        ],
-        explain: 'La guía recomienda primero guardar una copia en *.ods; luego Archivo > Guardar como, carpeta, nombre, tipo de archivo y, al final, Guardar.'
+        prompt: 'Ordena el ciclo de trabajo con una hoja de cálculo.',
+        steps: ['Propósito', 'Datos fuente', 'Fórmulas', 'Validación', 'Gráficos y análisis', 'Decisión o acción'],
+        explain: 'El ciclo es: propósito, datos fuente, fórmulas, validación, gráficos y análisis, y decisión o acción.'
       },
       {
         type: 'cloze', axis: 'herramientas', style: 'Rellenar espacios en blanco',
         prompt: 'Completa el texto seleccionando la opción correcta en cada espacio.',
         lines: [
-          { tpl: 'Calc trabaja con documentos llamados {0}; cada uno contiene celdas distribuidas en filas y columnas. Una celda se identifica por su número de {1} y su letra de {2}. El {3} de la barra de fórmulas muestra la referencia de la celda activa, por ejemplo {4}. En Excel, para alternar entre referencias relativas, absolutas y mixtas se presiona {5}.' }
+          { tpl: 'Calc trabaja con documentos llamados {0}; cada uno contiene celdas distribuidas en filas y columnas. Una celda se identifica por su número de {1} y su letra de {2}. El {3} de la barra de fórmulas muestra la referencia de la celda activa, por ejemplo {4}. En Excel, el documento se llama {5}.' }
         ],
         blanks: [
           { ans: 'hojas de cálculo', opts: ['hojas de cálculo', 'presentaciones', 'bases de datos'] },
@@ -4086,27 +4006,26 @@
           { ans: 'columna', opts: ['columna', 'celda', 'fórmula'] },
           { ans: 'Cuadro de nombre', opts: ['Cuadro de nombre', 'Barra de estado', 'Barra de título'] },
           { ans: 'A1', opts: ['A1', '1A', '$A'] },
-          { ans: 'F4', opts: ['F4', 'F2', 'F5'] }
+          { ans: 'libro', opts: ['libro', 'carpeta', 'diapositiva'] }
         ],
-        explain: 'En Calc, una celda se identifica por su letra de columna y su número de fila, y el Cuadro de nombre muestra la referencia (A1). En Excel, F4 alterna entre referencias relativas, absolutas y mixtas.'
+        explain: 'En Calc, una celda se identifica por su letra de columna y su número de fila, y el Cuadro de nombre muestra la referencia (A1). En Excel, el documento se llama libro.'
       },
       {
         type: 'cloze', mono: true, axis: 'herramientas', style: 'Completar fórmulas',
         prompt: 'Completa las fórmulas seleccionando la función o el argumento correcto en cada espacio.',
         lines: [
-          { label: 'En D2, unir el nombre (B2) y el apellido (C2) separados por un espacio:', tpl: '= {0}({1};{2};{3})' },
-          { label: 'Contar cuántas candidaturas están en la etapa "Entrevista" del rango E2:E100:', tpl: '= {4}({5};{6})' }
+          { label: 'Sumar los valores del rango B2:B100:', tpl: '= {0}(B2:B100)' },
+          { label: 'Contar las celdas de E2:E100 que dicen «Entrevista»:', tpl: '= {1}(E2:E100;"Entrevista")' },
+          { label: 'Sumar los valores de F2:F100 cuya etapa en E2:E100 es «Entrevista»:', tpl: '= {2}(E2:E100;"Entrevista";F2:F100)' },
+          { label: 'Mostrar un texto u otro según se cumpla una condición:', tpl: '= {3}(B2>10;"Alto";"Bajo")' }
         ],
         blanks: [
-          { ans: 'CONCATENAR', opts: ['CONCATENAR', 'SUMA', 'PROMEDIO', 'CONTAR.SI'] },
-          { ans: 'B2', opts: ['B2', 'C2', 'D2'] },
-          { ans: '" "', opts: ['" "', '""', '"@"'] },
-          { ans: 'C2', opts: ['C2', 'B2', 'D2'] },
-          { ans: 'CONTAR.SI', opts: ['CONTAR.SI', 'SUMA', 'PROMEDIO', 'SI'] },
-          { ans: 'E2:E100', opts: ['E2:E100', 'B2:B10', 'E2'] },
-          { ans: '"Entrevista"', opts: ['"Entrevista"', 'Entrevista', "'Entrevista'"] }
+          { ans: 'SUMA', opts: ['SUMA', 'SI', 'CONTAR.SI', 'SUMAR.SI'] },
+          { ans: 'CONTAR.SI', opts: ['CONTAR.SI', 'SUMA', 'SI', 'SUMAR.SI'] },
+          { ans: 'SUMAR.SI', opts: ['SUMAR.SI', 'CONTAR.SI', 'SUMA', 'SI'] },
+          { ans: 'SI', opts: ['SI', 'SUMA', 'CONTAR.SI', 'SUMAR.SI'] }
         ],
-        explain: 'CONCATENAR une textos de varias celdas (el segundo argumento es el espacio entre comillas) y CONTAR.SI cuenta las celdas de un rango que cumplen un criterio de texto escrito entre comillas.'
+        explain: 'SUMA totaliza un rango, CONTAR.SI cuenta las celdas que cumplen un criterio, SUMAR.SI suma las que lo cumplen y SI responde según una condición.'
       },
       {
         type: 'memory', axis: 'calidad', style: 'Concéntrese (tarjetas para voltear)',
@@ -4117,27 +4036,27 @@
           { a: 'Copilot en Excel', b: 'Genera fórmulas, gráficos y tablas dinámicas con lenguaje natural' },
           { a: 'OCDE (2026)', b: 'La IA debe apoyar el razonamiento, no reemplazarlo' },
           { a: 'Google Sheets', b: 'Coedición y comentarios en tiempo real' },
-          { a: 'Validación de datos', b: 'Listas y formatos homogéneos para evitar errores' },
+          { a: 'Validación de datos', b: 'Con formatos homogéneos y reglas condicionales ayuda a detectar anomalías' },
           { a: 'Minimización', b: 'Compartir solo los datos personales necesarios' }
         ],
-        explain: 'Estas parejas resumen el informe 2024–2026: la calidad se previene en todo el ciclo de vida de la hoja, la IA acelera pero no sustituye el criterio y la privacidad exige compartir solo lo necesario.'
+        explain: 'Estas parejas resumen el informe 2024–2026: hay más atención a detectar errores que a prevenirlos, la IA acelera pero no sustituye el criterio y la privacidad exige compartir solo lo necesario.'
       },
       {
         type: 'dnd', axis: 'herramientas', style: 'Arrastrar y soltar',
-        prompt: 'Arrastra cada atajo de teclado de LibreOffice Calc a la acción que realiza.',
+        prompt: 'Arrastra cada atajo o herramienta a lo que permite hacer.',
         chips: [
-          { id: 'a', t: 'Ctrl+1' }, { id: 'b', t: 'F2' }, { id: 'c', t: 'Ctrl+Mayús+V' },
-          { id: 'd', t: 'Ctrl+F2' }, { id: 'e', t: 'Ctrl+Inicio' }, { id: 'f', t: 'F5' }
+          { id: 'a', t: 'Ctrl+F2' }, { id: 'b', t: 'Ctrl+E' }, { id: 'c', t: 'Cuadro de nombre' },
+          { id: 'd', t: 'Filtro automático' }, { id: 'e', t: 'Formato condicional' }, { id: 'f', t: 'Tablas dinámicas' }
         ],
         slots: [
-          { label: 'Abre el diálogo Formato de celdas', ans: 'a' },
-          { label: 'Cambia al modo de edición de la celda', ans: 'b' },
-          { label: 'Abre el diálogo Pegado especial', ans: 'c' },
-          { label: 'Abre el Asistente de funciones', ans: 'd' },
-          { label: 'Lleva el foco a la celda A1', ans: 'e' },
-          { label: 'Abre el Navegador', ans: 'f' }
+          { label: 'Abre el Asistente de funciones', ans: 'a' },
+          { label: 'Aplica Relleno rápido en Excel', ans: 'b' },
+          { label: 'Muestra una referencia como A1 o A1:C5', ans: 'c' },
+          { label: 'Filtra los registros', ans: 'd' },
+          { label: 'Resalta en verde los valores sobre el promedio', ans: 'e' },
+          { label: 'Resume grandes cantidades de datos', ans: 'f' }
         ],
-        explain: 'Atajos de la Guía de Calc: Ctrl+1 (Formato de celdas), F2 (edición), Ctrl+Mayús+V (Pegado especial), Ctrl+F2 (Asistente de funciones), Ctrl+Inicio (celda A1) y F5 (Navegador).'
+        explain: 'Ctrl+F2 abre el Asistente de funciones, Ctrl+E es el Relleno rápido, el Cuadro de nombre muestra la referencia, el filtro automático filtra registros, el formato condicional resalta valores y las tablas dinámicas resumen datos.'
       },
       {
         type: 'wordsearch', axis: 'conceptos', style: 'Sopa de letras',
@@ -4149,15 +4068,14 @@
         type: 'dnd', axis: 'calidad', style: 'Estudio de caso (arrastrar y soltar)',
         prompt: 'Estudio de caso: arrastra a cada problema la solución que corresponde.',
         scenario: [
-          'Un equipo de talento humano controla sus procesos de selección en una hoja de cálculo. Cada fila es una candidatura con: código anonimizado, vacante, fecha de postulación, etapa del proceso, fuente de reclutamiento, puntaje de evaluación y fecha de cierre.',
-          'Se calculan indicadores como el tiempo promedio de cobertura, la tasa de avance por etapa y la efectividad de cada fuente. Sin embargo, el equipo detecta varias fallas. Elige la solución adecuada para cada una.'
+          'Un equipo de talento humano controla candidatos y vacantes en una hoja de cálculo. Detecta varias fallas. Elige la solución adecuada para cada una.'
         ],
         chips: [
-          { id: 'a', t: 'Aplicar validación de datos con una lista para la columna «etapa»' },
-          { id: 'b', t: 'Usar formatos de fecha homogéneos en toda la columna' },
-          { id: 'c', t: 'Reportar con códigos anonimizados en lugar de nombres completos' },
-          { id: 'd', t: 'Bloquear las celdas con fórmulas y revisar los permisos de edición' },
-          { id: 'e', t: 'Comprobar el rango, el criterio de inclusión y la interpretación antes de usar el resultado' },
+          { id: 'a', t: 'Aplicar validación de datos a la columna «etapa»' },
+          { id: 'b', t: 'Usar formatos homogéneos en toda la columna' },
+          { id: 'c', t: 'Minimizar los datos personales antes de compartir' },
+          { id: 'd', t: 'Bloquear los rangos que no deban modificarse y revisar permisos' },
+          { id: 'e', t: 'Validar la fórmula, las fuentes y los resultados antes de usarlos' },
           { id: 'x', t: 'Ocultar la columna que tiene los errores' },
           { id: 'y', t: 'Pegar los resultados como imagen para que nadie los modifique' }
         ],
@@ -4166,9 +4084,9 @@
           { label: 'Las fechas de postulación aparecen en formatos diferentes.', ans: 'b' },
           { label: 'El reporte compartido muestra los nombres completos de los candidatos.', ans: 'c' },
           { label: 'Cualquier persona con acceso puede modificar las fórmulas de los indicadores.', ans: 'd' },
-          { label: 'Una IA propuso una fórmula para el tiempo promedio de cobertura y nadie la revisó.', ans: 'e' }
+          { label: 'Una IA propuso una fórmula para un indicador de vacantes y nadie la revisó.', ans: 'e' }
         ],
-        explain: 'El informe recomienda validación de listas, formatos homogéneos, códigos en lugar de nombres, restricciones de edición y revisión humana de lo que propone la IA (rango, criterio de inclusión e interpretación).'
+        explain: 'Las buenas prácticas recomiendan validación de datos, formatos homogéneos, minimizar datos personales, bloquear rangos y revisar permisos, y validar lo que propone la IA.'
       }
     ];
     const TOTAL = QUESTIONS.length;
@@ -5249,6 +5167,7 @@
       setReg('regPrograma', reg.programa || REG_DEFAULTS.programa);
       setReg('regCentro', reg.centro || REG_DEFAULTS.centro);
       setReg('regRegional', reg.regional || REG_DEFAULTS.regional);
+      setReg('regInstructor', reg.instructor);
 
       // Gráficos del dashboard
       const chartsWrap = document.getElementById('reportCharts');

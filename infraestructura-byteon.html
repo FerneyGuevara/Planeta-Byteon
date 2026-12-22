@@ -1359,19 +1359,11 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: .5px;
         color: #14213D;
-        text-transform: uppercase
-      }
-
-      .report-center {
-        font-size: 13pt;
-        font-weight: 900;
-        color: #14213D;
-        margin: 2px 0;
-        line-height: 1.15
+        text-transform: none
       }
 
       .report-competencia {
@@ -1640,45 +1632,6 @@
         color: #991B1B !important
       }
 
-      .report-signatures {
-        margin-top: 14px;
-        page-break-inside: avoid;
-        break-inside: avoid
-      }
-
-      .report-obs {
-        font-size: 8pt;
-        margin-bottom: 12px
-      }
-
-      .obs-lines {
-        border-bottom: 1px dashed #999;
-        height: 16px;
-        margin-top: 4px
-      }
-
-      .sig-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 24px;
-        margin-top: 16px
-      }
-
-      .sig-box {
-        text-align: center
-      }
-
-      .sig-line {
-        border-bottom: 1px solid #333;
-        margin-bottom: 4px
-      }
-
-      .sig-label {
-        font-size: 8pt;
-        font-weight: 700;
-        color: #14213D
-      }
-
       .report-charts-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -1875,14 +1828,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="ejes">Ejes temáticos</button>
         <button data-section="datos">Datos y códigos</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -1921,82 +1873,71 @@
             <button data-goto="evaluador">📝 Resolver el evaluador de conocimientos</button>
             <button data-goto="juego">🎮 Jugar a clasificar periféricos</button>
             <button data-goto="fisica">🧑‍🤝‍🧑 Ver la actividad presencial</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental — Esquema conceptual y componentes</button>
             <button data-goto="aduana">🛃 Aduana — Control y verificación de aprendizajes</button>
           </div>
         </div>
       </div>
 
-      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
-      <div class="intro-docs-grid">
-        <!-- CUADRO IZQUIERDO: Sistemas y Datos en Talento Humano -->
-        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
-          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
-            <div class="material-icon">📊</div>
-            <div class="material-body" style="flex:1;">
-              <span class="tag">PRESENTACIÓN EN PDF</span>
-              <a href="Sistemas_y_Datos_en_Talento_Humano.pdf" target="_blank"
-                style="text-decoration:none; color:inherit;">
-                <h3 style="margin: 2px 0 6px;">Sistemas y Datos en Talento Humano</h3>
-              </a>
-              <p style="margin-bottom: 0;">Parametrización, sistemas de información, gestión de bases de datos y
-                estructura documental aplicada a Talento Humano.</p>
+      <!-- MAPA MENTAL -->
+      <div style="margin-top:26px;">
+        <span class="tag">ESQUEMA CONCEPTUAL</span>
+        <h2 style="font-size:1.4rem;margin:4px 0 6px;">Mapa Mental: Infraestructura de Byteon</h2>
+        <p style="color:var(--ink-soft);margin-bottom:16px;">Estructura visual de los cinco ejes de la misión y sus
+          componentes principales.</p>
+  
+        <div class="mindmap">
+          <div class="mm-center">🪐 INFRAESTRUCTURA DE BYTEON</div>
+          <div class="mm-branches">
+            <div class="mm-branch b1">
+              <h4>🗂️ Sistemas de archivos</h4>
+              <ul>
+                <li>Parametrización</li>
+                <li>Ficheros y carpetas</li>
+                <li>Discos duros</li>
+                <li>Copias de seguridad</li>
+                <li>Copias en la nube</li>
+              </ul>
             </div>
-          </div>
-          <div class="doc-card-actions">
-            <a href="Sistemas_y_Datos_en_Talento_Humano.pdf" target="_blank" class="doc-btn doc-btn-open">
-              ⤴ Abrir en pestaña nueva
-            </a>
-            <a href="Sistemas_y_Datos_en_Talento_Humano.pdf" download="Sistemas_y_Datos_en_Talento_Humano.pdf"
-              class="doc-btn doc-btn-dl">
-              ⬇ Descargar PDF
-            </a>
-            <button type="button" onclick="printDocFrame('previewSistemas', 'Sistemas_y_Datos_en_Talento_Humano.pdf')"
-              class="doc-btn doc-btn-print">
-              🖨️ Imprimir
-            </button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="previewSistemas" class="doc-preview-frame" src="Sistemas_y_Datos_en_Talento_Humano.pdf"
-              title="Previsualización de Sistemas y Datos en Talento Humano"></iframe>
-          </div>
-        </div>
-
-        <!-- CUADRO DERECHO: Hardware y Software Investigación Byteon -->
-        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--violet);">
-          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
-            <div class="material-icon">🖥️</div>
-            <div class="material-body" style="flex:1;">
-              <span class="tag">DOCUMENTO / INVESTIGACIÓN HTML</span>
-              <a href="Hardware_y_Software_Investigacion_Byteon.html" target="_blank"
-                style="text-decoration:none; color:inherit;">
-                <h3 style="margin: 2px 0 6px;">Hardware y Software — Investigación Byteon</h3>
-              </a>
-              <p style="margin-bottom: 0;">Investigación completa sobre arquitectura física, componentes lógicos,
-                periféricos y custodia documental de Byteon.</p>
+            <div class="mm-branch b2">
+              <h4>🖥️ Hardware</h4>
+              <ul>
+                <li>Placa base, chipset, CPU</li>
+                <li>Memoria RAM / caché / ROM</li>
+                <li>Periféricos de entrada</li>
+                <li>Periféricos de salida</li>
+                <li>Almacenamiento (HDD/SSD/USB)</li>
+              </ul>
             </div>
-          </div>
-          <div class="doc-card-actions">
-            <a href="Hardware_y_Software_Investigacion_Byteon.html" target="_blank" class="doc-btn doc-btn-open">
-              ⤴ Abrir en pestaña nueva
-            </a>
-            <a href="Hardware_y_Software_Investigacion_Byteon.html"
-              download="Hardware_y_Software_Investigacion_Byteon.html" class="doc-btn doc-btn-dl">
-              ⬇ Descargar HTML
-            </a>
-            <a href="Hardware_y_Software_Investigacion_Byteon.pdf"
-              download="Hardware_y_Software_Investigacion_Byteon.pdf" class="doc-btn doc-btn-dl">
-              ⬇ Descargar PDF
-            </a>
-            <button type="button"
-              onclick="printDocFrame('previewHardware', 'Hardware_y_Software_Investigacion_Byteon.html')"
-              class="doc-btn doc-btn-print">
-              🖨️ Imprimir
-            </button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="previewHardware" class="doc-preview-frame" src="Hardware_y_Software_Investigacion_Byteon.html"
-              title="Previsualización de Hardware y Software Investigación Byteon"></iframe>
+            <div class="mm-branch b3">
+              <h4>💽 Software</h4>
+              <ul>
+                <li>Software de sistema (SO)</li>
+                <li>Software de programación</li>
+                <li>Software de aplicación</li>
+                <li>Antivirus / antiespías</li>
+                <li>Ofimática y multimedia</li>
+              </ul>
+            </div>
+            <div class="mm-branch b4">
+              <h4>🌐 Redes</h4>
+              <ul>
+                <li>Topologías (bus, anillo, estrella)</li>
+                <li>Arquitecturas (Ethernet, Token Ring)</li>
+                <li>Modelo OSI / TCP-IP</li>
+                <li>Router, switch, módem</li>
+                <li>Cableado y fibra óptica</li>
+              </ul>
+            </div>
+            <div class="mm-branch b5">
+              <h4>🖨️ Reprografía</h4>
+              <ul>
+                <li>Impresoras (láser / inyección)</li>
+                <li>Escáneres y OCR</li>
+                <li>Fotocopiadoras (analógicas/digitales)</li>
+                <li>Equipos multifunción</li>
+                <li>Códigos QR y de barras</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -2093,9 +2034,83 @@
       <div class="eje-img-box" style="max-width:220px;margin-bottom:16px;">
         <img src="infraestructura3.png" alt="Material de apoyo" class="eje-card-img" style="height:130px;">
       </div>
-      <h2 style="font-size:1.4rem;margin-bottom:14px;">Material de apoyo</h2>
+      <h2 style="font-size:1.4rem;margin-bottom:14px;">Documentos Complementarios</h2>
       <p style="color:var(--ink-soft);margin-bottom:6px;">Los documentos que sustentan esta misión, disponibles
         para descarga y consulta.</p>
+      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
+      <div class="intro-docs-grid">
+        <!-- CUADRO IZQUIERDO: Sistemas y Datos en Talento Humano -->
+        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
+          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
+            <div class="material-icon">📊</div>
+            <div class="material-body" style="flex:1;">
+              <span class="tag">PRESENTACIÓN EN PDF</span>
+              <a href="Sistemas_y_Datos_en_Talento_Humano.pdf" target="_blank"
+                style="text-decoration:none; color:inherit;">
+                <h3 style="margin: 2px 0 6px;">Sistemas y Datos en Talento Humano</h3>
+              </a>
+              <p style="margin-bottom: 0;">Parametrización, sistemas de información, gestión de bases de datos y
+                estructura documental aplicada a Talento Humano.</p>
+            </div>
+          </div>
+          <div class="doc-card-actions">
+            <a href="Sistemas_y_Datos_en_Talento_Humano.pdf" target="_blank" class="doc-btn doc-btn-open">
+              ⤴ Abrir en pestaña nueva
+            </a>
+            <a href="Sistemas_y_Datos_en_Talento_Humano.pdf" download="Sistemas_y_Datos_en_Talento_Humano.pdf"
+              class="doc-btn doc-btn-dl">
+              ⬇ Descargar PDF
+            </a>
+            <button type="button" onclick="printDocFrame('previewSistemas', 'Sistemas_y_Datos_en_Talento_Humano.pdf')"
+              class="doc-btn doc-btn-print">
+              🖨️ Imprimir
+            </button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="previewSistemas" class="doc-preview-frame" src="Sistemas_y_Datos_en_Talento_Humano.pdf"
+              title="Previsualización de Sistemas y Datos en Talento Humano"></iframe>
+          </div>
+        </div>
+
+        <!-- CUADRO DERECHO: Hardware y Software Investigación Byteon -->
+        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--violet);">
+          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
+            <div class="material-icon">🖥️</div>
+            <div class="material-body" style="flex:1;">
+              <span class="tag">DOCUMENTO / INVESTIGACIÓN HTML</span>
+              <a href="Hardware_y_Software_Investigacion_Byteon.html" target="_blank"
+                style="text-decoration:none; color:inherit;">
+                <h3 style="margin: 2px 0 6px;">Hardware y Software — Investigación Byteon</h3>
+              </a>
+              <p style="margin-bottom: 0;">Investigación completa sobre arquitectura física, componentes lógicos,
+                periféricos y custodia documental de Byteon.</p>
+            </div>
+          </div>
+          <div class="doc-card-actions">
+            <a href="Hardware_y_Software_Investigacion_Byteon.html" target="_blank" class="doc-btn doc-btn-open">
+              ⤴ Abrir en pestaña nueva
+            </a>
+            <a href="Hardware_y_Software_Investigacion_Byteon.html"
+              download="Hardware_y_Software_Investigacion_Byteon.html" class="doc-btn doc-btn-dl">
+              ⬇ Descargar HTML
+            </a>
+            <a href="Hardware_y_Software_Investigacion_Byteon.pdf"
+              download="Hardware_y_Software_Investigacion_Byteon.pdf" class="doc-btn doc-btn-dl">
+              ⬇ Descargar PDF
+            </a>
+            <button type="button"
+              onclick="printDocFrame('previewHardware', 'Hardware_y_Software_Investigacion_Byteon.html')"
+              class="doc-btn doc-btn-print">
+              🖨️ Imprimir
+            </button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="previewHardware" class="doc-preview-frame" src="Hardware_y_Software_Investigacion_Byteon.html"
+              title="Previsualización de Hardware y Software Investigación Byteon"></iframe>
+          </div>
+        </div>
+      </div>
+
       <div class="material-grid" id="materialGrid"></div>
     </section>
 
@@ -2530,70 +2545,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <span class="tag">ESQUEMA CONCEPTUAL</span>
-      <h2 style="font-size:1.4rem;margin:4px 0 6px;">Mapa Mental: Infraestructura de Byteon</h2>
-      <p style="color:var(--ink-soft);margin-bottom:16px;">Estructura visual de los cinco ejes de la misión y sus
-        componentes principales.</p>
-
-      <div class="mindmap">
-        <div class="mm-center">🪐 INFRAESTRUCTURA DE BYTEON</div>
-        <div class="mm-branches">
-          <div class="mm-branch b1">
-            <h4>🗂️ Sistemas de archivos</h4>
-            <ul>
-              <li>Parametrización</li>
-              <li>Ficheros y carpetas</li>
-              <li>Discos duros</li>
-              <li>Copias de seguridad</li>
-              <li>Copias en la nube</li>
-            </ul>
-          </div>
-          <div class="mm-branch b2">
-            <h4>🖥️ Hardware</h4>
-            <ul>
-              <li>Placa base, chipset, CPU</li>
-              <li>Memoria RAM / caché / ROM</li>
-              <li>Periféricos de entrada</li>
-              <li>Periféricos de salida</li>
-              <li>Almacenamiento (HDD/SSD/USB)</li>
-            </ul>
-          </div>
-          <div class="mm-branch b3">
-            <h4>💽 Software</h4>
-            <ul>
-              <li>Software de sistema (SO)</li>
-              <li>Software de programación</li>
-              <li>Software de aplicación</li>
-              <li>Antivirus / antiespías</li>
-              <li>Ofimática y multimedia</li>
-            </ul>
-          </div>
-          <div class="mm-branch b4">
-            <h4>🌐 Redes</h4>
-            <ul>
-              <li>Topologías (bus, anillo, estrella)</li>
-              <li>Arquitecturas (Ethernet, Token Ring)</li>
-              <li>Modelo OSI / TCP-IP</li>
-              <li>Router, switch, módem</li>
-              <li>Cableado y fibra óptica</li>
-            </ul>
-          </div>
-          <div class="mm-branch b5">
-            <h4>🖨️ Reprografía</h4>
-            <ul>
-              <li>Impresoras (láser / inyección)</li>
-              <li>Escáneres y OCR</li>
-              <li>Fotocopiadoras (analógicas/digitales)</li>
-              <li>Equipos multifunción</li>
-              <li>Códigos QR y de barras</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA -->
     <section data-section="aduana">
       <div class="aduana-wrapper aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -2613,8 +2564,7 @@
       <div class="report-header-top">
         <div class="report-logo">B</div>
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">Servicio Nacional de Aprendizaje</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON
             PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -2701,23 +2651,6 @@
         <div id="reportGameTable"></div>
       </div>
 
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top:6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
 
@@ -2886,14 +2819,14 @@
     /* ================= EVALUADOR (quiz de tipos mixtos) ================= */
     const QUIZ = [
       {
-        type: 'mc', topic: 'Hardware', badge: 'Selección única', q: '¿Qué componente de la CPU se considera "el cerebro del ordenador" porque ejecuta el sistema operativo y las aplicaciones?',
+        type: 'mc', topic: 'Hardware', badge: 'Selección única', q: '¿Qué componente del hardware se describe como "el cerebro" del equipo?',
         options: ['La memoria RAM', 'El microprocesador (CPU)', 'La tarjeta gráfica', 'El disco duro'], correct: 1,
-        explain: 'El microprocesador (CPU) es el circuito integrado central que ejecuta instrucciones aritméticas y lógicas.'
+        explain: 'En el eje de Hardware, la CPU es descrita como el "cerebro" del equipo.'
       },
 
       {
-        type: 'tf', topic: 'Hardware', badge: 'Verdadero o falso', q: 'La memoria RAM es volátil: si se apaga el equipo, se pierde la información que contiene.',
-        correct: true, explain: 'La memoria RAM es volátil y solo conserva datos mientras el equipo tiene energía.'
+        type: 'tf', topic: 'Hardware', badge: 'Verdadero o falso', q: 'La placa base conecta el chipset, la CPU, la memoria RAM y las ranuras de expansión.',
+        correct: true, explain: 'La placa base conecta el chipset, la CPU, la memoria RAM y las ranuras de expansión.'
       },
 
       {
@@ -2915,28 +2848,27 @@
 
       {
         type: 'tf', topic: 'Almacenamiento y nube', badge: 'Verdadero o falso', q: 'Google Drive ofrece 15 gigabytes de espacio de almacenamiento gratuito por usuario.',
-        correct: true, explain: 'Cada usuario cuenta con 15 GB gratuitos en Google Drive, ampliables con planes de pago.'
+        correct: true, explain: 'Google Drive ofrece 15 GB gratis por usuario.'
       },
 
       {
-        type: 'mc', topic: 'Redes', badge: 'Selección única', q: '¿Qué topología de red tiene un dispositivo central (hub) desde el cual se irradian todos los enlaces hacia los demás nodos?',
-        options: ['Topología de bus', 'Topología en anillo', 'Topología en estrella', 'Topología híbrida'], correct: 2,
-        explain: 'En la topología en estrella todas las señales pasan por un concentrador (hub) central.'
+        type: 'mc', topic: 'Redes', badge: 'Selección única', q: '¿En cuántas capas organiza el modelo OSI la comunicación de datos?',
+        options: ['3 capas', '5 capas', '7 capas', '9 capas'], correct: 2,
+        explain: 'El modelo OSI organiza la comunicación en 7 capas.'
       },
 
       {
-        type: 'select', topic: 'Redes', badge: 'Lista desplegable', q: 'Selecciona la descripción correcta para cada dispositivo de red:',
+        type: 'select', topic: 'Redes', badge: 'Lista desplegable', q: 'Selecciona la clasificación correcta para cada elemento de las redes:',
         rows: [
-          { label: 'Router (encaminador)', options: ['Amplifica la señal sin decidir rutas', 'Establece qué ruta se destina a cada paquete de datos', 'Convierte señales digitales en analógicas'], correct: 1 },
-          { label: 'Módem', options: ['Convierte señales digitales en analógicas y viceversa', 'Centraliza el cableado de la red', 'Filtra el tráfico por dirección MAC'], correct: 0 },
-          { label: 'Bridge (puente)', options: ['Determina rutas en Internet', 'Restringe el envío de información entre segmentos de red', 'Digitaliza documentos físicos'], correct: 1 }
+          { label: 'Bus, anillo, estrella e híbrida son…', options: ['Arquitecturas', 'Topologías', 'Protocolos'], correct: 1 },
+          { label: 'Ethernet y Token Ring son…', options: ['Arquitecturas', 'Topologías', 'Protocolos'], correct: 0 }
         ],
-        explain: 'El router enruta paquetes, el módem convierte señales digitales/analógicas, y el bridge interconecta segmentos de red.'
+        explain: 'Las topologías definen la estructura física de la red; las arquitecturas (Ethernet, Token Ring) definen cómo viaja la señal.'
       },
 
       {
-        type: 'tf', topic: 'Reprografía', badge: 'Verdadero o falso', q: 'Las impresoras láser fijan el tóner al papel mediante calor, en un proceso electro-fotográfico similar al de las fotocopiadoras.',
-        correct: true, explain: 'Las impresoras láser usan un tambor fotosensible y tóner que se funde con calor sobre el papel.'
+        type: 'tf', topic: 'Reprografía', badge: 'Verdadero o falso', q: 'En las impresoras láser, el tóner se fija al papel mediante calor.',
+        correct: true, explain: 'La impresora láser usa un tambor fotosensible y tóner fundido con calor.'
       },
 
       {
@@ -2949,11 +2881,11 @@
         type: 'select', topic: 'Datos y códigos', badge: 'Lista desplegable', q: 'Selecciona la respuesta correcta:',
         rows: [
           {
-            label: 'Los códigos ________ son matrices de puntos que permiten almacenar mayor cantidad de datos y pueden ser leídos con dispositivos móviles.',
+            label: 'Los códigos ________ son bidimensionales (2D) y se usan para URLs o credenciales.',
             options: ['de barras', 'QR', 'ASCII', 'binarios'], correct: 1
           }
         ],
-        explain: 'Los códigos de barras son secuencias de líneas legibles por escáneres; los códigos QR son matrices de puntos con mayor capacidad, leíbles desde el móvil.'
+        explain: 'Los códigos de barras son 1D (inventario); los códigos QR son 2D (URLs o credenciales).'
       },
 
       {
@@ -2961,7 +2893,7 @@
         zones: [{ key: 'sistema', label: 'Software de sistema' }, { key: 'programacion', label: 'Software de programación' }, { key: 'aplicacion', label: 'Software de aplicación' }],
         items: [
           { text: 'Sistema operativo Windows', cat: 'sistema' },
-          { text: 'Controlador de dispositivos', cat: 'sistema' },
+          { text: 'GNU/Linux', cat: 'sistema' },
           { text: 'Compilador', cat: 'programacion' },
           { text: 'Entorno de Desarrollo Integrado (IDE)', cat: 'programacion' },
           { text: 'Procesador de texto (Word)', cat: 'aplicacion' },
@@ -2971,14 +2903,14 @@
       },
 
       {
-        type: 'mc', topic: 'Almacenamiento y nube', badge: 'Selección única', q: '¿Qué empresa fue pionera en 1999 en entregar aplicaciones corporativas mediante una interfaz web, marcando un hito temprano de la computación en nube?',
+        type: 'mc', topic: 'Almacenamiento y nube', badge: 'Selección única', q: 'En el eje de almacenamiento en la nube, ¿qué empresa aparece como pionera en 1999?',
         options: ['Amazon', 'Google', 'salesforce.com', 'Microsoft'], correct: 2,
-        explain: 'salesforce.com demostró la ventaja de entregar productos mediante portales web en 1999.'
+        explain: 'salesforce.com aparece como pionera en 1999.'
       },
 
       {
-        type: 'tf', topic: 'Reprografía', badge: 'Verdadero o falso', q: 'Un escáner de mano necesita ser conectado a un ordenador desde el inicio del escaneo para poder digitalizar el documento.',
-        correct: false, explain: 'El escáner de mano digitaliza mientras se arrastra sobre el documento; solo se conecta al final para descargar las imágenes.'
+        type: 'tf', topic: 'Reprografía', badge: 'Verdadero o falso', q: 'La impresora matricial es la tecnología de impresión con mayor calidad fotográfica y de color.',
+        correct: false, explain: 'La alta calidad fotográfica y de color es la ventaja de la inyección de tinta; la matricial usa agujas sobre cinta entintada y está en desuso.'
       },
 
       {
@@ -2996,42 +2928,42 @@
       },
 
       {
-        type: 'mc', topic: 'Redes', badge: 'Selección única', q: 'En la topología de red en ANILLO, ¿qué ocurre si falla la conexión de un solo dispositivo?',
-        options: ['No pasa nada, el resto sigue funcionando con normalidad', 'Toda la red deja de funcionar, porque el anillo se rompe', 'Solo se desconecta ese dispositivo, igual que en la topología en estrella', 'La red cambia automáticamente a topología de bus'], correct: 1,
-        explain: 'En la topología en anillo cada nodo transfiere la señal al siguiente; si un nodo o su conexión falla, se rompe el anillo y toda la red cae.'
+        type: 'mc', topic: 'Redes', badge: 'Selección única', q: '¿Qué medio de cableado se menciona junto a la fibra óptica en el eje de Redes de computadoras?',
+        options: ['Cable coaxial', 'Cable UTP', 'Cable serial', 'Cable paralelo'], correct: 1,
+        explain: 'El eje de Redes cita la fibra óptica y el cable UTP.'
       },
 
       {
         type: 'tf', topic: 'Redes', badge: 'Verdadero o falso', q: 'El conjunto de protocolos TCP/IP asigna a cada equipo conectado a Internet una dirección numérica única (dirección IP) para poder enrutar la información.',
-        correct: true, explain: 'La dirección IP identifica tanto a la red como al equipo dentro de ella, permitiendo el enrutamiento de los datos.'
+        correct: true, explain: 'TCP/IP asigna a cada equipo una dirección IP única para enrutar la información.'
       },
 
       {
         type: 'select', topic: 'Software', badge: 'Lista desplegable', q: 'Selecciona la respuesta correcta:',
         rows: [
           {
-            label: 'Un compilador, un intérprete y un entorno de desarrollo integrado (IDE) pertenecen a la categoría de software de ________.',
+            label: 'Los editores, los compiladores y los entornos de desarrollo integrado (IDE) pertenecen al software de ________.',
             options: ['sistema', 'programación', 'aplicación', 'reprografía'], correct: 1
           }
         ],
-        explain: 'El software de programación agrupa las herramientas que permiten a un programador crear otros programas: editores, compiladores, intérpretes e IDE.'
+        explain: 'El software de programación incluye editores, compiladores e IDE.'
       },
 
       {
-        type: 'mc', topic: 'Almacenamiento y nube', badge: 'Selección única', q: 'Según la plataforma de Amazon Web Services (AWS), ¿qué tipo de almacenamiento en la nube se utiliza para bases de datos relacionales como RDS o Aurora?',
+        type: 'mc', topic: 'Almacenamiento y nube', badge: 'Selección única', q: 'Según el eje de almacenamiento en la nube, ¿con qué tipo de almacenamiento de Amazon se asocia RDS?',
         options: ['Almacenamiento por objetos (S3)', 'Almacenamiento por archivos (EFS)', 'Almacenamiento por bloques', 'Almacenamiento en microfilm'], correct: 2,
-        explain: 'El almacenamiento por bloques está enfocado en bases de datos como servicio, con soluciones como RDS y Aurora.'
+        explain: 'Amazon ofrece almacenamiento por bloques (RDS), por archivos (EFS) y por objetos (S3).'
       },
 
       {
-        type: 'tf', topic: 'Reprografía', badge: 'Verdadero o falso', q: 'Una fotocopiadora digital debe volver a captar la imagen del documento original por cada copia adicional que se quiera realizar.',
-        correct: false, explain: 'Falso: la fotocopiadora digital capta la imagen una sola vez, la guarda digitalmente y luego imprime todas las copias indicadas sin volver a escanear.'
+        type: 'tf', topic: 'Reprografía', badge: 'Verdadero o falso', q: 'Los escáneres se agrupan únicamente en modelos de sobremesa y de mano.',
+        correct: false, explain: 'Los escáneres incluyen modelos de sobremesa, con alimentador de hojas, de mano y de microfilm.'
       },
 
       {
-        type: 'mc', topic: 'Reprografía', badge: 'Selección única', q: '¿Qué tipo de escáner permite colocar un taco de documentos en una bandeja para que se digitalicen uno tras otro de forma automática?',
-        options: ['Escáner de sobremesa', 'Escáner de mano', 'Escáner con alimentador de hojas', 'Escáner para microfilm'], correct: 2,
-        explain: 'El escáner con alimentador de hojas mantiene fijos el sensor y la fuente de luz, mientras el papel se desplaza automáticamente, hoja por hoja.'
+        type: 'mc', topic: 'Reprografía', badge: 'Selección única', q: 'Según la comparación de tecnologías de impresión, ¿cuál tiene como ventaja principal la rapidez y no usar cartuchos?',
+        options: ['Inyección de tinta', 'Láser (tóner)', 'Térmica / etiquetas', 'Matricial'], correct: 2,
+        explain: 'La tecnología térmica / de etiquetas aplica calor sobre papel termosensible: es rápida y no usa cartuchos.'
       }
     ];
 
@@ -3250,18 +3182,18 @@
 
     /* ================= JUEGO: clasifica el periférico ================= */
     const ITEMS = [
-      { text: 'Teclado: permite introducir caracteres y comandos mediante teclas.', type: 'entrada' },
-      { text: 'Escáner de documentos: explora un documento y lo convierte en formato digital.', type: 'entrada' },
-      { text: 'Ratón: dispositivo apuntador que desplaza un puntero por la pantalla.', type: 'entrada' },
-      { text: 'Micrófono: transforma la energía acústica en eléctrica para digitalizar el sonido.', type: 'entrada' },
-      { text: 'Cámara digital: permite introducir imágenes y vídeos en el ordenador.', type: 'entrada' },
-      { text: 'Monitor: dispositivo de salida más importante, muestra el resultado en píxeles.', type: 'salida' },
-      { text: 'Impresora láser: convierte documentos digitales en copias físicas usando tóner.', type: 'salida' },
-      { text: 'Altavoces: reproducen los sonidos y mensajes que emite el equipo.', type: 'salida' },
-      { text: 'Disco duro (HDD): dispositivo magnético que almacena grandes volúmenes de datos.', type: 'almacenamiento' },
-      { text: 'Unidad de estado sólido (SSD): usa memoria no volátil, más rápida y resistente a golpes.', type: 'almacenamiento' },
-      { text: 'Memoria USB: dispositivo de memoria flash portátil para guardar archivos.', type: 'almacenamiento' },
-      { text: 'Tarjeta de memoria flash: sustituto del carrete en la fotografía digital.', type: 'almacenamiento' }
+      { text: 'Teclado', type: 'entrada' },
+      { text: 'Escáner', type: 'entrada' },
+      { text: 'Ratón', type: 'entrada' },
+      { text: 'Micrófono', type: 'entrada' },
+      { text: 'Cámara', type: 'entrada' },
+      { text: 'Monitor', type: 'salida' },
+      { text: 'Impresora', type: 'salida' },
+      { text: 'Altavoces', type: 'salida' },
+      { text: 'Disco duro (HDD)', type: 'almacenamiento' },
+      { text: 'Unidad de estado sólido (SSD)', type: 'almacenamiento' },
+      { text: 'Memoria USB', type: 'almacenamiento' },
+      { text: 'Tarjeta flash', type: 'almacenamiento' }
     ];
 
     let gIdx = 0, gScore = 0;

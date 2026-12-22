@@ -1315,7 +1315,7 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
@@ -2434,14 +2434,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="dimensiones">Dimensiones y Criterios</button>
         <button data-section="normativa">ISO 27001 y GDPR</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="actividad">Actividad presencial</button>
-        <button data-section="venn">Diagrama de Venn</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2479,7 +2478,7 @@
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial para consultas</button>
             <button data-goto="principal">&#128214; Material Principal &mdash; Seguridad de la Informaci&oacute;n
               (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 5 documentos normativos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — documentos, presentación y normativa de referencia</button>
             <button data-goto="dimensiones">🔐 Dimensiones y Criterios — confidencialidad, integridad, disponibilidad,
               autenticidad y trazabilidad</button>
             <button data-goto="normativa">⚖️ ISO 27001 y GDPR — SGSI, Anexo A, derechos del titular y Zero
@@ -2490,41 +2489,79 @@
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="actividad">🚨 Actividad presencial — Sala de Crisis Byteon (simulacro de
               incidente)</button>
-            <button data-goto="venn">🔗 Diagrama de Venn — ISO 27001 frente a GDPR</button>
             <button data-goto="aduana">🛃 Aduana — Control y verificación de aprendizajes</button>
           </div>
         </div>
       </div>
 
-      <div class="intro-documents-grid" aria-label="Documentos complementarios">
-        <article class="intro-document-card">
-          <span class="tag">DOCUMENTO COMPLEMENTARIO</span>
-          <h3>Seguridad de la información en Talento Humano</h3>
-          <div class="intro-document-actions">
-            <a href="Seguridad_de_la_informacion_talento_humano.html" target="_blank" rel="noopener noreferrer"
-              class="pdf-btn-open" title="Abrir el documento y usar su opción de impresión">Abrir / imprimir &#8599;</a>
-            <a href="Seguridad_de_la_informacion_talento_humano.html"
-              download="Seguridad_de_la_informacion_talento_humano.html" class="pdf-btn-dl">Descargar &#11015;</a>
-          </div>
-          <div class="intro-document-preview">
-            <iframe src="Seguridad_de_la_informacion_talento_humano.html"
-              title="Previsualización: Seguridad de la información en Talento Humano"></iframe>
-          </div>
-        </article>
+      <!-- DIAGRAMA DE VENN -->
+      <div style="margin-top:32px;">
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA COMPARATIVO</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Diagrama de Venn: ISO/IEC 27001 y GDPR</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Elementos propios de cada normativa y los elementos comunes que forman la intersección: el eslabón que las
+            conecta dentro de un departamento de Talento Humano.
+          </p>
+        </div>
+      </div>
 
-        <article class="intro-document-card">
-          <span class="tag">PRESENTACIÓN EN PDF</span>
-          <h3>Protocolo Tekhne</h3>
-          <div class="intro-document-actions">
-            <a href="Protocolo_Tekhne.pdf" target="_blank" rel="noopener noreferrer" class="pdf-btn-open"
-              title="Abrir el PDF y usar los controles para imprimir">Abrir / imprimir &#8599;</a>
-            <a href="Protocolo_Tekhne.pdf" download="Protocolo_Tekhne.pdf" class="pdf-btn-dl">Descargar PDF &#11015;</a>
-          </div>
-          <div class="intro-document-preview">
-            <iframe src="Protocolo_Tekhne.pdf#toolbar=1&navpanes=0"
-              title="Previsualización: Protocolo Tekhne PDF"></iframe>
-          </div>
-        </article>
+      <div class="venn-wrap">
+        <svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" role="img"
+          aria-label="Diagrama de Venn comparando ISO 27001 y GDPR">
+          <circle cx="345" cy="230" r="210" fill="#1F7A6C" opacity="0.16" stroke="#1F7A6C" stroke-width="2.5"></circle>
+          <circle cx="555" cy="230" r="210" fill="#C68A2E" opacity="0.18" stroke="#9C6D20" stroke-width="2.5"></circle>
+          <text x="185" y="60" font-size="20" font-weight="800" fill="#155A50">ISO/IEC 27001</text>
+          <text x="655" y="60" font-size="20" font-weight="800" fill="#9C6D20" text-anchor="end">GDPR / RGPD</text>
+          <text x="450" y="430" font-size="13" font-weight="700" fill="#14213D" text-anchor="middle">Elementos comunes
+            (intersecci&oacute;n)</text>
+          <text x="240" y="245" font-size="44" font-weight="900" fill="#155A50" text-anchor="middle"
+            opacity="0.6">A</text>
+          <text x="450" y="245" font-size="44" font-weight="900" fill="#14213D" text-anchor="middle"
+            opacity="0.6">C</text>
+          <text x="660" y="245" font-size="44" font-weight="900" fill="#9C6D20" text-anchor="middle"
+            opacity="0.6">B</text>
+        </svg>
+      </div>
+
+      <div class="venn-legend">
+        <div class="venn-legend-card iso">
+          <div class="venn-letter-badge iso">A</div>
+          <h5>🔷 Solo ISO/IEC 27001</h5>
+          <ul>
+            <li>Sistema de Gestión de Seguridad (SGSI)</li>
+            <li>Ciclo PHVA: Planificar, Hacer, Verificar, Actuar</li>
+            <li>Anexo A: 93 controles (organizacionales, personas, físicos, tecnológicos)</li>
+            <li>Declaración de Aplicabilidad</li>
+            <li>Auditoría interna y certificación</li>
+            <li>Aplica a cualquier organización, sin importar el país</li>
+          </ul>
+        </div>
+        <div class="venn-legend-card common">
+          <div class="venn-letter-badge common">C</div>
+          <h5>🔗 Elementos comunes</h5>
+          <ul>
+            <li>Objetivo: proteger la información y los datos personales</li>
+            <li>Exigen evaluación y gestión de riesgos</li>
+            <li>Requieren documentación de procesos (RAT / Declaración de Aplicabilidad)</li>
+            <li>Buscan la mejora continua de los controles</li>
+            <li>Un SGSI (ISO 27001) facilita el cumplimiento del GDPR</li>
+          </ul>
+        </div>
+        <div class="venn-legend-card gdpr">
+          <div class="venn-letter-badge gdpr">B</div>
+          <h5>🔶 Solo GDPR</h5>
+          <ul>
+            <li>Reglamento de la Unión Europea (2016/679)</li>
+            <li>Protege al titular de los datos personales</li>
+            <li>Consentimiento explícito y minimización de datos</li>
+            <li>Derecho al olvido y portabilidad de datos</li>
+            <li>Notificación de brechas en 72 horas</li>
+            <li>Multas administrativas por incumplimiento</li>
+          </ul>
+        </div>
+      </div>
       </div>
     </section>
 
@@ -2557,11 +2594,42 @@
 
     <!-- MATERIAL DE APOYO -->
     <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
       <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia y estudio sobre
         seguridad de la información, la norma ISO/IEC 27001 y el Reglamento General de Protección de Datos (GDPR).</p>
       <img src="seguridad2.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
         onerror="this.style.display='none'">
+
+      <div class="intro-documents-grid" aria-label="Documentos complementarios">
+        <article class="intro-document-card">
+          <span class="tag">DOCUMENTO COMPLEMENTARIO</span>
+          <h3>Seguridad de la información en Talento Humano</h3>
+          <div class="intro-document-actions">
+            <a href="Seguridad_de_la_informacion_talento_humano.html" target="_blank" rel="noopener noreferrer"
+              class="pdf-btn-open" title="Abrir el documento y usar su opción de impresión">Abrir / imprimir &#8599;</a>
+            <a href="Seguridad_de_la_informacion_talento_humano.html"
+              download="Seguridad_de_la_informacion_talento_humano.html" class="pdf-btn-dl">Descargar &#11015;</a>
+          </div>
+          <div class="intro-document-preview">
+            <iframe src="Seguridad_de_la_informacion_talento_humano.html"
+              title="Previsualización: Seguridad de la información en Talento Humano"></iframe>
+          </div>
+        </article>
+
+        <article class="intro-document-card">
+          <span class="tag">PRESENTACIÓN EN PDF</span>
+          <h3>Protocolo Tekhne</h3>
+          <div class="intro-document-actions">
+            <a href="Protocolo_Tekhne.pdf" target="_blank" rel="noopener noreferrer" class="pdf-btn-open"
+              title="Abrir el PDF y usar los controles para imprimir">Abrir / imprimir &#8599;</a>
+            <a href="Protocolo_Tekhne.pdf" download="Protocolo_Tekhne.pdf" class="pdf-btn-dl">Descargar PDF &#11015;</a>
+          </div>
+          <div class="intro-document-preview">
+            <iframe src="Protocolo_Tekhne.pdf#toolbar=1&navpanes=0"
+              title="Previsualización: Protocolo Tekhne PDF"></iframe>
+          </div>
+        </article>
+      </div>
 
       <div class="material-grid">
         <a href="reporte-avanzado-tekhne.pdf" target="_blank" rel="noopener noreferrer" class="material-card"
@@ -3169,76 +3237,6 @@
       </div>
     </section>
 
-    <!-- DIAGRAMA DE VENN -->
-    <section data-section="venn">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA COMPARATIVO</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Diagrama de Venn: ISO/IEC 27001 y GDPR</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Elementos propios de cada normativa y los elementos comunes que forman la intersección: el eslabón que las
-            conecta dentro de un departamento de Talento Humano.
-          </p>
-        </div>
-      </div>
-
-      <div class="venn-wrap">
-        <svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" role="img"
-          aria-label="Diagrama de Venn comparando ISO 27001 y GDPR">
-          <circle cx="345" cy="230" r="210" fill="#1F7A6C" opacity="0.16" stroke="#1F7A6C" stroke-width="2.5"></circle>
-          <circle cx="555" cy="230" r="210" fill="#C68A2E" opacity="0.18" stroke="#9C6D20" stroke-width="2.5"></circle>
-          <text x="185" y="60" font-size="20" font-weight="800" fill="#155A50">ISO/IEC 27001</text>
-          <text x="655" y="60" font-size="20" font-weight="800" fill="#9C6D20" text-anchor="end">GDPR / RGPD</text>
-          <text x="450" y="430" font-size="13" font-weight="700" fill="#14213D" text-anchor="middle">Elementos comunes
-            (intersecci&oacute;n)</text>
-          <text x="240" y="245" font-size="44" font-weight="900" fill="#155A50" text-anchor="middle"
-            opacity="0.6">A</text>
-          <text x="450" y="245" font-size="44" font-weight="900" fill="#14213D" text-anchor="middle"
-            opacity="0.6">C</text>
-          <text x="660" y="245" font-size="44" font-weight="900" fill="#9C6D20" text-anchor="middle"
-            opacity="0.6">B</text>
-        </svg>
-      </div>
-
-      <div class="venn-legend">
-        <div class="venn-legend-card iso">
-          <div class="venn-letter-badge iso">A</div>
-          <h5>🔷 Solo ISO/IEC 27001</h5>
-          <ul>
-            <li>Sistema de Gestión de Seguridad (SGSI)</li>
-            <li>Ciclo PHVA: Planificar, Hacer, Verificar, Actuar</li>
-            <li>Anexo A: 93 controles (organizacionales, personas, físicos, tecnológicos)</li>
-            <li>Declaración de Aplicabilidad</li>
-            <li>Auditoría interna y certificación</li>
-            <li>Aplica a cualquier organización, sin importar el país</li>
-          </ul>
-        </div>
-        <div class="venn-legend-card common">
-          <div class="venn-letter-badge common">C</div>
-          <h5>🔗 Elementos comunes</h5>
-          <ul>
-            <li>Objetivo: proteger la información y los datos personales</li>
-            <li>Exigen evaluación y gestión de riesgos</li>
-            <li>Requieren documentación de procesos (RAT / Declaración de Aplicabilidad)</li>
-            <li>Buscan la mejora continua de los controles</li>
-            <li>Un SGSI (ISO 27001) facilita el cumplimiento del GDPR</li>
-          </ul>
-        </div>
-        <div class="venn-legend-card gdpr">
-          <div class="venn-letter-badge gdpr">B</div>
-          <h5>🔶 Solo GDPR</h5>
-          <ul>
-            <li>Reglamento de la Unión Europea (2016/679)</li>
-            <li>Protege al titular de los datos personales</li>
-            <li>Consentimiento explícito y minimización de datos</li>
-            <li>Derecho al olvido y portabilidad de datos</li>
-            <li>Notificación de brechas en 72 horas</li>
-            <li>Multas administrativas por incumplimiento</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA -->
     <section data-section="aduana">
       <div class="aduana-wrapper aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -3275,8 +3273,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON
             PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -3321,7 +3318,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span>
           </div>
         </div>
       </div>
@@ -3374,24 +3372,6 @@
         <div id="reportGameTable"></div>
       </div>
 
-      <!-- FIRMAS Y OBSERVACIONES -->
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top: 6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
-      </div>
     </div><!-- /.report-body -->
   </div><!-- /#printReport -->
 
@@ -3399,18 +3379,18 @@
   <script>
     // ---------- Data: item bank shared by the game and the printable cards ----------
     const ITEMS = [
-      { text: "Se define y aplica un proceso de evaluación de riesgos de seguridad de la información, con criterios de aceptación del riesgo.", type: "iso", explain: "Es un requisito propio del SGSI (numeral 6.1.2 de la ISO/IEC 27001): evaluación de riesgos." },
+      { text: "El departamento evalúa riesgos e identifica amenazas como hackers, desastres naturales y fallos internos para proteger la seguridad organizacional de forma integral.", type: "iso", explain: "Es el enfoque del SGSI de la ISO/IEC 27001: evaluar riesgos, identificar amenazas e implementar controles." },
       { text: "Un candidato exige que la empresa elimine permanentemente su hoja de vida y sus datos personales de la base de RR. HH.", type: "gdpr", explain: "Es el ejercicio del 'Derecho al olvido', propio del GDPR." },
-      { text: "Se implementa la política de 'Escritorios limpios y pantallas bloqueadas' para que nadie vea los CV de los candidatos.", type: "iso", explain: "Es un control del Anexo A (7.7 Escritorio despejado y pantalla despejada) de la ISO/IEC 27001." },
+      { text: "Se implementa la política de 'Escritorios limpios y pantallas bloqueadas' para que nadie vea los CV de los candidatos.", type: "iso", explain: "Es la aplicación práctica de la ISO/IEC 27001 en RR. HH.: seguridad organizacional integral para proteger los CV." },
       { text: "Antes de recolectar datos biométricos de los aprendices, se les pide un consentimiento explícito y solo se recoge lo estrictamente necesario.", type: "gdpr", explain: "Consentimiento explícito y minimización de datos son principios centrales del GDPR." },
       { text: "Una base de datos de nómina es hackeada y la empresa debe decidir a quién notificar en las siguientes 72 horas.", type: "gdpr", explain: "El plazo máximo de 72 horas para notificar brechas es una obligación específica del GDPR." },
-      { text: "Se realiza una auditoría interna a intervalos planificados para verificar si el SGSI se implementa y mantiene de manera efectiva.", type: "iso", explain: "La auditoría interna del SGSI está definida en el numeral 9.2 de la ISO/IEC 27001." },
-      { text: "Se protege la información almacenada, procesada o accesible a través de los dispositivos de punto final del usuario, usando cifrado y controles de acceso.", type: "iso", explain: "Corresponde a controles tecnológicos del Anexo A (8.1, 8.24), propios del SGSI." },
-      { text: "RR. HH. mantiene un documento maestro (RAT) que indica qué datos personales recolecta, para qué, dónde se almacenan y cuándo se eliminan, y además evalúa los riesgos de ese tratamiento con controles de acceso y cifrado.", type: "ambas", explain: "El RAT y el consentimiento son obligaciones del GDPR, pero implementarlos con controles de acceso y cifrado exige un SGSI como el de ISO 27001: ambas normativas se combinan." },
+      { text: "Se aplica el ciclo Planificar → Hacer → Verificar → Actuar para lograr la mejora continua del sistema de gestión de la seguridad de la información.", type: "iso", explain: "El ciclo PHVA es el ciclo de mejora continua de la ISO/IEC 27001 (SGSI)." },
+      { text: "Se consulta una referencia de 93 controles agrupados en organizacionales, personas, físicos y tecnológicos para elegir las medidas de protección.", type: "iso", explain: "Es el Anexo A de la ISO/IEC 27001: 93 controles en 4 categorías." },
+      { text: "RR. HH. mantiene un documento maestro (RAT) que indica qué datos personales recolecta, para qué, dónde se almacenan y cuándo se eliminan, y además evalúa los riesgos de ese tratamiento con controles de acceso y cifrado.", type: "ambas", explain: "El RAT es una obligación del GDPR, pero evaluar riesgos e implementar controles de acceso y cifrado corresponde a un SGSI como el de ISO 27001: ambas normativas se combinan." },
       { text: "Un aprendiz solicita trasladar sus datos personales a otra entidad de formación con la que ahora tiene convenio.", type: "gdpr", explain: "Es el derecho a la portabilidad de los datos, propio del GDPR." },
-      { text: "Se establece una Declaración de Aplicabilidad que justifica qué controles del Anexo A se aplican y cuáles se excluyen.", type: "iso", explain: "La Declaración de Aplicabilidad es un entregable exigido por la ISO/IEC 27001 (numeral 6.1.3)." },
-      { text: "Antes de lanzar un nuevo software de seguimiento de productividad, RR. HH. realiza una Evaluación de Impacto (PIA) para revisar si vulnera la privacidad, y de forma paralela evalúa los riesgos de seguridad del propio sistema con el proceso del SGSI.", type: "ambas", explain: "La PIA es una exigencia derivada del GDPR, y la evaluación de riesgos del sistema es un requisito de la ISO/IEC 27001: aquí se aplican ambas de forma conjunta." },
-      { text: "Se aplica cifrado AES-256 y TLS 1.3 para proteger la transmisión de la información entre los servidores de la organización.", type: "iso", explain: "El uso de criptografía (control 8.24 del Anexo A) es un control técnico de la ISO/IEC 27001." }
+      { text: "La empresa implementa políticas y firewalls como controles frente a amenazas como hackers, desastres naturales o fallos internos.", type: "iso", explain: "El SGSI de la ISO/IEC 27001 implementa controles (políticas, firewalls) a partir de la evaluación de riesgos." },
+      { text: "Antes de lanzar un nuevo software de seguimiento de productividad, RR. HH. realiza una Evaluación de Impacto (PIA) para revisar si vulnera la privacidad, y de forma paralela evalúa los riesgos de seguridad del propio sistema con el proceso del SGSI.", type: "ambas", explain: "La PIA es una exigencia del GDPR, y la evaluación de riesgos del SGSI corresponde a la ISO/IEC 27001: aquí se aplican ambas de forma conjunta." },
+      { text: "RR. HH. apoya el cumplimiento de la protección de datos con un sistema de seguridad que construye la fortaleza (muros, guardias, cámaras) mientras se protegen los derechos, la identidad y la privacidad de cada individuo.", type: "ambas", explain: "Es el eslabón perfecto: la ISO 27001 dice cómo construir la fortaleza y el GDPR qué debe protegerse dentro; un SGSI facilita el cumplimiento del GDPR." }
     ];
 
 
@@ -3418,8 +3398,8 @@
     const REG_KEY = 'sena_registro_aprendiz';
     const REG_DEFAULTS = {
       programa: 'Programa Técnico en Talento Humano',
-      centro: 'Centro de Gestión Administrativa',
-      regional: 'Regional Distrito Capital'
+      centro: '',
+      regional: ''
     };
     function loadRegistro() {
       // 1) Datos recién enviados desde index.html en el enlace (#registro=...)
@@ -3542,7 +3522,7 @@
         type: 'tf', topic: 'Confidencialidad',
         prompt: 'La Confidencialidad garantiza que la información solo sea accesible a personas o procesos debidamente autorizados.',
         correct: true,
-        explain: 'Así lo describe la misión: acceso restringido solo a personal robótico autorizado.'
+        explain: 'Garantiza que la información sea accesible únicamente a las personas, entidades o procesos debidamente autorizados.'
       },
       {
         type: 'tf', topic: 'Disponibilidad vs. Integridad',
@@ -3552,7 +3532,7 @@
       },
       {
         type: 'select', topic: 'Autenticidad',
-        prompt: 'La ______ permite verificar la identidad de los usuarios que acceden a los datos y sostiene, junto con la trazabilidad, el llamado "no repudio".',
+        prompt: 'La ______ permite verificar la identidad del usuario que accede, procesa o modifica la información dentro del sistema.',
         options: ['Confidencialidad', 'Integridad', 'Disponibilidad', 'Autenticidad'],
         correctIndex: 3,
         explain: 'La Autenticidad verifica la identidad de quien accede al sistema.'
@@ -3581,7 +3561,7 @@
         chips: [
           { text: 'Escáner de huella dactilar (biometría)', bucket: 0 },
           { text: 'Autenticación multifactor (MFA)', bucket: 1 },
-          { text: 'Sistemas de alimentación ininterrumpida (UPS)', bucket: 0 },
+          { text: 'UPS y sistemas anti-incendios', bucket: 0 },
           { text: 'Cifrado AES-256 y TLS 1.3', bucket: 1 }
         ],
         explain: 'Biometría y UPS protegen equipos físicos (hardware); MFA y cifrado protegen a nivel de software (seguridad lógica).'
@@ -3592,26 +3572,26 @@
       {
         type: 'mcq', topic: 'Plazo de notificación de brechas',
         prompt: '¿Qué normativa exige notificar una brecha de seguridad de datos personales en un plazo máximo de 72 horas?',
-        options: ['ISO/IEC 27001', 'GDPR / RGPD', 'NIST Cybersecurity Framework', 'ISO 9001'],
+        options: ['ISO/IEC 27001', 'GDPR / RGPD', 'Ambas por igual', 'Ninguna de las dos'],
         correctIndex: 1,
         explain: 'El GDPR exige notificar a las autoridades y a los afectados dentro de las 72 horas siguientes a detectar la brecha.'
       },
       {
         type: 'tf', topic: 'Enfoque del GDPR',
-        prompt: 'El GDPR es un reglamento de la Unión Europea centrado en la privacidad y los derechos del titular de los datos personales.',
+        prompt: 'El GDPR (Reglamento General de Protección de Datos) está centrado en la privacidad de la persona, el titular de los datos.',
         correct: true,
-        explain: 'El GDPR (Reglamento UE 2016/679) protege a la persona titular de sus datos.'
+        explain: 'El GDPR se centra en la privacidad de la persona titular de los datos.'
       },
       {
         type: 'tf', topic: 'Objetivo de la ISO 27001',
         prompt: 'El objetivo principal de la ISO/IEC 27001 es exigir el consentimiento explícito del titular antes de recolectar cualquier dato.',
         correct: false,
-        explain: 'Eso corresponde al GDPR. La ISO 27001 se centra en el SGSI: evaluar y tratar riesgos de seguridad.'
+        explain: 'Eso corresponde al GDPR. La ISO 27001 se centra en el SGSI: evaluar riesgos e implementar controles.'
       },
       {
         type: 'select', topic: 'Ciclo PHVA',
         prompt: 'El ciclo de mejora continua en el que se basa la gestión de riesgos de la ISO 27001 se conoce por las siglas ______ (Planificar, Hacer, Verificar, Actuar).',
-        options: ['PHVA', 'SGSI', 'RGPD', 'DAFO'],
+        options: ['PHVA', 'SGSI', 'RGPD', 'RAT'],
         correctIndex: 0,
         explain: 'PHVA: Planificar, Hacer, Verificar, Actuar.'
       },
@@ -3619,25 +3599,25 @@
         type: 'match', topic: 'ISO 27001 vs. GDPR',
         prompt: 'Indica a qué normativa corresponde cada concepto:',
         items: [
-          { left: 'Declaración de Aplicabilidad', correct: 0 },
+          { left: 'Ciclo PHVA de mejora continua', correct: 0 },
           { left: 'Derecho al olvido', correct: 1 },
           { left: 'Anexo A (controles de seguridad)', correct: 0 },
           { left: 'Portabilidad de los datos', correct: 1 }
         ],
         options: ['ISO/IEC 27001', 'GDPR / RGPD'],
-        explain: 'Declaración de Aplicabilidad y Anexo A son de la ISO 27001; Derecho al olvido y portabilidad son del GDPR.'
+        explain: 'El ciclo PHVA y el Anexo A son de la ISO 27001; Derecho al olvido y portabilidad son del GDPR.'
       },
       {
         type: 'drag', topic: 'Clasifica por normativa',
         prompt: 'Arrastra cada elemento a la normativa a la que corresponde:',
         buckets: ['ISO/IEC 27001', 'GDPR / RGPD'],
         chips: [
-          { text: 'Auditoría interna del SGSI', bucket: 0 },
+          { text: 'Política de "Escritorios limpios y pantallas bloqueadas"', bucket: 0 },
           { text: 'Consentimiento explícito del titular', bucket: 1 },
           { text: 'Minimización de datos', bucket: 1 },
-          { text: 'Política de seguridad aprobada por la alta dirección', bucket: 0 }
+          { text: 'Evaluación de riesgos e implementación de controles (políticas, firewalls)', bucket: 0 }
         ],
-        explain: 'Auditoría interna y política de seguridad son de la ISO 27001; consentimiento y minimización son del GDPR.'
+        explain: 'Escritorios limpios y la evaluación de riesgos con controles son de la ISO 27001; consentimiento y minimización son del GDPR.'
       }
     ];
 
@@ -4250,6 +4230,7 @@
       setReg('regPrograma', reg.programa || REG_DEFAULTS.programa);
       setReg('regCentro', reg.centro || REG_DEFAULTS.centro);
       setReg('regRegional', reg.regional || REG_DEFAULTS.regional);
+      setReg('regInstructor', reg.instructor);
 
       // Gráficos del dashboard
       const chartsWrap = document.getElementById('reportCharts');

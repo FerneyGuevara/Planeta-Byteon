@@ -1269,7 +1269,7 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
@@ -2091,14 +2091,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Dato · Información · Conocimiento</button>
         <button data-section="informatica">Sistemas de información</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="partesinteresadas">Partes Interesadas</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2130,7 +2129,7 @@
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial para consultas</button>
             <button data-goto="principal">📖 Material Principal — Datos, información y sistema de información
               (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 3 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — documento HTML y presentación PowerPoint</button>
             <button data-goto="tipos">📚 Dato · Información · Conocimiento — definiciones, tipos y pirámide
               DIKW</button>
             <button data-goto="informatica">💻 Sistemas de información — componentes, tipos, calidad y
@@ -2139,42 +2138,65 @@
             <button data-goto="juego">🎮 Juego — clasifica 12 ejemplos: dato, información o conocimiento</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — versión física del juego</button>
-            <button data-goto="partesinteresadas">👥 Partes Interesadas - Esquema y diagrama de roles</button>
             <button data-goto="aduana">📦 Aduana - Envío de evidencias y acumulador de NEXs</button>
           </div>
         </div>
       </div>
-      <div class="material-grid intro-material-grid">
-        <article class="material-card intro-material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO HTML</span>
-            <h3>Del bit a la toma de decisiones</h3>
-            <p>Recurso interactivo para explorar datos, información y sistemas de información aplicados a la toma de
-              decisiones.</p>
-            <a href="Del%20bit%20a%20la%20toma%20de%20decisiones_%20datos.html" target="_blank" rel="noopener"
-              class="material-btn">Abrir documento ↗</a>
-            <a href="Del%20bit%20a%20la%20toma%20de%20decisiones_%20datos.html"
-              download="Del bit a la toma de decisiones_ datos.html" class="material-btn">Descargar documento ⬇</a>
-            <iframe src="Del%20bit%20a%20la%20toma%20de%20decisiones_%20datos.html" class="intro-file-preview"
-              title="Vista previa de Del bit a la toma de decisiones"></iframe>
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Partes Interesadas</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Estructura visual de las partes interesadas (stakeholders), sus roles, requerimientos e impacto en los
+            sistemas de informaci&oacute;n.
+          </p>
+        </div>
+        <div class="mapamental-actions">
+          <a href="partes%20interesadas.png" target="_blank" class="mapa-btn-open"
+            title="Abrir imagen en pestaña nueva">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            Abrir original
+          </a>
+          <a href="partes%20interesadas.png" download="partes interesadas.png" class="mapa-btn-dl"
+            title="Descargar imagen">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar
+          </a>
+        </div>
+      </div>
+
+      <div class="mapamental-card">
+        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+          <img src="partes%20interesadas.png" alt="Partes Interesadas" class="mapamental-img" id="mapaImg">
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
           </div>
-        </article>
-        <article class="material-card intro-material-card">
-          <div class="material-icon">📊</div>
-          <div class="material-body">
-            <span class="tag">PRESENTACIÓN POWERPOINT</span>
-            <h3>Del Bit a la Decisión</h3>
-            <p>Presentación de apoyo para la actividad sobre datos, información y toma de decisiones. Vista previa
-              convertida a PDF; se conserva el archivo PowerPoint original para descargar.</p>
-            <a href="Del_Bit_a_la_Decisi%C3%B3n.pdf" target="_blank" rel="noopener" class="material-btn">Abrir
-              vista previa ↗</a>
-            <a href="Del_Bit_a_la_Decisi%C3%B3n.pptx" download="Del_Bit_a_la_Decisión.pptx"
-              class="material-btn">Descargar PowerPoint ⬇</a>
-            <iframe src="Del_Bit_a_la_Decisi%C3%B3n.pdf#toolbar=1&navpanes=0" class="intro-file-preview"
-              title="Vista previa de la presentación Del Bit a la Decisión"></iframe>
+        </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Roles</span>
+            <span class="mapa-badge b-secondary">Usuarios</span>
+            <span class="mapa-badge b-tertiary">Organización</span>
           </div>
-        </article>
+          <span class="mapa-note">Imagen: partes interesadas.png</span>
+        </div>
       </div>
     </section>
 
@@ -2209,11 +2231,11 @@
       </div>
     </section>
 
-    <!-- MATERIAL DE APOYO -->
+    <!-- DOCUMENTOS COMPLEMENTARIOS -->
     <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia sobre datos,
-        información y sistemas de información.</p>
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
+      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede al documento HTML y a la presentación PowerPoint de
+        apoyo sobre datos, información y sistemas de información.</p>
       <img src="datos1.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img">
       <div class="material-grid">
         <a href="Datos_Informacion_y_Sistemas_de_Informacion.pdf" target="_blank" class="material-card">
@@ -2244,6 +2266,38 @@
             <span class="material-btn">Abrir documento PDF ↗</span>
           </div>
         </a>
+      </div>
+      <div class="material-grid intro-material-grid">
+        <article class="material-card intro-material-card">
+          <div class="material-icon">📄</div>
+          <div class="material-body">
+            <span class="tag">DOCUMENTO HTML</span>
+            <h3>Del bit a la toma de decisiones</h3>
+            <p>Recurso interactivo para explorar datos, información y sistemas de información aplicados a la toma de
+              decisiones.</p>
+            <a href="Del%20bit%20a%20la%20toma%20de%20decisiones_%20datos.html" target="_blank" rel="noopener"
+              class="material-btn">Abrir documento ↗</a>
+            <a href="Del%20bit%20a%20la%20toma%20de%20decisiones_%20datos.html"
+              download="Del bit a la toma de decisiones_ datos.html" class="material-btn">Descargar documento ⬇</a>
+            <iframe src="Del%20bit%20a%20la%20toma%20de%20decisiones_%20datos.html" class="intro-file-preview"
+              title="Vista previa de Del bit a la toma de decisiones"></iframe>
+          </div>
+        </article>
+        <article class="material-card intro-material-card">
+          <div class="material-icon">📄</div>
+          <div class="material-body">
+            <span class="tag">PRESENTACIÓN POWERPOINT</span>
+            <h3>Del Bit a la Decisión</h3>
+            <p>Presentación de apoyo para la actividad sobre datos, información y toma de decisiones. Vista previa
+              convertida a PDF; se conserva el archivo PowerPoint original para descargar.</p>
+            <a href="Del_Bit_a_la_Decisi%C3%B3n.pdf" target="_blank" rel="noopener" class="material-btn">Abrir
+              vista previa ↗</a>
+            <a href="Del_Bit_a_la_Decisi%C3%B3n.pptx" download="Del_Bit_a_la_Decisión.pptx"
+              class="material-btn">Descargar PowerPoint ⬇</a>
+            <iframe src="Del_Bit_a_la_Decisi%C3%B3n.pdf#toolbar=1&navpanes=0" class="intro-file-preview"
+              title="Vista previa de la presentación Del Bit a la Decisión"></iframe>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -2843,66 +2897,6 @@
       </div>
     </section>
 
-    <!-- PARTES INTERESADAS -->
-    <section data-section="partesinteresadas">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Partes Interesadas</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual de las partes interesadas (stakeholders), sus roles, requerimientos e impacto en los
-            sistemas de informaci&oacute;n.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <a href="partes%20interesadas.png" target="_blank" class="mapa-btn-open"
-            title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original
-          </a>
-          <a href="partes%20interesadas.png" download="partes interesadas.png" class="mapa-btn-dl"
-            title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar
-          </a>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <img src="partes%20interesadas.png" alt="Partes Interesadas" class="mapamental-img" id="mapaImg">
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Roles</span>
-            <span class="mapa-badge b-secondary">Usuarios</span>
-            <span class="mapa-badge b-tertiary">Organización</span>
-          </div>
-          <span class="mapa-note">Imagen: partes interesadas.png</span>
-        </div>
-      </div>
-    </section>
-
     <!-- PESTAÑA ADUANA -->
     <section data-section="aduana">
       <div class="aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -2940,8 +2934,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO
             CON PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -2986,7 +2979,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span>
           </div>
         </div>
       </div>
@@ -3039,24 +3033,6 @@
         <div id="reportGameTable"></div>
       </div>
 
-      <!-- FIRMAS Y OBSERVACIONES -->
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top: 6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
-      </div>
     </div><!-- /.report-body -->
   </div><!-- /#printReport -->
 
@@ -3090,13 +3066,13 @@
     // ---------- Data: item bank shared by the game and the printable cards ----------
     const ITEMS = [
       { text: "El número «42» anotado en una hoja, sin unidad ni contexto.", type: "dato", explain: "No responde a ninguna pregunta: falta saber qué mide (¿42 qué?). Es un dato aislado." },
-      { text: "La cifra «1.250 unidades vendidas» almacenada en una celda de la base de datos.", type: "dato", explain: "Es un registro de un hecho, sin interpretar ni comparar." },
-      { text: "Una lectura cruda de un sensor de temperatura: 37,8, sin unidad ni fecha asociada.", type: "dato", explain: "Es un valor capturado sin contexto, todavía sin procesar." },
+      { text: "El registro «1.250 unidades vendidas» capturado por un sistema de información, sin interpretar ni comparar.", type: "dato", explain: "Es un registro de un hecho, sin interpretar ni comparar." },
+      { text: "Una lectura cruda de un sensor de temperatura capturada por un sistema de información: 37,8, sin unidad ni fecha asociada.", type: "dato", explain: "Es un valor capturado sin contexto, todavía sin procesar." },
       { text: "La cadena de bits 01000001 guardada en un archivo (en ASCII, la letra «A»).", type: "dato", explain: "Es la representación más elemental: bits sin interpretación." },
       { text: "«La temperatura del paciente es de 42 °C»: un valor con unidad y con el contexto de la pregunta.", type: "informacion", explain: "El dato ya tiene contexto y responde a una pregunta (qué y de quién)." },
       { text: "Un reporte que indica que las ventas de septiembre aumentaron 18 % frente a agosto.", type: "informacion", explain: "Los datos se compararon y contextualizaron en el tiempo." },
-      { text: "Un tablero que muestra productos con riesgo de agotamiento por región y los pedidos pendientes.", type: "informacion", explain: "Datos procesados y presentados para responder una necesidad concreta." },
-      { text: "Un informe de nómina que resume las horas extras por área durante el último mes.", type: "informacion", explain: "Datos organizados y agregados que responden quién, qué y cuándo." },
+      { text: "Un tablero de un sistema de información que muestra productos con riesgo de agotamiento por región y pedidos pendientes.", type: "informacion", explain: "Datos procesados y presentados para responder una necesidad concreta." },
+      { text: "Un informe de un sistema de información que resume las horas extras por área durante el último mes.", type: "informacion", explain: "Datos organizados y agregados que responden quién, qué y cuándo." },
       { text: "Decidir reforzar el inventario y la campaña en la región centro, porque allí se concentró el aumento de ventas.", type: "conocimiento", explain: "Es una decisión apoyada en información, experiencia y criterio: el «cómo» actuar." },
       { text: "Un jefe de talento humano que, ante un indicador de rotación alta, sabe qué estrategia de retención aplicar.", type: "conocimiento", explain: "Aplica la información con experiencia y criterio propios." },
       { text: "Saber que 42 °C en una persona es fiebre y aplicar el protocolo de atención correspondiente.", type: "conocimiento", explain: "Combina la información con reglas y experiencia para actuar." },
@@ -3108,8 +3084,8 @@
     const REG_KEY = 'sena_registro_aprendiz';
     const REG_DEFAULTS = {
       programa: 'Programa Técnico en Talento Humano',
-      centro: 'Centro de Gestión Administrativa',
-      regional: 'Regional Distrito Capital'
+      centro: '',
+      regional: ''
     };
     function loadRegistro() {
       // 1) Datos recién enviados desde index.html en el enlace (#registro=...)
@@ -3644,6 +3620,7 @@
       setReg('regPrograma', reg.programa || REG_DEFAULTS.programa);
       setReg('regCentro', reg.centro || REG_DEFAULTS.centro);
       setReg('regRegional', reg.regional || REG_DEFAULTS.regional);
+      setReg('regInstructor', reg.instructor);
 
       // Gráficos del dashboard
       const chartsWrap = document.getElementById('reportCharts');

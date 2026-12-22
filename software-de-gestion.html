@@ -1347,19 +1347,11 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
         text-transform: uppercase;
-      }
-
-      .report-center {
-        font-size: 13pt;
-        font-weight: 900;
-        color: #14213D;
-        margin: 2px 0;
-        line-height: 1.15;
       }
 
       .report-competencia {
@@ -1616,45 +1608,6 @@
       .badge-low {
         background: #FEE2E2 !important;
         color: #991B1B !important;
-      }
-
-      .report-signatures {
-        margin-top: 14px;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-
-      .report-obs {
-        font-size: 8pt;
-        margin-bottom: 12px;
-      }
-
-      .obs-lines {
-        border-bottom: 1px dashed #999;
-        height: 16px;
-        margin-top: 4px;
-      }
-
-      .sig-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 24px;
-        margin-top: 16px;
-      }
-
-      .sig-box {
-        text-align: center;
-      }
-
-      .sig-line {
-        border-bottom: 1px solid #333;
-        margin-bottom: 4px;
-      }
-
-      .sig-label {
-        font-size: 8pt;
-        font-weight: 700;
-        color: #14213D;
       }
 
       /* Registro del aprendiz */
@@ -2540,14 +2493,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Tipos de software</button>
         <button data-section="erp">ERP y conocimiento</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: 12 retos</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2578,20 +2530,177 @@
           <div class="quick-links">
             <button data-goto="lucia">🤖 LucIA — Guía de Inteligencia Artificial por la luna Pliroforía</button>
             <button data-goto="principal">📖 Material Principal — Documento Software de gestión (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 5 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — 5 documentos de referencia en PDF</button>
             <button data-goto="tipos">📚 Tipos de software — gestión, programación y sistema</button>
             <button data-goto="erp">💻 ERP y conocimiento — qué es un ERP, ciclo del conocimiento, IA</button>
             <button data-goto="evaluador">🧭 Evaluador — mide qué tan adecuado es un software</button>
             <button data-goto="juego">🎮 Juego — resuelve 12 retos de software</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — versión física del juego</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental - Esquema conceptual y diagrama completo</button>
             <button data-goto="aduana">🛃 Aduana — Control y verificación de aprendizajes</button>
           </div>
         </div>
       </div>
+      <div style="margin-top:28px;">
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Software de gestión, programación y sistema</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Estructura visual completa de los tres tipos de software (gestión, programación y sistema), sus
+            características, tipos, ejemplos y relaciones.
+          </p>
+        </div>
+        <div class="mapamental-actions">
+          <a href="#" id="mapaOpen" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            Abrir original
+          </a>
+          <a href="#" id="mapaDl" download="MAPA_SOFTWARE_GESTION_PROGRAMACION_SISTEMA.svg" class="mapa-btn-dl"
+            title="Descargar imagen">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar
+          </a>
+        </div>
+      </div>
 
-      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
+      <div class="mapamental-card">
+        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+          <img alt="Mapa Mental - Software de gestión, programación y sistema" class="mapamental-img" id="mapaImg">
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
+          </div>
+        </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Gestión</span>
+            <span class="mapa-badge b-secondary">Programación</span>
+            <span class="mapa-badge b-tertiary">Sistema</span>
+          </div>
+          <span class="mapa-note">Esquema: MAPA_SOFTWARE_GESTION_PROGRAMACION_SISTEMA.SVG</span>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- MATERIAL PRINCIPAL -->
+    <section data-section="principal">
+      <div class="pdf-viewer-header">
+        <div>
+          <span class="tag">DOCUMENTO BASE DE LA MISIÓN</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Software de gestión, de programación y de sistema — Material
+            Principal</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">Lectura central para el desarrollo de la misión. Puedes
+            consultarlo directamente aquí o abrirlo en pantalla completa.</p>
+        </div>
+        <div class="pdf-actions">
+          <a href="Software_de_gesti%C3%B3n.pdf" target="_blank" class="pdf-btn-open">Abrir en ventana nueva ↗</a>
+          <a href="Software_de_gesti%C3%B3n.pdf" download class="pdf-btn-dl">Descargar PDF ⬇</a>
+        </div>
+      </div>
+
+      <div class="pdf-container">
+        <iframe src="Software_de_gesti%C3%B3n.pdf#toolbar=1&navpanes=0" class="pdf-frame"
+          title="Software de gestión PDF">
+          <p>Tu navegador no permite previsualizar el PDF embebido. <a href="Software_de_gesti%C3%B3n.pdf"
+              target="_blank">Haz clic aquí para
+              abrirlo</a>.</p>
+        </iframe>
+      </div>
+    </section>
+
+    <!-- MATERIAL DE APOYO -->
+    <section data-section="material">
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
+      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia y estudio sobre
+        software de gestión, ERP y gestión del conocimiento.</p>
+      <img data-img="sistema" alt="Material de apoyo y lecturas complementarias" class="material-banner-img">
+
+      <div class="material-grid">
+        <a href="563-Texto_del_art%C3%ADculo-1144-2-10-20260505.pdf" target="_blank" class="material-card">
+          <div class="material-icon">📄</div>
+          <div class="material-body">
+            <span class="tag">DOCUMENTO 01</span>
+            <h3>Material de Apoyo No 1</h3>
+            <p>Del conocimiento tácito a la inteligencia artificial — transformaciones en la gestión del conocimiento
+              (Revista Conocimiento Global, 2025).</p>
+            <span class="material-btn">Abrir documento PDF ↗</span>
+          </div>
+        </a>
+
+        <a href="2616-7964-hrce-9-40-444.pdf" target="_blank" class="material-card">
+          <div class="material-icon">📄</div>
+          <div class="material-body">
+            <span class="tag">DOCUMENTO 02</span>
+            <h3>Material de Apoyo No 2</h3>
+            <p>Gestión del conocimiento en el sector público mediante herramientas de inteligencia artificial: una
+              revisión sistemática (Revista Horizontes, 2025).</p>
+            <span class="material-btn">Abrir documento PDF ↗</span>
+          </div>
+        </a>
+
+        <a href="250724-Gestion-del-Conocimiento-como-Activo-Estrategico-en-la-Era-Digital-2.pdf" target="_blank"
+          class="material-card">
+          <div class="material-icon">📄</div>
+          <div class="material-body">
+            <span class="tag">DOCUMENTO 03</span>
+            <h3>Material de Apoyo No 3</h3>
+            <p>Gestión del Conocimiento como activo estratégico en la era digital (INTELIGENIA, 2025).</p>
+            <span class="material-btn">Abrir documento PDF ↗</span>
+          </div>
+        </a>
+
+        <a href="Art_1_en_Plantilla_ConviccionesElimpactodelsoftwaredegesti%C3%B3n.pdf" target="_blank"
+          class="material-card">
+          <div class="material-icon">📄</div>
+          <div class="material-body">
+            <span class="tag">DOCUMENTO 04</span>
+            <h3>Material de Apoyo No 4</h3>
+            <p>El impacto del software de gestión empresarial (ERP y plataformas digitales) en la competitividad de las
+              empresas en el comercio nacional (Convicciones, 2025).</p>
+            <span class="material-btn">Abrir documento PDF ↗</span>
+          </div>
+        </a>
+
+        <a href="Art_Docente_SI_ERP_Def_Cast.pdf" target="_blank" class="material-card">
+          <div class="material-icon">📄</div>
+          <div class="material-body">
+            <span class="tag">DOCUMENTO 05</span>
+            <h3>Material de Apoyo No 5</h3>
+            <p>Sistemas ERP (Enterprise Resources Planning) — qué es y qué no es un ERP (Universitat Politècnica de
+              València).</p>
+            <span class="material-btn">Abrir documento PDF ↗</span>
+          </div>
+        </a>
+
+        <a href="Informe_Software_Gestion_Programacion.pdf" target="_blank" class="material-card">
+          <div class="material-icon">📄</div>
+          <div class="material-body">
+            <span class="tag">DOCUMENTO 0</span>
+            <h3>Material de Apoyo No 6</h3>
+            <p>Informe sobre software de gestión, programación y sistemas con enfoque académico y técnico.</p>
+            <span class="material-btn">Abrir documento PDF ↗</span>
+          </div>
+        </a>
+      </div>
+
       <div class="intro-docs-grid">
         <!-- CUADRO IZQUIERDO: Software de Gestión, Programación y Sistema Investigación Byteon -->
         <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
@@ -2663,108 +2772,6 @@
               title="Previsualización de Byteon HR Software Protocols"></iframe>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- MATERIAL PRINCIPAL -->
-    <section data-section="principal">
-      <div class="pdf-viewer-header">
-        <div>
-          <span class="tag">DOCUMENTO BASE DE LA MISIÓN</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Software de gestión, de programación y de sistema — Material
-            Principal</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">Lectura central para el desarrollo de la misión. Puedes
-            consultarlo directamente aquí o abrirlo en pantalla completa.</p>
-        </div>
-        <div class="pdf-actions">
-          <a href="Software_de_gesti%C3%B3n.pdf" target="_blank" class="pdf-btn-open">Abrir en ventana nueva ↗</a>
-          <a href="Software_de_gesti%C3%B3n.pdf" download class="pdf-btn-dl">Descargar PDF ⬇</a>
-        </div>
-      </div>
-
-      <div class="pdf-container">
-        <iframe src="Software_de_gesti%C3%B3n.pdf#toolbar=1&navpanes=0" class="pdf-frame"
-          title="Software de gestión PDF">
-          <p>Tu navegador no permite previsualizar el PDF embebido. <a href="Software_de_gesti%C3%B3n.pdf"
-              target="_blank">Haz clic aquí para
-              abrirlo</a>.</p>
-        </iframe>
-      </div>
-    </section>
-
-    <!-- MATERIAL DE APOYO -->
-    <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia y estudio sobre
-        software de gestión, ERP y gestión del conocimiento.</p>
-      <img data-img="sistema" alt="Material de apoyo y lecturas complementarias" class="material-banner-img">
-
-      <div class="material-grid">
-        <a href="563-Texto_del_art%C3%ADculo-1144-2-10-20260505.pdf" target="_blank" class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 01</span>
-            <h3>Material de Apoyo No 1</h3>
-            <p>Del conocimiento tácito a la inteligencia artificial — transformaciones en la gestión del conocimiento
-              (Revista Conocimiento Global, 2025).</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
-
-        <a href="2616-7964-hrce-9-40-444.pdf" target="_blank" class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 02</span>
-            <h3>Material de Apoyo No 2</h3>
-            <p>Gestión del conocimiento en el sector público mediante herramientas de inteligencia artificial: una
-              revisión sistemática (Revista Horizontes, 2025).</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
-
-        <a href="250724-Gestion-del-Conocimiento-como-Activo-Estrategico-en-la-Era-Digital-2.pdf" target="_blank"
-          class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 03</span>
-            <h3>Material de Apoyo No 3</h3>
-            <p>Gestión del Conocimiento como activo estratégico en la era digital (INTELIGENIA, 2025).</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
-
-        <a href="Art_1_en_Plantilla_ConviccionesElimpactodelsoftwaredegesti%C3%B3n.pdf" target="_blank"
-          class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 04</span>
-            <h3>Material de Apoyo No 4</h3>
-            <p>El impacto del software de gestión empresarial (ERP y plataformas digitales) en la competitividad de las
-              empresas en el comercio nacional (Convicciones, 2025).</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
-
-        <a href="Art_Docente_SI_ERP_Def_Cast.pdf" target="_blank" class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 05</span>
-            <h3>Material de Apoyo No 5</h3>
-            <p>Sistemas ERP (Enterprise Resources Planning) — qué es y qué no es un ERP (Universitat Politècnica de
-              València).</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
-
-        <a href="Informe_Software_Gestion_Programacion.pdf" target="_blank" class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 0</span>
-            <h3>Material de Apoyo No 6</h3>
-            <p>Informe sobre software de gestión, programación y sistemas con enfoque académico y técnico.</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
       </div>
     </section>
 
@@ -3153,7 +3160,7 @@
           </div>
           <div class="criteria">
             <h4>3. Depuración y diagnóstico</h4>
-            <p>¿Incluye herramientas para encontrar y corregir errores o para analizar el rendimiento del sistema?</p>
+            <p>¿Incluye herramientas para encontrar y corregir errores o para hacer diagnóstico y mantenimiento del sistema?</p>
             <div class="scale">
               <label><input type="radio" name="t3" value="0"> No</label>
               <label><input type="radio" name="t3" value="1"> Parcialmente</label>
@@ -3172,7 +3179,7 @@
           </div>
           <div class="criteria">
             <h4>5. Control de versiones y dependencias</h4>
-            <p>¿Permite controlar cambios, colaborar y administrar bibliotecas o actualizaciones?</p>
+            <p>¿Permite controlar cambios, colaborar y administrar paquetes?</p>
             <div class="scale">
               <label><input type="radio" name="t5" value="0"> No</label>
               <label><input type="radio" name="t5" value="1"> Parcialmente</label>
@@ -3376,63 +3383,7 @@
     </section>
 
     <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Software de gestión, programación y sistema</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual completa de los tres tipos de software (gestión, programación y sistema), sus
-            características, tipos, ejemplos y relaciones.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <a href="#" id="mapaOpen" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original
-          </a>
-          <a href="#" id="mapaDl" download="MAPA_SOFTWARE_GESTION_PROGRAMACION_SISTEMA.svg" class="mapa-btn-dl"
-            title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar
-          </a>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <img alt="Mapa Mental - Software de gestión, programación y sistema" class="mapamental-img" id="mapaImg">
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Gestión</span>
-            <span class="mapa-badge b-secondary">Programación</span>
-            <span class="mapa-badge b-tertiary">Sistema</span>
-          </div>
-          <span class="mapa-note">Esquema: MAPA_SOFTWARE_GESTION_PROGRAMACION_SISTEMA.SVG</span>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- ADUANA -->
     <section data-section="aduana">
@@ -3471,8 +3422,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON
             PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -3517,7 +3467,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span>
           </div>
         </div>
       </div>
@@ -3563,23 +3514,6 @@
         <div id="reportGameTable"></div>
       </div>
 
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top: 6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
-      </div>
     </div><!-- /.report-body -->
   </div><!-- /#printReport -->
 
@@ -3782,7 +3716,7 @@
     }
 
     // Sopa de letras (la palabra se elige de una lista cerrada; no se escribe nada)
-    const WS = { "size": 11, "grid": ["PWWDIORDNAV", "COBXODOOEWJ", "URSVOLJWCMV", "LKAOLQFTLDP", "BDGYJSNEIXH", "MARMPYOCPFO", "MYERIMHESNR", "IWVNLVTMEHE", "CLINUXYFEHV", "HARPSFPIJAE", "NRDLTSKEWQT"], "words": [{ "w": "WORKDAY", "r": 0, "c": 1, "dr": 1, "dc": 0 }, { "w": "ECLIPSE", "r": 1, "c": 8, "dr": 1, "dc": 0 }, { "w": "ANDROID", "r": 0, "c": 9, "dr": 0, "dc": -1 }, { "w": "PYTHON", "r": 9, "c": 6, "dr": -1, "dc": 0 }, { "w": "DRIVER", "r": 10, "c": 2, "dr": -1, "dc": 0 }, { "w": "LINUX", "r": 8, "c": 1, "dr": 0, "dc": 1 }, { "w": "MYSQL", "r": 6, "c": 5, "dr": -1, "dc": 0 }, { "w": "ODOO", "r": 1, "c": 4, "dr": 0, "dc": 1 }] };
+    const WS = { "size": 11, "grid": ["PWWDIORDNAV", "COBXODOOPWJ", "URSVOLJWYMV", "LKAOLQFTCDP", "BDGYJSNEHXH", "MARMPYOCAFO", "MYERIMHERNR", "IWVNLVTMMHE", "CLINUXYFEHV", "HARPSFPIJAE", "NRDLTSKEWQT"], "words": [{ "w": "WORKDAY", "r": 0, "c": 1, "dr": 1, "dc": 0 }, { "w": "PYCHARM", "r": 1, "c": 8, "dr": 1, "dc": 0 }, { "w": "ANDROID", "r": 0, "c": 9, "dr": 0, "dc": -1 }, { "w": "PYTHON", "r": 9, "c": 6, "dr": -1, "dc": 0 }, { "w": "DRIVER", "r": 10, "c": 2, "dr": -1, "dc": 0 }, { "w": "LINUX", "r": 8, "c": 1, "dr": 0, "dc": 1 }, { "w": "MYSQL", "r": 6, "c": 5, "dr": -1, "dc": 0 }, { "w": "ODOO", "r": 1, "c": 4, "dr": 0, "dc": 1 }] };
     function wordSearchQ() {
       let found = {}, active = null, startCell = null, tries = 0, cells = [], chips = {};
       const COLORS = ['#1F7A6C', '#C68A2E', '#D65B4A', '#14213D', '#155A50', '#9C6D20', '#B14536', '#5B6472'];
@@ -3869,7 +3803,7 @@
     // ---------- Banco de 12 retos (uno por estilo de pregunta), con el contenido de los PDF ----------
     function lst(items) { return '<ol type="A">' + items.map(function (i) { return '<li>' + i + '</li>'; }).join('') + '</ol>'; }
 
-    const CODE_OPTS = ['pip', 'npm', 'git', 'gcc', 'gdb', 'maven'];
+    const CODE_OPTS = ['workday', 'npm', 'linux', 'git', 'gcc', 'gdb'];
     const CLOZE_OPTS = ['hardware', 'servicios', 'intermediario', 'usuario', 'aplicaciones', 'compilador', 'versiones', 'inventario'];
     const MATCH_PAIRS = [
       ['Gestión empresarial (ERP)', 'Microsoft Dynamics'],
@@ -3882,8 +3816,8 @@
       ['Visual Studio Code', 'programacion'], ['VMware Workstation', 'sistema'], ['HubSpot', 'gestion'], ['Git', 'programacion'],
       ['Windows Defender', 'sistema'], ['SAP SuccessFactors', 'gestion'], ['Pip', 'programacion'], ['MySQL', 'sistema']
     ];
-    const ORDER_ITEMS = ['Software de gestión contable', 'Software de gestión administrativa (facturas)', 'Sistemas de control de stocks', 'Sistemas MRP (planificación de materiales)', 'Sistemas MRP II (materiales, rutas y recursos)', 'Sistemas ERP (planificación de recursos empresariales)'];
-    const MEM_PAIRS = [['Git', 'Control de versiones'], ['GDB', 'Depurador'], ['NPM', 'Gestor de paquetes'], ['GCC', 'Compilador de C/C++'], ['Visual Studio Code', 'Editor / IDE'], ['Python Interpreter', 'Intérprete']];
+    const ORDER_ITEMS = ['Software de gestión contable', 'Software de gestión administrativa (facturas)', 'Sistemas de control de stocks', 'Sistemas MRP', 'Sistemas MRP II', 'Sistemas ERP (planificación de recursos empresariales)'];
+    const MEM_PAIRS = [['Git', 'Control de versiones'], ['GDB', 'Depurador'], ['NPM', 'Gestor de paquetes'], ['GCC', 'Compilador'], ['Visual Studio Code', 'Editor / IDE'], ['Python Interpreter', 'Intérprete']];
 
     const QUESTIONS = [
       // 1. Única respuesta
@@ -3912,7 +3846,7 @@
             });
             box.appendChild(c);
           },
-          explain: 'El software de sistema actúa como intermediario entre el usuario y el hardware: gestiona recursos como la CPU, la memoria RAM y los dispositivos de entrada/salida, y garantiza la estabilidad y seguridad del sistema.',
+          explain: 'El software de sistema actúa como intermediario entre el usuario y el hardware: gestiona los recursos del hardware y garantiza la estabilidad y seguridad del sistema.',
           paper: '¿Cuál es la función principal del software de sistema?' + lst(['Gestionar los recursos del hardware y ofrecer los servicios esenciales para que otros programas funcionen.', 'Optimizar y automatizar los procesos administrativos de una empresa.', 'Permitir escribir, editar y depurar código fuente.', 'Administrar el seguimiento de clientes y las ventas.']),
           answer: 'A — Gestionar los recursos del hardware y ofrecer servicios esenciales a otros programas.'
         };
@@ -3925,7 +3859,7 @@
         ], true);
         return {
           style: 'Múltiple respuesta', cat: 'gestion',
-          prompt: 'Selecciona <strong>TODAS</strong> las herramientas que corresponden al software de gestión de talento humano (automatiza contratación, nómina y evaluación del desempeño).',
+          prompt: 'Selecciona <strong>TODAS</strong> las herramientas que corresponden al software de gestión de talento humano.',
           render: c.render, check: c.check,
           explain: 'Workday, SAP SuccessFactors y BambooHR son ejemplos de gestión de talento humano. Salesforce es un CRM, Fishbowl es de inventario y GDB es un depurador (software de programación).',
           paper: 'Marca TODAS las herramientas de software de gestión de talento humano:' + lst(['Workday', 'SAP SuccessFactors', 'BambooHR', 'Salesforce', 'Fishbowl', 'GDB']),
@@ -3936,7 +3870,7 @@
       (function () {
         const c = choiceQ([
           { t: 'Interfaz de desarrollo para escribir y editar código.', ok: false },
-          { t: 'Compatibilidad con múltiples lenguajes como Java, Python y C++.', ok: false },
+          { t: 'Compatibilidad con múltiples lenguajes.', ok: false },
           { t: 'Herramientas de depuración para encontrar y corregir errores.', ok: false },
           { t: 'Gestores de versiones para controlar cambios y colaborar en equipo.', ok: false },
           { t: 'Interacción directa con el hardware para gestionar y optimizar los recursos físicos.', ok: true }
@@ -4111,21 +4045,19 @@
       (function () {
         let sels = [];
         const lines = [
-          ['# 1. Instalar una biblioteca de Python', null],
-          [0, ' install requests'],
-          ['# 2. Instalar una dependencia de JavaScript', null],
-          [1, ' install express'],
-          ['# 3. Registrar un cambio en el control de versiones', null],
-          [2, ' commit -m "primer avance"'],
-          ['# 4. Compilar un programa escrito en C++', null],
-          [3, ' programa.cpp -o programa'],
-          ['# 5. Depurar el programa con un depurador', null],
-          [4, ' ./programa']
+          ['# 1. Gestor de paquetes', null],
+          [0, ''],
+          ['# 2. Control de versiones', null],
+          [1, ''],
+          ['# 3. Compilador', null],
+          [2, ''],
+          ['# 4. Depurador', null],
+          [3, '']
         ];
-        const ans = ['pip', 'npm', 'git', 'gcc', 'gdb'];
+        const ans = ['npm', 'git', 'gcc', 'gdb'];
         return {
           style: 'Completar código con lista desplegable', cat: 'programacion',
-          prompt: 'Completa cada comando eligiendo la <strong>herramienta de software de programación</strong> correcta.',
+          prompt: 'Completa cada línea eligiendo la <strong>herramienta de software de programación</strong> correcta.',
           render: function (box) {
             sels = [];
             const pre = el('div', 'q-code');
@@ -4155,9 +4087,9 @@
             });
             return any ? { ok: all, msg: all ? '' : 'Herramientas correctas, en orden: ' + ans.join(', ') + '.' } : null;
           },
-          explain: 'Pip es el gestor de paquetes de Python, NPM el de JavaScript, Git controla versiones, GCC compila C/C++ y GDB es un depurador.',
-          paper: 'Completa cada comando con: pip, npm, git, gcc, gdb o maven. 1) ____ install requests (Python) · 2) ____ install express (JavaScript) · 3) ____ commit -m "primer avance" · 4) ____ programa.cpp -o programa (C++) · 5) ____ ./programa (depurar)',
-          answer: '1 pip, 2 npm, 3 git, 4 gcc, 5 gdb.'
+          explain: 'NPM es un gestor de paquetes, Git es control de versiones, GCC es un compilador y GDB es un depurador.',
+          paper: 'Escribe la herramienta de cada categoría: 1) Gestor de paquetes · 2) Control de versiones · 3) Compilador · 4) Depurador. Opciones: Workday, NPM, Linux, Git, GCC, GDB.',
+          answer: '1 npm, 2 git, 3 gcc, 4 gdb.'
         };
       })(),
       // 9. Concéntrese: tarjetas para voltear
@@ -4194,8 +4126,8 @@
             box.appendChild(info);
             box.appendChild(grid);
           },
-          explain: 'Parejas: Git – control de versiones; GDB – depurador; NPM – gestor de paquetes; GCC – compilador de C/C++; Visual Studio Code – editor/IDE; Python Interpreter – intérprete.',
-          paper: 'Une cada herramienta con su tipo: 1) Git · 2) GDB · 3) NPM · 4) GCC · 5) Visual Studio Code · 6) Python Interpreter. Tipos: A) Editor/IDE · B) Depurador · C) Intérprete · D) Gestor de paquetes · E) Compilador de C/C++ · F) Control de versiones.',
+          explain: 'Parejas: Git – control de versiones; GDB – depurador; NPM – gestor de paquetes; GCC – compilador; Visual Studio Code – editor/IDE; Python Interpreter – intérprete.',
+          paper: 'Une cada herramienta con su tipo: 1) Git · 2) GDB · 3) NPM · 4) GCC · 5) Visual Studio Code · 6) Python Interpreter. Tipos: A) Editor/IDE · B) Depurador · C) Intérprete · D) Gestor de paquetes · E) Compilador · F) Control de versiones.',
           answer: '1-F, 2-B, 3-D, 4-E, 5-A, 6-C.'
         };
       })(),
@@ -4205,19 +4137,19 @@
           hint: 'Arrastra cada tipo de software de sistema hasta sus ejemplos (también puedes tocar la ficha y luego la casilla). Sobra una ficha.',
           chips: [{ id: 'so', t: 'Sistemas operativos' }, { id: 'drv', t: 'Controladores (drivers)' }, { id: 'diag', t: 'Diagnóstico y mantenimiento' }, { id: 'virt', t: 'Virtualización' }, { id: 'bd', t: 'Gestores de bases de datos' }, { id: 'ide', t: 'Compiladores e intérpretes' }],
           slots: [
-            { left: 'Windows 10, Ubuntu Linux, macOS Ventura, Android 13', answer: 'so' },
-            { left: 'NVIDIA GeForce Driver, Realtek Audio Driver, HP Printer Driver', answer: 'drv' },
-            { left: 'Windows Task Manager, CPU-Z, Speccy', answer: 'diag' },
+            { left: 'Windows, Linux, macOS, Android', answer: 'so' },
+            { left: 'NVIDIA GeForce, Realtek Audio, HP Printer', answer: 'drv' },
+            { left: 'CCleaner, Norton Utilities, Windows Defender', answer: 'diag' },
             { left: 'VMware Workstation, Oracle VirtualBox, Microsoft Hyper-V', answer: 'virt' },
-            { left: 'Access, Microsoft SQL Server, MySQL, MongoDB', answer: 'bd' }
+            { left: 'MySQL, PostgreSQL, Oracle Database, MongoDB', answer: 'bd' }
           ]
         });
         return {
           style: 'Arrastrar y soltar interactivo', cat: 'sistema',
           prompt: 'Relaciona cada <strong>tipo de software de sistema</strong> con sus ejemplos.',
           render: d.render, check: d.check,
-          explain: 'Sistemas operativos (Windows, Ubuntu, macOS, Android); controladores (NVIDIA, Realtek, HP); diagnóstico y mantenimiento (Task Manager, CPU-Z, Speccy); virtualización (VMware, VirtualBox, Hyper-V); gestores de bases de datos (Access, SQL Server, MySQL, MongoDB). «Compiladores e intérpretes» es software de programación.',
-          paper: 'Une cada tipo con sus ejemplos: 1) Windows, Ubuntu, macOS, Android · 2) NVIDIA, Realtek, HP Printer Driver · 3) Task Manager, CPU-Z, Speccy · 4) VMware, VirtualBox, Hyper-V · 5) Access, SQL Server, MySQL, MongoDB. Tipos: A) Gestores de bases de datos · B) Virtualización · C) Sistemas operativos · D) Diagnóstico y mantenimiento · E) Controladores · F) Compiladores (sobra una).',
+          explain: 'Sistemas operativos (Windows, Linux, macOS, Android); controladores (NVIDIA, Realtek, HP); diagnóstico y mantenimiento (CCleaner, Norton Utilities, Windows Defender); virtualización (VMware, VirtualBox, Hyper-V); gestores de bases de datos (MySQL, PostgreSQL, Oracle Database, MongoDB). «Compiladores e intérpretes» es software de programación.',
+          paper: 'Une cada tipo con sus ejemplos: 1) Windows, Linux, macOS, Android · 2) NVIDIA, Realtek, HP Printer Driver · 3) CCleaner, Norton Utilities, Windows Defender · 4) VMware, VirtualBox, Hyper-V · 5) MySQL, PostgreSQL, Oracle Database, MongoDB. Tipos: A) Gestores de bases de datos · B) Virtualización · C) Sistemas operativos · D) Diagnóstico y mantenimiento · E) Controladores · F) Compiladores (sobra una).',
           answer: '1-C, 2-E, 3-D, 4-B, 5-A (F sobra: es software de programación).'
         };
       })(),
@@ -4228,9 +4160,9 @@
           style: 'Sopa de letras (palabras de una lista cerrada)', cat: 'programacion',
           prompt: 'Encuentra las <strong>8 palabras</strong> de la lista: son nombres de software de los tres tipos estudiados.',
           render: w.render, check: w.check,
-          explain: 'Las palabras son WORKDAY (gestión de talento humano), ODOO (inventario), PYTHON (lenguaje/intérprete), ECLIPSE (IDE), LINUX y ANDROID (sistemas operativos), DRIVER (controlador) y MYSQL (gestor de bases de datos).',
-          paper: 'Sopa de letras (versión en línea): encuentra WORKDAY, ODOO, PYTHON, ECLIPSE, LINUX, ANDROID, DRIVER y MYSQL. Después, escribe a qué tipo de software pertenece cada palabra.',
-          answer: 'WORKDAY (gestión) · ODOO (gestión) · PYTHON (programación) · ECLIPSE (programación) · LINUX (sistema) · ANDROID (sistema) · DRIVER (sistema) · MYSQL (sistema).'
+          explain: 'Las palabras son WORKDAY (gestión de talento humano), ODOO (inventario), PYTHON (lenguaje/intérprete), PYCHARM (IDE), LINUX y ANDROID (sistemas operativos), DRIVER (controlador) y MYSQL (gestor de bases de datos).',
+          paper: 'Sopa de letras (versión en línea): encuentra WORKDAY, ODOO, PYTHON, PYCHARM, LINUX, ANDROID, DRIVER y MYSQL. Después, escribe a qué tipo de software pertenece cada palabra.',
+          answer: 'WORKDAY (gestión) · ODOO (gestión) · PYTHON (programación) · PYCHARM (programación) · LINUX (sistema) · ANDROID (sistema) · DRIVER (sistema) · MYSQL (sistema).'
         };
       })(),
       // 12. Estudio de caso con soluciones por arrastrar y soltar
@@ -4243,7 +4175,7 @@
             { id: 'cap', t: 'Capacitación continua y liderazgo comprometido con el cambio' },
             { id: 'inv', t: 'Software de gestión de inventario' },
             { id: 'med', t: 'Desarrollar un programa a medida para cada área' },
-            { id: 'ant', t: 'Instalar un antivirus en todos los equipos' }
+            { id: 'ant', t: 'Instalar controladores (drivers) en todos los equipos' }
           ],
           slots: [
             { left: '<strong>Problema 1:</strong> los procesos están fragmentados y cada área maneja su propia información.', answer: 'erp' },
@@ -4256,7 +4188,7 @@
           style: 'Estudio de caso con soluciones por arrastrar y soltar', cat: 'gestion',
           prompt: '<strong>Caso:</strong> una PYME del comercio nacional opera con procesos fragmentados, manejo manual de la información y poca integración entre contabilidad, ventas e inventarios. Quiere digitalizarse, pero su personal tiene pocas habilidades digitales. Propón las soluciones.',
           render: d.render, check: d.check,
-          explain: 'Un ERP integra las áreas en una única plataforma; un CRM gestiona clientes y ventas; el software de inventario elimina el registro manual; y la capacitación continua con liderazgo supera la resistencia al cambio y la falta de habilidades digitales. Un programa a medida no es un ERP y un antivirus no resuelve estos problemas de gestión.',
+          explain: 'Un ERP integra las áreas en una única plataforma; un CRM gestiona clientes y ventas; el software de inventario elimina el registro manual; y la capacitación continua con liderazgo supera la resistencia al cambio y la falta de habilidades digitales. Un programa a medida no es un ERP y instalar controladores no resuelve estos problemas de gestión.',
           paper: 'Caso: una PYME tiene procesos fragmentados, registro manual de inventarios, poco seguimiento de clientes y personal con pocas habilidades digitales. Une cada problema con su solución: 1) Procesos fragmentados · 2) Sin seguimiento de clientes · 3) Resistencia al cambio · 4) Stock manual. Soluciones: A) CRM · B) Software de inventario · C) ERP modular con base de datos única · D) Capacitación continua y liderazgo · E) Programa a medida (sobra) · F) Antivirus (sobra).',
           answer: '1-C, 2-A, 3-D, 4-B (E y F sobran).'
         };
@@ -4811,6 +4743,7 @@
       setReg('regPrograma', reg.programa || REG_DEFAULTS.programa);
       setReg('regCentro', reg.centro || REG_DEFAULTS.centro);
       setReg('regRegional', reg.regional || REG_DEFAULTS.regional);
+      setReg('regInstructor', reg.instructor);
 
       // Gráficos del dashboard
       const chartsWrap = document.getElementById('reportCharts');

@@ -1170,7 +1170,7 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
@@ -1628,7 +1628,7 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="material-principal">Material Principal</button>
-        <button data-section="material-apoyo">Material de apoyo</button>
+        <button data-section="material-apoyo">Documentos Complementarios</button>
         <button data-section="tipos">Tipos de técnicas</button>
         <button data-section="primarias">Métodos Primarios</button>
         <button data-section="secundarios">Métodos Secundarios</button>
@@ -1636,9 +1636,8 @@
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
-        <button data-section="mapa-conceptual">Mapa Conceptual</button>
-        <button data-section="aduana">Aduana</button>
         <button data-section="fisica">Actividad presencial</button>
+        <button data-section="aduana">Aduana</button>
       </nav>
     </div>
   </div>
@@ -1670,7 +1669,7 @@
             <button data-goto="material-principal" class="quick-nav-btn">
               📖 Material Principal — Contenido formativo central</button>
             <button data-goto="material-apoyo" class="quick-nav-btn">
-              📑 Material de apoyo — Recursos complementarios</button>
+              📑 Documentos Complementarios — Recursos complementarios</button>
             <button data-goto="tipos" class="quick-nav-btn">
               📚 Tipos de técnicas — Cualitativas, cuantitativas y mixtas</button>
             <button data-goto="primarias" class="quick-nav-btn">
@@ -1685,74 +1684,156 @@
               🎮 Juego — Clasifica métodos de recolección</button>
             <button data-goto="dashboard" class="quick-nav-btn">
               📊 Dashboard — Resultados y progreso</button>
-            <button data-goto="mapa-conceptual" class="quick-nav-btn">
-              🗺️ Mapa Conceptual — Visualización interactiva y relaciones</button>
-            <button data-goto="aduana" class="quick-nav-btn">
-              📦 Aduana — Envío de evidencias y acumulador de NEXs</button>
             <button data-goto="fisica" class="quick-nav-btn">
               ✋ Actividad presencial — Taller de roles</button>
+            <button data-goto="aduana" class="quick-nav-btn">
+              📦 Aduana — Envío de evidencias y acumulador de NEXs</button>
           </div>
         </div>
       </div>
 
-      <div class="intro-resource-grid">
-        <article class="apoyo-card intro-resource-card">
-          <div>
-            <div class="apoyo-card-header">
-              <div class="apoyo-icon">📄</div>
-              <div>
-                <h3 class="apoyo-card-title">Material de apoyo No 4</h3>
-                <span class="tag" style="color:var(--teal);">GUÍA FORMATIVA</span>
-              </div>
-            </div>
-            <p style="font-size:0.88rem;color:var(--ink-soft);margin-bottom:8px;">
-              Guía para la recolección de información en procesos de talento humano.
-            </p>
-            <div class="apoyo-card-file">Recoleccion_de_informacion_talento_humano.html</div>
-            <iframe id="introGuidePreview" class="intro-resource-preview"
-              src="Recoleccion_de_informacion_talento_humano.html"
-              title="Previsualización de la guía de recolección de información"></iframe>
-          </div>
-          <div class="intro-resource-actions">
-            <a href="Recoleccion_de_informacion_talento_humano.html" target="_blank" rel="noopener noreferrer"
-              class="btn-pdf-action primary">Abrir ↗</a>
-            <a href="Recoleccion_de_informacion_talento_humano.html"
-              download="Recoleccion_de_informacion_talento_humano.html" class="btn-pdf-action secondary">
-              Descargar ⬇
-            </a>
-            <button type="button" class="btn-pdf-action secondary" data-print-frame="introGuidePreview">
-              Imprimir
-            </button>
-          </div>
-        </article>
+      <h2 style="font-size:1.5rem;margin:30px 0 6px;">Mapa Conceptual: Técnicas de Recolección de Información</h2>
+      <p style="color:var(--ink-soft);margin-bottom:22px;">Visualización interactiva de los conceptos clave y sus
+        relaciones.</p>
 
-        <article class="apoyo-card intro-resource-card">
-          <div>
-            <div class="apoyo-card-header">
-              <div class="apoyo-icon">📑</div>
-              <div>
-                <h3 class="apoyo-card-title">Material de apoyo No 5</h3>
-                <span class="tag" style="color:var(--teal);">PRESENTACIÓN</span>
-              </div>
-            </div>
-            <p style="font-size:0.88rem;color:var(--ink-soft);margin-bottom:8px;">
-              Presentación del protocolo de talento humano de Byteon Cyber.
-            </p>
-            <div class="apoyo-card-file">Byteon_Cyber_HR_Protocol.pdf</div>
-            <iframe id="introProtocolPreview" class="intro-resource-preview"
-              src="Byteon_Cyber_HR_Protocol.pdf#toolbar=1&navpanes=0"
-              title="Previsualización de la presentación Byteon Cyber HR Protocol"></iframe>
-          </div>
-          <div class="intro-resource-actions">
-            <a href="Byteon_Cyber_HR_Protocol.pdf" target="_blank" rel="noopener noreferrer"
-              class="btn-pdf-action primary">Abrir ↗</a>
-            <a href="Byteon_Cyber_HR_Protocol.pdf" download="Byteon_Cyber_HR_Protocol.pdf"
-              class="btn-pdf-action secondary">Descargar ⬇</a>
-            <button type="button" class="btn-pdf-action secondary" data-print-frame="introProtocolPreview">
-              Imprimir
-            </button>
-          </div>
-        </article>
+      <div class="card-basic">
+        <svg viewBox="0 0 1200 800"
+          style="width:100%;height:auto;max-height:700px;background:#FAFBFC;border-radius:8px;">
+          <!-- Título principal -->
+          <rect x="450" y="20" width="300" height="60" fill="#14213D" rx="8" />
+          <text x="600" y="55" text-anchor="middle" fill="white" font-size="18" font-weight="bold">Técnicas de
+            Recolección</text>
+
+          <!-- Métodos Primarios -->
+          <rect x="100" y="150" width="280" height="50" fill="#1F7A6C" rx="6" />
+          <text x="240" y="180" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Métodos
+            Primarios</text>
+
+          <!-- Sub-elementos primarios -->
+          <rect x="50" y="240" width="140" height="40" fill="#E8F4F2" stroke="#1F7A6C" stroke-width="2" rx="4" />
+          <text x="120" y="265" text-anchor="middle" fill="#155A50" font-size="13" font-weight="600">Entrevistas</text>
+
+          <rect x="210" y="240" width="140" height="40" fill="#E8F4F2" stroke="#1F7A6C" stroke-width="2" rx="4" />
+          <text x="280" y="265" text-anchor="middle" fill="#155A50" font-size="13" font-weight="600">Encuestas</text>
+
+          <rect x="50" y="300" width="140" height="40" fill="#E8F4F2" stroke="#1F7A6C" stroke-width="2" rx="4" />
+          <text x="120" y="325" text-anchor="middle" fill="#155A50" font-size="13" font-weight="600">Observación</text>
+
+          <rect x="210" y="300" width="140" height="40" fill="#E8F4F2" stroke="#1F7A6C" stroke-width="2" rx="4" />
+          <text x="280" y="325" text-anchor="middle" fill="#155A50" font-size="13" font-weight="600">Grupos
+            Focales</text>
+
+          <!-- Métodos Secundarios -->
+          <rect x="820" y="150" width="280" height="50" fill="#C68A2E" rx="6" />
+          <text x="960" y="180" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Métodos
+            Secundarios</text>
+
+          <!-- Sub-elementos secundarios -->
+          <rect x="810" y="240" width="160" height="40" fill="#FBF1E0" stroke="#C68A2E" stroke-width="2" rx="4" />
+          <text x="890" y="265" text-anchor="middle" fill="#9C6D20" font-size="13" font-weight="600">Revisión
+            Literatura</text>
+
+          <rect x="990" y="240" width="160" height="40" fill="#FBF1E0" stroke="#C68A2E" stroke-width="2" rx="4" />
+          <text x="1070" y="265" text-anchor="middle" fill="#9C6D20" font-size="13" font-weight="600">Bases de
+            Datos</text>
+
+          <rect x="810" y="300" width="160" height="40" fill="#FBF1E0" stroke="#C68A2E" stroke-width="2" rx="4" />
+          <text x="890" y="325" text-anchor="middle" fill="#9C6D20" font-size="13" font-weight="600">Informes
+            Previos</text>
+
+          <rect x="990" y="300" width="160" height="40" fill="#FBF1E0" stroke="#C68A2E" stroke-width="2" rx="4" />
+          <text x="1070" y="325" text-anchor="middle" fill="#9C6D20" font-size="13" font-weight="600">Análisis
+            Documental</text>
+
+          <!-- Métodos Mixtos (centro) -->
+          <rect x="470" y="250" width="260" height="50" fill="#D65B4A" rx="6" />
+          <text x="600" y="280" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Métodos
+            Mixtos</text>
+
+          <rect x="480" y="320" width="240" height="35" fill="#FBEAE7" stroke="#D65B4A" stroke-width="2" rx="4" />
+          <text x="600" y="342" text-anchor="middle" fill="#B14536" font-size="12" font-weight="600">Combinan Primarios
+            + Secundarios</text>
+
+          <!-- Clasificación por tipo de datos -->
+          <rect x="150" y="450" width="200" height="50" fill="#14213D" rx="6" />
+          <text x="250" y="480" text-anchor="middle" fill="white" font-size="15" font-weight="bold">Cualitativos</text>
+
+          <rect x="500" y="450" width="200" height="50" fill="#14213D" rx="6" />
+          <text x="600" y="480" text-anchor="middle" fill="white" font-size="15" font-weight="bold">Cuantitativos</text>
+
+          <rect x="850" y="450" width="200" height="50" fill="#14213D" rx="6" />
+          <text x="950" y="480" text-anchor="middle" fill="white" font-size="15" font-weight="bold">Mixtos</text>
+
+          <!-- Características cualitativos -->
+          <text x="250" y="530" text-anchor="middle" fill="#5B6472" font-size="11">• Profundidad</text>
+          <text x="250" y="550" text-anchor="middle" fill="#5B6472" font-size="11">• Contexto social</text>
+          <text x="250" y="570" text-anchor="middle" fill="#5B6472" font-size="11">• Significados</text>
+
+          <!-- Características cuantitativos -->
+          <text x="600" y="530" text-anchor="middle" fill="#5B6472" font-size="11">• Números exactos</text>
+          <text x="600" y="550" text-anchor="middle" fill="#5B6472" font-size="11">• Estadística</text>
+          <text x="600" y="570" text-anchor="middle" fill="#5B6472" font-size="11">• Medición</text>
+
+          <!-- Características mixtos -->
+          <text x="950" y="530" text-anchor="middle" fill="#5B6472" font-size="11">• Visión completa</text>
+          <text x="950" y="550" text-anchor="middle" fill="#5B6472" font-size="11">• Triangulación</text>
+          <text x="950" y="570" text-anchor="middle" fill="#5B6472" font-size="11">• Validez aumentada</text>
+
+          <!-- Aplicaciones -->
+          <rect x="400" y="620" width="400" height="50" fill="#1F7A6C" rx="6" />
+          <text x="600" y="650" text-anchor="middle" fill="white" font-size="15" font-weight="bold">Aplicaciones en
+            Talento Humano</text>
+
+          <text x="300" y="710" text-anchor="middle" fill="#5B6472" font-size="11">Análisis de puestos</text>
+          <text x="500" y="710" text-anchor="middle" fill="#5B6472" font-size="11">Clima laboral</text>
+          <text x="700" y="710" text-anchor="middle" fill="#5B6472" font-size="11">Capacitación</text>
+          <text x="900" y="710" text-anchor="middle" fill="#5B6472" font-size="11">Entrevistas de salida</text>
+
+          <text x="400" y="735" text-anchor="middle" fill="#5B6472" font-size="11">Evaluación de desempeño</text>
+          <text x="800" y="735" text-anchor="middle" fill="#5B6472" font-size="11">Selección de personal</text>
+
+          <!-- Líneas de conexión -->
+          <line x1="600" y1="80" x2="240" y2="150" stroke="#14213D" stroke-width="2" stroke-dasharray="5,5" />
+          <line x1="600" y1="80" x2="960" y2="150" stroke="#14213D" stroke-width="2" stroke-dasharray="5,5" />
+          <line x1="600" y1="80" x2="600" y2="250" stroke="#14213D" stroke-width="2" stroke-dasharray="5,5" />
+
+          <line x1="240" y1="200" x2="120" y2="240" stroke="#1F7A6C" stroke-width="1.5" />
+          <line x1="240" y1="200" x2="280" y2="240" stroke="#1F7A6C" stroke-width="1.5" />
+          <line x1="240" y1="200" x2="120" y2="300" stroke="#1F7A6C" stroke-width="1.5" />
+          <line x1="240" y1="200" x2="280" y2="300" stroke="#1F7A6C" stroke-width="1.5" />
+
+          <line x1="960" y1="200" x2="890" y2="240" stroke="#C68A2E" stroke-width="1.5" />
+          <line x1="960" y1="200" x2="1070" y2="240" stroke="#C68A2E" stroke-width="1.5" />
+          <line x1="960" y1="200" x2="890" y2="300" stroke="#C68A2E" stroke-width="1.5" />
+          <line x1="960" y1="200" x2="1070" y2="300" stroke="#C68A2E" stroke-width="1.5" />
+
+          <line x1="250" y1="355" x2="250" y2="450" stroke="#1F7A6C" stroke-width="2" opacity="0.3" />
+          <line x1="600" y1="355" x2="600" y2="450" stroke="#D65B4A" stroke-width="2" opacity="0.3" />
+          <line x1="950" y1="340" x2="950" y2="450" stroke="#C68A2E" stroke-width="2" opacity="0.3" />
+
+          <line x1="250" y1="500" x2="450" y2="620" stroke="#14213D" stroke-width="1.5" stroke-dasharray="3,3"
+            opacity="0.4" />
+          <line x1="600" y1="500" x2="600" y2="620" stroke="#14213D" stroke-width="1.5" stroke-dasharray="3,3"
+            opacity="0.4" />
+          <line x1="950" y1="500" x2="750" y2="620" stroke="#14213D" stroke-width="1.5" stroke-dasharray="3,3"
+            opacity="0.4" />
+        </svg>
+
+        <div
+          style="margin-top:24px;padding:20px;background:#F6F8FA;border-radius:8px;border-left:4px solid var(--teal);">
+          <h3 style="font-size:1.05rem;margin-bottom:12px;color:var(--navy);">💡 Interpretación del Mapa</h3>
+          <p style="margin-bottom:8px;">Este mapa conceptual ilustra las relaciones entre los diferentes tipos de
+            técnicas de recolección de información:</p>
+          <ul style="padding-left:20px;font-size:0.92rem;line-height:1.6;">
+            <li><strong>Métodos Primarios (verde):</strong> Datos originales obtenidos directamente de la fuente</li>
+            <li><strong>Métodos Secundarios (dorado):</strong> Datos ya existentes y documentados</li>
+            <li><strong>Métodos Mixtos (coral):</strong> Combinación estratégica de ambos enfoques</li>
+            <li><strong>Clasificación por datos:</strong> Cada método puede ser cualitativo, cuantitativo o mixto según
+              el tipo de información que recopila</li>
+            <li><strong>Aplicaciones prácticas:</strong> Todos estos métodos convergen en aplicaciones específicas de
+              gestión del talento humano</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -1858,14 +1939,14 @@
       </div>
     </section>
 
-    <!-- MATERIAL DE APOYO -->
+    <!-- DOCUMENTOS COMPLEMENTARIOS -->
     <section data-section="material-apoyo">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de Apoyo</h2>
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
       <p style="color:var(--ink-soft);margin-bottom:18px;">
         Selecciona cualquiera de los siguientes cajones para abrir y consultar el documento PDF correspondiente en una
         nueva pestaña:
       </p>
-      <img src="recoleccion2.png" alt="Material de Apoyo"
+      <img src="recoleccion2.png" alt="Documentos Complementarios"
         style="max-width:100%;height:auto;display:block;border-radius:10px;margin-bottom:20px;box-shadow:0 4px 14px rgba(0,0,0,0.08);border:1px solid var(--border-cool);">
 
       <div class="apoyo-grid">
@@ -1932,6 +2013,66 @@
             <span style="font-size:0.8rem;color:var(--ink-soft);">PDF</span>
           </div>
         </a>
+      </div>
+
+      <div class="intro-resource-grid">
+        <article class="apoyo-card intro-resource-card">
+          <div>
+            <div class="apoyo-card-header">
+              <div class="apoyo-icon">📄</div>
+              <div>
+                <h3 class="apoyo-card-title">Material de apoyo No 4</h3>
+                <span class="tag" style="color:var(--teal);">GUÍA FORMATIVA</span>
+              </div>
+            </div>
+            <p style="font-size:0.88rem;color:var(--ink-soft);margin-bottom:8px;">
+              Guía para la recolección de información en procesos de talento humano.
+            </p>
+            <div class="apoyo-card-file">Recoleccion_de_informacion_talento_humano.html</div>
+            <iframe id="introGuidePreview" class="intro-resource-preview"
+              src="Recoleccion_de_informacion_talento_humano.html"
+              title="Previsualización de la guía de recolección de información"></iframe>
+          </div>
+          <div class="intro-resource-actions">
+            <a href="Recoleccion_de_informacion_talento_humano.html" target="_blank" rel="noopener noreferrer"
+              class="btn-pdf-action primary">Abrir ↗</a>
+            <a href="Recoleccion_de_informacion_talento_humano.html"
+              download="Recoleccion_de_informacion_talento_humano.html" class="btn-pdf-action secondary">
+              Descargar ⬇
+            </a>
+            <button type="button" class="btn-pdf-action secondary" data-print-frame="introGuidePreview">
+              Imprimir
+            </button>
+          </div>
+        </article>
+
+        <article class="apoyo-card intro-resource-card">
+          <div>
+            <div class="apoyo-card-header">
+              <div class="apoyo-icon">📑</div>
+              <div>
+                <h3 class="apoyo-card-title">Material de apoyo No 5</h3>
+                <span class="tag" style="color:var(--teal);">PRESENTACIÓN</span>
+              </div>
+            </div>
+            <p style="font-size:0.88rem;color:var(--ink-soft);margin-bottom:8px;">
+              Presentación del protocolo de talento humano de Byteon Cyber.
+            </p>
+            <div class="apoyo-card-file">Byteon_Cyber_HR_Protocol.pdf</div>
+            <iframe id="introProtocolPreview" class="intro-resource-preview"
+              src="Byteon_Cyber_HR_Protocol.pdf#toolbar=1&navpanes=0"
+              title="Previsualización de la presentación Byteon Cyber HR Protocol"></iframe>
+          </div>
+          <div class="intro-resource-actions">
+            <a href="Byteon_Cyber_HR_Protocol.pdf" target="_blank" rel="noopener noreferrer"
+              class="btn-pdf-action primary">Abrir ↗</a>
+            <a href="Byteon_Cyber_HR_Protocol.pdf" download="Byteon_Cyber_HR_Protocol.pdf"
+              class="btn-pdf-action secondary">Descargar ⬇</a>
+            <button type="button" class="btn-pdf-action secondary" data-print-frame="introProtocolPreview">
+              Imprimir
+            </button>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -2396,12 +2537,14 @@
           </div>
 
           <div class="criteria">
-            <h4>8. ¿Cuál es la ventaja de usar datos secundarios antes de recolectar primarios?</h4>
+            <h4>8. ¿Cuál es una ventaja del análisis documental como método secundario?</h4>
             <div class="scale">
-              <label><input type="radio" name="a8" value="0"> Siempre son más exactos</label>
-              <label><input type="radio" name="a8" value="2"> Permiten contextualizar y enfocar mejor la nueva
-                recolección</label>
-              <label><input type="radio" name="a8" value="0"> Evitan tener que hacer trabajo de campo</label>
+              <label><input type="radio" name="a8" value="0"> Ofrece información diseñada a la medida del objetivo
+                específico</label>
+              <label><input type="radio" name="a8" value="2"> Es no invasivo, de bajo costo y trabaja con información ya
+                sistematizada</label>
+              <label><input type="radio" name="a8" value="0"> Permite aclarar dudas con los participantes en tiempo
+                real</label>
             </div>
           </div>
 
@@ -2545,153 +2688,6 @@
     </section>
 
 
-    <!-- MAPA CONCEPTUAL -->
-    <section data-section="mapa-conceptual">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Mapa Conceptual: Técnicas de Recolección de Información</h2>
-      <p style="color:var(--ink-soft);margin-bottom:22px;">Visualización interactiva de los conceptos clave y sus
-        relaciones.</p>
-
-      <div class="card-basic">
-        <svg viewBox="0 0 1200 800"
-          style="width:100%;height:auto;max-height:700px;background:#FAFBFC;border-radius:8px;">
-          <!-- Título principal -->
-          <rect x="450" y="20" width="300" height="60" fill="#14213D" rx="8" />
-          <text x="600" y="55" text-anchor="middle" fill="white" font-size="18" font-weight="bold">Técnicas de
-            Recolección</text>
-
-          <!-- Métodos Primarios -->
-          <rect x="100" y="150" width="280" height="50" fill="#1F7A6C" rx="6" />
-          <text x="240" y="180" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Métodos
-            Primarios</text>
-
-          <!-- Sub-elementos primarios -->
-          <rect x="50" y="240" width="140" height="40" fill="#E8F4F2" stroke="#1F7A6C" stroke-width="2" rx="4" />
-          <text x="120" y="265" text-anchor="middle" fill="#155A50" font-size="13" font-weight="600">Entrevistas</text>
-
-          <rect x="210" y="240" width="140" height="40" fill="#E8F4F2" stroke="#1F7A6C" stroke-width="2" rx="4" />
-          <text x="280" y="265" text-anchor="middle" fill="#155A50" font-size="13" font-weight="600">Encuestas</text>
-
-          <rect x="50" y="300" width="140" height="40" fill="#E8F4F2" stroke="#1F7A6C" stroke-width="2" rx="4" />
-          <text x="120" y="325" text-anchor="middle" fill="#155A50" font-size="13" font-weight="600">Observación</text>
-
-          <rect x="210" y="300" width="140" height="40" fill="#E8F4F2" stroke="#1F7A6C" stroke-width="2" rx="4" />
-          <text x="280" y="325" text-anchor="middle" fill="#155A50" font-size="13" font-weight="600">Grupos
-            Focales</text>
-
-          <!-- Métodos Secundarios -->
-          <rect x="820" y="150" width="280" height="50" fill="#C68A2E" rx="6" />
-          <text x="960" y="180" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Métodos
-            Secundarios</text>
-
-          <!-- Sub-elementos secundarios -->
-          <rect x="810" y="240" width="160" height="40" fill="#FBF1E0" stroke="#C68A2E" stroke-width="2" rx="4" />
-          <text x="890" y="265" text-anchor="middle" fill="#9C6D20" font-size="13" font-weight="600">Revisión
-            Literatura</text>
-
-          <rect x="990" y="240" width="160" height="40" fill="#FBF1E0" stroke="#C68A2E" stroke-width="2" rx="4" />
-          <text x="1070" y="265" text-anchor="middle" fill="#9C6D20" font-size="13" font-weight="600">Bases de
-            Datos</text>
-
-          <rect x="810" y="300" width="160" height="40" fill="#FBF1E0" stroke="#C68A2E" stroke-width="2" rx="4" />
-          <text x="890" y="325" text-anchor="middle" fill="#9C6D20" font-size="13" font-weight="600">Informes
-            Previos</text>
-
-          <rect x="990" y="300" width="160" height="40" fill="#FBF1E0" stroke="#C68A2E" stroke-width="2" rx="4" />
-          <text x="1070" y="325" text-anchor="middle" fill="#9C6D20" font-size="13" font-weight="600">Análisis
-            Documental</text>
-
-          <!-- Métodos Mixtos (centro) -->
-          <rect x="470" y="250" width="260" height="50" fill="#D65B4A" rx="6" />
-          <text x="600" y="280" text-anchor="middle" fill="white" font-size="16" font-weight="bold">Métodos
-            Mixtos</text>
-
-          <rect x="480" y="320" width="240" height="35" fill="#FBEAE7" stroke="#D65B4A" stroke-width="2" rx="4" />
-          <text x="600" y="342" text-anchor="middle" fill="#B14536" font-size="12" font-weight="600">Combinan Primarios
-            + Secundarios</text>
-
-          <!-- Clasificación por tipo de datos -->
-          <rect x="150" y="450" width="200" height="50" fill="#14213D" rx="6" />
-          <text x="250" y="480" text-anchor="middle" fill="white" font-size="15" font-weight="bold">Cualitativos</text>
-
-          <rect x="500" y="450" width="200" height="50" fill="#14213D" rx="6" />
-          <text x="600" y="480" text-anchor="middle" fill="white" font-size="15" font-weight="bold">Cuantitativos</text>
-
-          <rect x="850" y="450" width="200" height="50" fill="#14213D" rx="6" />
-          <text x="950" y="480" text-anchor="middle" fill="white" font-size="15" font-weight="bold">Mixtos</text>
-
-          <!-- Características cualitativos -->
-          <text x="250" y="530" text-anchor="middle" fill="#5B6472" font-size="11">• Profundidad</text>
-          <text x="250" y="550" text-anchor="middle" fill="#5B6472" font-size="11">• Contexto social</text>
-          <text x="250" y="570" text-anchor="middle" fill="#5B6472" font-size="11">• Significados</text>
-
-          <!-- Características cuantitativos -->
-          <text x="600" y="530" text-anchor="middle" fill="#5B6472" font-size="11">• Números exactos</text>
-          <text x="600" y="550" text-anchor="middle" fill="#5B6472" font-size="11">• Estadística</text>
-          <text x="600" y="570" text-anchor="middle" fill="#5B6472" font-size="11">• Medición</text>
-
-          <!-- Características mixtos -->
-          <text x="950" y="530" text-anchor="middle" fill="#5B6472" font-size="11">• Visión completa</text>
-          <text x="950" y="550" text-anchor="middle" fill="#5B6472" font-size="11">• Triangulación</text>
-          <text x="950" y="570" text-anchor="middle" fill="#5B6472" font-size="11">• Validez aumentada</text>
-
-          <!-- Aplicaciones -->
-          <rect x="400" y="620" width="400" height="50" fill="#1F7A6C" rx="6" />
-          <text x="600" y="650" text-anchor="middle" fill="white" font-size="15" font-weight="bold">Aplicaciones en
-            Talento Humano</text>
-
-          <text x="300" y="710" text-anchor="middle" fill="#5B6472" font-size="11">Análisis de puestos</text>
-          <text x="500" y="710" text-anchor="middle" fill="#5B6472" font-size="11">Clima laboral</text>
-          <text x="700" y="710" text-anchor="middle" fill="#5B6472" font-size="11">Capacitación</text>
-          <text x="900" y="710" text-anchor="middle" fill="#5B6472" font-size="11">Entrevistas de salida</text>
-
-          <text x="400" y="735" text-anchor="middle" fill="#5B6472" font-size="11">Evaluación de desempeño</text>
-          <text x="800" y="735" text-anchor="middle" fill="#5B6472" font-size="11">Selección de personal</text>
-
-          <!-- Líneas de conexión -->
-          <line x1="600" y1="80" x2="240" y2="150" stroke="#14213D" stroke-width="2" stroke-dasharray="5,5" />
-          <line x1="600" y1="80" x2="960" y2="150" stroke="#14213D" stroke-width="2" stroke-dasharray="5,5" />
-          <line x1="600" y1="80" x2="600" y2="250" stroke="#14213D" stroke-width="2" stroke-dasharray="5,5" />
-
-          <line x1="240" y1="200" x2="120" y2="240" stroke="#1F7A6C" stroke-width="1.5" />
-          <line x1="240" y1="200" x2="280" y2="240" stroke="#1F7A6C" stroke-width="1.5" />
-          <line x1="240" y1="200" x2="120" y2="300" stroke="#1F7A6C" stroke-width="1.5" />
-          <line x1="240" y1="200" x2="280" y2="300" stroke="#1F7A6C" stroke-width="1.5" />
-
-          <line x1="960" y1="200" x2="890" y2="240" stroke="#C68A2E" stroke-width="1.5" />
-          <line x1="960" y1="200" x2="1070" y2="240" stroke="#C68A2E" stroke-width="1.5" />
-          <line x1="960" y1="200" x2="890" y2="300" stroke="#C68A2E" stroke-width="1.5" />
-          <line x1="960" y1="200" x2="1070" y2="300" stroke="#C68A2E" stroke-width="1.5" />
-
-          <line x1="250" y1="355" x2="250" y2="450" stroke="#1F7A6C" stroke-width="2" opacity="0.3" />
-          <line x1="600" y1="355" x2="600" y2="450" stroke="#D65B4A" stroke-width="2" opacity="0.3" />
-          <line x1="950" y1="340" x2="950" y2="450" stroke="#C68A2E" stroke-width="2" opacity="0.3" />
-
-          <line x1="250" y1="500" x2="450" y2="620" stroke="#14213D" stroke-width="1.5" stroke-dasharray="3,3"
-            opacity="0.4" />
-          <line x1="600" y1="500" x2="600" y2="620" stroke="#14213D" stroke-width="1.5" stroke-dasharray="3,3"
-            opacity="0.4" />
-          <line x1="950" y1="500" x2="750" y2="620" stroke="#14213D" stroke-width="1.5" stroke-dasharray="3,3"
-            opacity="0.4" />
-        </svg>
-
-        <div
-          style="margin-top:24px;padding:20px;background:#F6F8FA;border-radius:8px;border-left:4px solid var(--teal);">
-          <h3 style="font-size:1.05rem;margin-bottom:12px;color:var(--navy);">💡 Interpretación del Mapa</h3>
-          <p style="margin-bottom:8px;">Este mapa conceptual ilustra las relaciones entre los diferentes tipos de
-            técnicas de recolección de información:</p>
-          <ul style="padding-left:20px;font-size:0.92rem;line-height:1.6;">
-            <li><strong>Métodos Primarios (verde):</strong> Datos originales obtenidos directamente de la fuente</li>
-            <li><strong>Métodos Secundarios (dorado):</strong> Datos ya existentes y documentados</li>
-            <li><strong>Métodos Mixtos (coral):</strong> Combinación estratégica de ambos enfoques</li>
-            <li><strong>Clasificación por datos:</strong> Cada método puede ser cualitativo, cuantitativo o mixto según
-              el tipo de información que recopila</li>
-            <li><strong>Aplicaciones prácticas:</strong> Todos estos métodos convergen en aplicaciones específicas de
-              gestión del talento humano</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
     <!-- PESTAÑA ADUANA -->
     <section data-section="aduana">
       <div class="aduana-wrapper aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -2786,8 +2782,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON
             PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -2832,7 +2827,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span>
           </div>
         </div>
       </div>
@@ -2885,24 +2881,6 @@
         <div id="reportGameTable"></div>
       </div>
 
-      <!-- FIRMAS Y OBSERVACIONES -->
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top: 6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
-      </div>
     </div><!-- /.report-body -->
   </div><!-- /#printReport -->
   <!-- Printable content -->
@@ -2938,15 +2916,15 @@
       { text: "Diseñas un cuestionario específico para medir clima laboral en tu organización y lo aplicas este mes.", type: "primario", explain: "Crea y aplica un instrumento nuevo para obtener datos actuales y específicos." },
       { text: "Combinas datos de una encuesta nueva con análisis de quejas registradas en el sistema durante el último año.", type: "mixto", explain: "Integra método primario (encuesta) con secundario (quejas históricas)." },
       { text: "Revisas el registro de incidentes laborales del último trimestre almacenado en el sistema de gestión.", type: "secundario", explain: "Accede a datos ya registrados sin generar información nueva." },
-      { text: "Aplicas un test de personalidad estandarizado y luego realizas una entrevista de seguimiento basada en los resultados.", type: "mixto", explain: "Combina instrumento estandarizado (primario cuantitativo) con entrevista de profundización (primario cualitativo)." }
+      { text: "Realizas entrevistas semiestructuradas a los jefes de área y, en la misma sesión, les pides valorar cada aspecto en una escala numérica.", type: "mixto", explain: "Combina información cualitativa (entrevista) y cuantitativa (escala) en una misma técnica." }
     ];
 
     // ---------- Registro del aprendiz (capturado en index.html) ----------
     const REG_KEY = 'sena_registro_aprendiz';
     const REG_DEFAULTS = {
       programa: 'Programa Técnico en Talento Humano',
-      centro: 'Centro de Gestión Administrativa',
-      regional: 'Regional Distrito Capital'
+      centro: '',
+      regional: ''
     };
     function loadRegistro() {
       try {
@@ -3490,7 +3468,7 @@
       const analysisEval = document.getElementById('analysisEval');
       if (analysisEval) {
         if (evalHistory.length === 0) {
-          analysisEval.textContent = 'AÃºn no has usado el Evaluador. Completa al menos una evaluaciÃ³n para ver tu anÃ¡lisis aquÃ­.';
+          analysisEval.textContent = 'Aun no has usado el Evaluador. Completa al menos una evaluacion para ver tu analisis aqui.';
         } else {
           const nConceptos = evalHistory.filter(e => e.kind === 'conceptos').length;
           const nAplicacion = evalHistory.filter(e => e.kind === 'aplicacion').length;
@@ -3502,7 +3480,7 @@
       const analysisGame = document.getElementById('analysisGame');
       if (analysisGame) {
         if (gameHistory.length === 0) {
-          analysisGame.textContent = 'AÃºn no has jugado. Juega al menos una partida para ver tu anÃ¡lisis aquÃ­.';
+          analysisGame.textContent = 'Aun no has jugado. Juega al menos una partida para ver tu analisis aqui.';
         } else {
           const avgPct = Math.round((avgGameScore / 12) * 100);
           let txt = 'Has jugado ' + gameHistory.length + ' partida' + (gameHistory.length === 1 ? '' : 's') + ', con un promedio de ' + (avgGameScore !== null ? avgGameScore.toFixed(1) : '0') + '/12 aciertos (' + avgPct + '%). ';
@@ -3528,6 +3506,7 @@
       setReg('regPrograma', reg.programa || REG_DEFAULTS.programa);
       setReg('regCentro', reg.centro || REG_DEFAULTS.centro);
       setReg('regRegional', reg.regional || REG_DEFAULTS.regional);
+      setReg('regInstructor', reg.instructor);
 
       // GrÃ¡ficos del dashboard
       const chartsWrap = document.getElementById('reportCharts');

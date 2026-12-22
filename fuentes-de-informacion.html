@@ -1328,7 +1328,7 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 12pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
@@ -2115,14 +2115,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Tipos de fuentes</button>
         <button data-section="informatica">Fuentes en informática</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2151,7 +2150,7 @@
           <div class="quick-links">
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial para consultas</button>
             <button data-goto="principal">📖 Material Principal — Documento Sistemas de información (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 4 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — documento HTML, presentación PowerPoint y 4 documentos de referencia en PDF</button>
             <button data-goto="tipos">📚 Tipos de fuentes — primarias, secundarias, terciarias</button>
             <button data-goto="informatica">💻 Fuentes en informática — bases de datos, APIs, IoT, calidad de
               datos</button>
@@ -2159,12 +2158,102 @@
             <button data-goto="juego">🎮 Juego — clasifica 12 ejemplos digitales</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — versión física del juego</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental - Esquema conceptual y diagrama completo</button>
             <button data-goto="aduana">📦 Aduana — Envío de evidencias y acumulador de NEXs</button>
           </div>
         </div>
       </div>
 
+      <div style="margin-top:26px;">
+        <div class="mapamental-header">
+          <div>
+            <span class="tag">ESQUEMA CONCEPTUAL</span>
+            <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Fuentes de la Informaci&oacute;n</h2>
+            <p style="color:var(--ink-soft);margin-bottom:0;">
+              Estructura visual completa de los tipos de fuentes (Primarias, Secundarias y Terciarias), sus
+              caracter&iacute;sticas y relaciones.
+            </p>
+          </div>
+          <div class="mapamental-actions">
+            <a href="FUENTESDELAINFORMACION.png" target="_blank" class="mapa-btn-open"
+              title="Abrir imagen en pestaña nueva">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              Abrir original
+            </a>
+            <a href="FUENTESDELAINFORMACION.png" download="FUENTESDELAINFORMACION.png" class="mapa-btn-dl"
+              title="Descargar imagen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Descargar
+            </a>
+          </div>
+        </div>
+
+        <div class="mapamental-card">
+          <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+            <img src="FUENTESDELAINFORMACION.png" alt="Mapa Mental - Fuentes de la Información" class="mapamental-img"
+              id="mapaImg">
+            <div class="mapa-zoom-overlay">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>Clic para ampliar</span>
+            </div>
+          </div>
+          <div class="mapamental-footer">
+            <div class="mapa-badges">
+              <span class="mapa-badge b-primary">Primarias</span>
+              <span class="mapa-badge b-secondary">Secundarias</span>
+              <span class="mapa-badge b-tertiary">Terciarias</span>
+            </div>
+            <span class="mapa-note">Imagen: FUENTESDELAINFORMACION.PNG</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERIAL PRINCIPAL -->
+    <section data-section="principal">
+      <div class="pdf-viewer-header">
+        <div>
+          <span class="tag">DOCUMENTO BASE DE LA MISIÓN</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Sistemas de Información — Material Principal</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">Lectura central para el desarrollo de la misión. Puedes
+            consultarlo directamente aquí o abrirlo en pantalla completa.</p>
+        </div>
+        <div class="pdf-actions">
+          <a href="sistemas de informacion.pdf" target="_blank" class="pdf-btn-open">Abrir en ventana nueva ↗</a>
+          <a href="sistemas de informacion.pdf" download class="pdf-btn-dl">Descargar PDF ⬇</a>
+        </div>
+      </div>
+
+      <div class="pdf-container">
+        <iframe src="sistemas de informacion.pdf#toolbar=1&navpanes=0" class="pdf-frame"
+          title="Sistemas de Información PDF">
+          <p>Tu navegador no permite previsualizar el PDF embebido. <a href="sistemas de informacion.pdf"
+              target="_blank">Haz clic aquí para abrirlo</a>.</p>
+        </iframe>
+      </div>
+    </section>
+
+    <!-- MATERIAL DE APOYO -->
+    <section data-section="material">
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
+      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia y estudio sobre
+        fuentes de información y sistemas informáticos.</p>
+      <img src="FUENTES2.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img">
       <div class="intro-resources-grid">
         <div class="intro-presentation-card" style="border-left-color: var(--gold);">
           <div class="intro-presentation-header">
@@ -2211,38 +2300,6 @@
           </iframe>
         </div>
       </div>
-    </section>
-
-    <!-- MATERIAL PRINCIPAL -->
-    <section data-section="principal">
-      <div class="pdf-viewer-header">
-        <div>
-          <span class="tag">DOCUMENTO BASE DE LA MISIÓN</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Sistemas de Información — Material Principal</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">Lectura central para el desarrollo de la misión. Puedes
-            consultarlo directamente aquí o abrirlo en pantalla completa.</p>
-        </div>
-        <div class="pdf-actions">
-          <a href="sistemas de informacion.pdf" target="_blank" class="pdf-btn-open">Abrir en ventana nueva ↗</a>
-          <a href="sistemas de informacion.pdf" download class="pdf-btn-dl">Descargar PDF ⬇</a>
-        </div>
-      </div>
-
-      <div class="pdf-container">
-        <iframe src="sistemas de informacion.pdf#toolbar=1&navpanes=0" class="pdf-frame"
-          title="Sistemas de Información PDF">
-          <p>Tu navegador no permite previsualizar el PDF embebido. <a href="sistemas de informacion.pdf"
-              target="_blank">Haz clic aquí para abrirlo</a>.</p>
-        </iframe>
-      </div>
-    </section>
-
-    <!-- MATERIAL DE APOYO -->
-    <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia y estudio sobre
-        fuentes de información y sistemas informáticos.</p>
-      <img src="FUENTES2.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img">
 
       <div class="material-grid">
         <a href="fuentes de info.pdf" target="_blank" class="material-card">
@@ -2586,7 +2643,7 @@
           </div>
           <div class="criteria">
             <h4>2. Autoría y respaldo</h4>
-            <p>¿Se identifica claramente quién la creó y tiene experiencia o credenciales en el tema?</p>
+            <p>¿Se identifica claramente su autoría (entidad productora o responsable) y puede verificarse?</p>
             <div class="scale">
               <label><input type="radio" name="g2" value="0"> No se identifica</label>
               <label><input type="radio" name="g2" value="1"> Parcialmente</label>
@@ -2595,7 +2652,7 @@
           </div>
           <div class="criteria">
             <h4>3. Objetividad</h4>
-            <p>¿Existen intereses comerciales, políticos o personales que puedan sesgar el contenido?</p>
+            <p>¿La fuente puede traer sesgo, automatización o desinformación que afecte su contenido?</p>
             <div class="scale">
               <label><input type="radio" name="g3" value="0"> Sí, sesgo evidente</label>
               <label><input type="radio" name="g3" value="1"> Algo de sesgo</label>
@@ -2604,7 +2661,7 @@
           </div>
           <div class="criteria">
             <h4>4. Metodología y evidencia</h4>
-            <p>¿Explica de dónde salen los datos o cómo se llegó a las conclusiones? ¿Cita referencias verificables?</p>
+            <p>¿Documenta su metodología y el método de captura de los datos?</p>
             <div class="scale">
               <label><input type="radio" name="g4" value="0"> No</label>
               <label><input type="radio" name="g4" value="1"> Parcialmente</label>
@@ -2612,17 +2669,18 @@
             </div>
           </div>
           <div class="criteria">
-            <h4>5. Precisión y contraste</h4>
-            <p>¿La información coincide con lo que dicen otras fuentes confiables sobre el mismo tema?</p>
+            <h4>5. Nivel de procesamiento</h4>
+            <p>¿Se puede identificar si es primaria, secundaria o terciaria, es decir, qué tan cerca está de los datos
+              originales?</p>
             <div class="scale">
-              <label><input type="radio" name="g5" value="0"> No coincide</label>
-              <label><input type="radio" name="g5" value="1"> Coincide en parte</label>
-              <label><input type="radio" name="g5" value="2"> Sí coincide</label>
+              <label><input type="radio" name="g5" value="0"> No, no se identifica</label>
+              <label><input type="radio" name="g5" value="1"> Parcialmente</label>
+              <label><input type="radio" name="g5" value="2"> Sí, se identifica su nivel</label>
             </div>
           </div>
           <div class="criteria">
-            <h4>6. Pertinencia y profundidad</h4>
-            <p>¿Responde con el nivel de detalle que tu investigación necesita, ni de más ni de menos?</p>
+            <h4>6. Origen y acceso</h4>
+            <p>¿Se sabe si es interna o externa, y pública o privada (costo de acceso)?</p>
             <div class="scale">
               <label><input type="radio" name="g6" value="0"> No</label>
               <label><input type="radio" name="g6" value="1"> Parcialmente</label>
@@ -2866,67 +2924,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Fuentes de la Informaci&oacute;n</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual completa de los tipos de fuentes (Primarias, Secundarias y Terciarias), sus
-            caracter&iacute;sticas y relaciones.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <a href="FUENTESDELAINFORMACION.png" target="_blank" class="mapa-btn-open"
-            title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original
-          </a>
-          <a href="FUENTESDELAINFORMACION.png" download="FUENTESDELAINFORMACION.png" class="mapa-btn-dl"
-            title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar
-          </a>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <img src="FUENTESDELAINFORMACION.png" alt="Mapa Mental - Fuentes de la Información" class="mapamental-img"
-            id="mapaImg">
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Primarias</span>
-            <span class="mapa-badge b-secondary">Secundarias</span>
-            <span class="mapa-badge b-tertiary">Terciarias</span>
-          </div>
-          <span class="mapa-note">Imagen: FUENTESDELAINFORMACION.PNG</span>
-        </div>
-      </div>
-    </section>
-
     <!-- PESTAÑA ADUANA -->
     <section data-section="aduana">
       <div class="aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -2963,8 +2960,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON
             PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -3009,7 +3005,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span>
           </div>
         </div>
       </div>
@@ -3062,24 +3059,6 @@
         <div id="reportGameTable"></div>
       </div>
 
-      <!-- FIRMAS Y OBSERVACIONES -->
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top: 6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
-      </div>
     </div><!-- /.report-body -->
   </div><!-- /#printReport -->
 
@@ -3113,15 +3092,15 @@
     // ---------- Data: item bank shared by the game and the printable cards ----------
     const ITEMS = [
       { text: "Un artículo científico que publica los resultados originales de un experimento, incluyendo los datos crudos.", type: "primaria", explain: "Presenta datos originales de primera mano, sin interpretación previa." },
-      { text: "Una entrada de una enciclopedia en línea que resume brevemente varios estudios sobre un tema.", type: "terciaria", explain: "No analiza a fondo, solo compila y resume información ya existente para ubicarla rápido." },
-      { text: "Un documental que analiza y comenta hechos históricos apoyándose en archivos y testimonios de otros.", type: "secundaria", explain: "Interpreta y organiza información que proviene de fuentes primarias (archivos, testimonios)." },
-      { text: "El comunicado de prensa original de una empresa anunciando el lanzamiento de un producto.", type: "primaria", explain: "Es la declaración original de la empresa, de primera mano." },
+      { text: "Una enciclopedia en línea que recopila y organiza información ya existente sobre un tema.", type: "terciaria", explain: "Recopila y organiza fuentes primarias y secundarias; sirve para ubicar información ya existente." },
+      { text: "Un documental analítico que interpreta hechos históricos a partir de información de otras fuentes.", type: "secundaria", explain: "Interpreta y sintetiza información que proviene de fuentes primarias." },
+      { text: "Una publicación oficial de una entidad gubernamental.", type: "primaria", explain: "Es una publicación oficial: información original, de primera mano." },
       { text: "Un buscador académico que indexa y permite encontrar miles de artículos científicos por palabra clave.", type: "terciaria", explain: "Es una herramienta de referencia: no genera contenido, ayuda a ubicar fuentes primarias y secundarias." },
       { text: "Una entrevista en video donde un experto narra directamente su experiencia en un evento.", type: "primaria", explain: "Es un testimonio directo, de primera mano, sin intermediarios." },
       { text: "Un libro de texto universitario que explica y compara las teorías de varios autores sobre un mismo fenómeno.", type: "secundaria", explain: "Interpreta y sintetiza el trabajo original de otros autores." },
       { text: "El código fuente original de un programa, publicado por la persona que lo desarrolló.", type: "primaria", explain: "Es la creación original, de primera mano, del propio autor." },
       { text: "Una reseña crítica de una película, escrita por un periodista de espectáculos.", type: "secundaria", explain: "Analiza e interpreta una obra (la película), que sería la fuente primaria." },
-      { text: "Un directorio en línea que enumera repositorios de datos abiertos disponibles por país.", type: "terciaria", explain: "Es un listado que orienta hacia otras fuentes, sin generar contenido propio." },
+      { text: "Un directorio en línea de fuentes de información disponibles.", type: "terciaria", explain: "Es un directorio que orienta hacia otras fuentes, sin generar contenido propio." },
       { text: "Los datos crudos de una encuesta que tú mismo diseñaste y aplicaste para tu investigación.", type: "primaria", explain: "Información obtenida directamente por el propio investigador." },
       { text: "Una infografía que resume y visualiza estadísticas publicadas en un informe oficial de un instituto de estadística.", type: "secundaria", explain: "Reprocesa y presenta de otra forma datos que ya existían en la fuente oficial." }
     ];
@@ -3130,8 +3109,8 @@
     const REG_KEY = 'sena_registro_aprendiz';
     const REG_DEFAULTS = {
       programa: 'Programa Técnico en Talento Humano',
-      centro: 'Centro de Gestión Administrativa',
-      regional: 'Regional Distrito Capital'
+      centro: '',
+      regional: ''
     };
     function loadRegistro() {
       // 1) Datos recién enviados desde index.html en el enlace (#registro=...)
@@ -3666,6 +3645,7 @@
       setReg('regPrograma', reg.programa || REG_DEFAULTS.programa);
       setReg('regCentro', reg.centro || REG_DEFAULTS.centro);
       setReg('regRegional', reg.regional || REG_DEFAULTS.regional);
+      setReg('regInstructor', reg.instructor);
 
       // Gráficos del dashboard
       const chartsWrap = document.getElementById('reportCharts');

@@ -1346,19 +1346,11 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
         text-transform: uppercase;
-      }
-
-      .report-center {
-        font-size: 13pt;
-        font-weight: 900;
-        color: #14213D;
-        margin: 2px 0;
-        line-height: 1.15;
       }
 
       .report-competencia {
@@ -1615,45 +1607,6 @@
       .badge-low {
         background: #FEE2E2 !important;
         color: #991B1B !important;
-      }
-
-      .report-signatures {
-        margin-top: 14px;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-
-      .report-obs {
-        font-size: 8pt;
-        margin-bottom: 12px;
-      }
-
-      .obs-lines {
-        border-bottom: 1px dashed #999;
-        height: 16px;
-        margin-top: 4px;
-      }
-
-      .sig-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 24px;
-        margin-top: 16px;
-      }
-
-      .sig-box {
-        text-align: center;
-      }
-
-      .sig-line {
-        border-bottom: 1px solid #333;
-        margin-bottom: 4px;
-      }
-
-      .sig-label {
-        font-size: 8pt;
-        font-weight: 700;
-        color: #14213D;
       }
 
       /* Registro del aprendiz */
@@ -2624,7 +2577,7 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Tipos de procesadores</button>
         <button data-section="word">Word 2016</button>
         <button data-section="evaluador">Evaluador</button>
@@ -2632,7 +2585,6 @@
         <button data-section="talleres">Talleres</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2667,7 +2619,7 @@
           <div class="quick-links">
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial en Pliroforía</button>
             <button data-goto="principal">📖 Material Principal — Procesadores de textos (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 3 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — 3 documentos de referencia en PDF</button>
             <button data-goto="tipos">📚 Tipos de procesadores — tradicionales, código abierto, en línea,
               especializados</button>
             <button data-goto="word">💻 Word 2016 — plantillas, correspondencia, formularios, revisión</button>
@@ -2675,84 +2627,63 @@
             <button data-goto="juego">🎮 Juego — clasifica 12 ejemplos de procesadores</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — versión física del juego</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental - Esquema conceptual completo</button>
             <button data-goto="aduana">🛃 Aduana — Control y verificación de aprendizajes</button>
           </div>
         </div>
       </div>
 
-      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
-      <div class="intro-docs-grid">
-        <!-- CUADRO IZQUIERDO: Procesadores de Texto Investigación Byteon -->
-        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
-          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
-            <div class="material-icon">📄</div>
-            <div class="material-body" style="flex:1;">
-              <span class="tag">DOCUMENTO / INVESTIGACIÓN HTML</span>
-              <a href="Procesadores_de_Texto_Investigacion_Byteon.html" target="_blank"
-                style="text-decoration:none; color:inherit;">
-                <h3 style="margin: 2px 0 6px;">Procesadores de Texto — Investigación Byteon</h3>
-              </a>
-              <p style="margin-bottom: 0;">Investigación completa sobre procesadores de texto en Talento Humano:
-                definición, evolución histórica, clases, características, automatización de documentos y formatos de
-                archivo.</p>
-            </div>
-          </div>
-          <div class="doc-card-actions">
-            <a href="Procesadores_de_Texto_Investigacion_Byteon.html" target="_blank" class="doc-btn doc-btn-open">
-              ↗ Abrir en pestaña nueva
-            </a>
-            <a href="Procesadores_de_Texto_Investigacion_Byteon.html"
-              download="Procesadores_de_Texto_Investigacion_Byteon.html" class="doc-btn doc-btn-dl">
-              ⬇ Descargar HTML
-            </a>
-            <button type="button"
-              onclick="printDocFrame('previewInvestigacion', 'Procesadores_de_Texto_Investigacion_Byteon.html')"
-              class="doc-btn doc-btn-print">
-              🖨️ Imprimir
-            </button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="previewInvestigacion" class="doc-preview-frame"
-              src="Procesadores_de_Texto_Investigacion_Byteon.html"
-              title="Previsualización de Procesadores de Texto — Investigación Byteon"></iframe>
+      <!-- MAPA MENTAL -->
+      <div style="margin-top:28px;">
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Procesadores de Texto</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">Estructura visual completa: definición, clases,
+            características, evolución y herramientas de Word 2016.</p>
+        </div>
+        <div class="mapamental-actions">
+          <a href="#" id="mapaOpen" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            Abrir original</a>
+          <a href="#" id="mapaDl" class="mapa-btn-dl" title="Descargar imagen">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar</a>
+        </div>
+      </div>
+      <div class="mamental-card mapamental-card">
+        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+          <div id="mapaSvgHost" style="width:100%;"></div>
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
           </div>
         </div>
-
-        <!-- CUADRO DERECHO: Optimización Documental en Byteon (Presentación PDF) -->
-        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--coral);">
-          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
-            <div class="material-icon">📊</div>
-            <div class="material-body" style="flex:1;">
-              <span class="tag">PRESENTACIÓN EN PDF</span>
-              <a href="Optimización_Documental_en_Byteon.pdf" target="_blank"
-                style="text-decoration:none; color:inherit;">
-                <h3 style="margin: 2px 0 6px;">Optimización Documental en Byteon</h3>
-              </a>
-              <p style="margin-bottom: 0;">Presentación ejecutiva sobre optimización documental en Talento Humano:
-                estándares, directrices, automatización de documentos y gestión eficiente en el entorno Byteon.</p>
-            </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Tradicionales</span>
+            <span class="mapa-badge b-secondary">Código abierto</span>
+            <span class="mapa-badge b-tertiary">En línea</span>
+            <span class="mapa-badge b-navy">Especializados</span>
           </div>
-          <div class="doc-card-actions">
-            <a href="Optimización_Documental_en_Byteon.pdf" target="_blank" class="doc-btn doc-btn-open">
-              ↗ Abrir en pestaña nueva
-            </a>
-            <a href="Optimización_Documental_en_Byteon.pdf" download="Optimización_Documental_en_Byteon.pdf"
-              class="doc-btn doc-btn-dl">
-              ⬇ Descargar PDF
-            </a>
-            <button type="button"
-              onclick="printDocFrame('previewOptimizacion', 'Optimización_Documental_en_Byteon.pdf')"
-              class="doc-btn doc-btn-print">
-              🖨️ Imprimir
-            </button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="previewOptimizacion" class="doc-preview-frame"
-              src="Optimización_Documental_en_Byteon.pdf#toolbar=1&navpanes=0"
-              title="Previsualización de Optimización Documental en Byteon"></iframe>
-          </div>
+          <span class="mapa-note">Imagen: MAPA_PROCESADORES_DE_TEXTO.SVG</span>
         </div>
+      </div>
       </div>
     </section>
 
@@ -2827,6 +2758,80 @@
             <span class="material-btn">Abrir documento PDF ↗</span>
           </div>
         </a>
+      </div>
+
+      <!-- DOS CUADROS UNO AL LADO DEL OTRO (MATERIAL DE APOYO CON PREVISUALIZACIÓN) -->
+      <div class="intro-docs-grid">
+        <!-- CUADRO IZQUIERDO: Procesadores de Texto Investigación Byteon -->
+        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--teal);">
+          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
+            <div class="material-icon">📄</div>
+            <div class="material-body" style="flex:1;">
+              <span class="tag">DOCUMENTO / INVESTIGACIÓN HTML</span>
+              <a href="Procesadores_de_Texto_Investigacion_Byteon.html" target="_blank"
+                style="text-decoration:none; color:inherit;">
+                <h3 style="margin: 2px 0 6px;">Procesadores de Texto — Investigación Byteon</h3>
+              </a>
+              <p style="margin-bottom: 0;">Investigación completa sobre procesadores de texto en Talento Humano:
+                definición, evolución histórica, clases, características, automatización de documentos y formatos de
+                archivo.</p>
+            </div>
+          </div>
+          <div class="doc-card-actions">
+            <a href="Procesadores_de_Texto_Investigacion_Byteon.html" target="_blank" class="doc-btn doc-btn-open">
+              ↗ Abrir en pestaña nueva
+            </a>
+            <a href="Procesadores_de_Texto_Investigacion_Byteon.html"
+              download="Procesadores_de_Texto_Investigacion_Byteon.html" class="doc-btn doc-btn-dl">
+              ⬇ Descargar HTML
+            </a>
+            <button type="button"
+              onclick="printDocFrame('previewInvestigacion', 'Procesadores_de_Texto_Investigacion_Byteon.html')"
+              class="doc-btn doc-btn-print">
+              🖨️ Imprimir
+            </button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="previewInvestigacion" class="doc-preview-frame"
+              src="Procesadores_de_Texto_Investigacion_Byteon.html"
+              title="Previsualización de Procesadores de Texto — Investigación Byteon"></iframe>
+          </div>
+        </div>
+
+        <!-- CUADRO DERECHO: Optimización Documental en Byteon (Presentación PDF) -->
+        <div class="material-card doc-box-with-preview" style="border-left: 6px solid var(--coral);">
+          <div style="display:flex; gap:14px; align-items:flex-start; width:100%; margin-bottom:10px;">
+            <div class="material-icon">📊</div>
+            <div class="material-body" style="flex:1;">
+              <span class="tag">PRESENTACIÓN EN PDF</span>
+              <a href="Optimización_Documental_en_Byteon.pdf" target="_blank"
+                style="text-decoration:none; color:inherit;">
+                <h3 style="margin: 2px 0 6px;">Optimización Documental en Byteon</h3>
+              </a>
+              <p style="margin-bottom: 0;">Presentación ejecutiva sobre optimización documental en Talento Humano:
+                estándares, directrices, automatización de documentos y gestión eficiente en el entorno Byteon.</p>
+            </div>
+          </div>
+          <div class="doc-card-actions">
+            <a href="Optimización_Documental_en_Byteon.pdf" target="_blank" class="doc-btn doc-btn-open">
+              ↗ Abrir en pestaña nueva
+            </a>
+            <a href="Optimización_Documental_en_Byteon.pdf" download="Optimización_Documental_en_Byteon.pdf"
+              class="doc-btn doc-btn-dl">
+              ⬇ Descargar PDF
+            </a>
+            <button type="button"
+              onclick="printDocFrame('previewOptimizacion', 'Optimización_Documental_en_Byteon.pdf')"
+              class="doc-btn doc-btn-print">
+              🖨️ Imprimir
+            </button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="previewOptimizacion" class="doc-preview-frame"
+              src="Optimización_Documental_en_Byteon.pdf#toolbar=1&navpanes=0"
+              title="Previsualización de Optimización Documental en Byteon"></iframe>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -3575,60 +3580,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Procesadores de Texto</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">Estructura visual completa: definición, clases,
-            características, evolución y herramientas de Word 2016.</p>
-        </div>
-        <div class="mapamental-actions">
-          <a href="#" id="mapaOpen" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original</a>
-          <a href="#" id="mapaDl" class="mapa-btn-dl" title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar</a>
-        </div>
-      </div>
-      <div class="mamental-card mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <div id="mapaSvgHost" style="width:100%;"></div>
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Tradicionales</span>
-            <span class="mapa-badge b-secondary">Código abierto</span>
-            <span class="mapa-badge b-tertiary">En línea</span>
-            <span class="mapa-badge b-navy">Especializados</span>
-          </div>
-          <span class="mapa-note">Imagen: MAPA_PROCESADORES_DE_TEXTO.SVG</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA -->
     <section data-section="aduana">
       <div class="aduana-wrapper aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -3662,8 +3613,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE</div>
           <div class="report-competencia"><strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS
             INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON PROTOCOLOS Y MANUALES T&Eacute;CNICOS</div>
         </div>
@@ -3701,7 +3651,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span>
           </div>
         </div>
       </div>
@@ -3736,22 +3687,6 @@
       <div class="report-card">
         <h3 class="report-card-title">Historial de Partidas en el Simulador</h3>
         <div id="reportGameTable"></div>
-      </div>
-      <div class="report-signatures">
-        <div class="report-obs"><strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top: 6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
       </div>
     </div>
   </div>
@@ -3806,10 +3741,10 @@
     // ---------- Preguntas del evaluador ----------
     const Q_GENERAL = [
       {
-        type: 'single', label: 'Única respuesta', title: 'Procesador vs. editor de texto',
-        prompt: '¿Qué distingue a un procesador de texto de un editor de texto?',
-        options: ['Permite aplicar estilos e insertar imágenes, tablas y otros elementos gráficos.', 'Solo puede usarse en línea.', 'Guarda los documentos en un único formato.', 'No permite editar ni modificar el texto.'], answer: 0,
-        explain: 'Un procesador de texto crea, edita, modifica y procesa documentos con formato; a diferencia de los editores de texto, permite aplicar estilos e insertar imágenes, tablas y otros elementos gráficos.'
+        type: 'single', label: 'Única respuesta', title: 'Propósito de Word 2016',
+        prompt: '¿Para qué está diseñado Word 2016?',
+        options: ['Para crear documentos de calidad profesional y organizar y escribir de forma más eficaz.', 'Para administrar los recursos de hardware del equipo.', 'Para guardar los documentos en un único formato.', 'Para impedir la edición y modificación del texto.'], answer: 0,
+        explain: 'Word 2016 está diseñado para crear documentos de calidad profesional y para organizar y escribir de forma más eficaz.'
       },
       {
         type: 'multi', label: 'Selección múltiple', title: 'Funciones de un procesador',
@@ -3826,7 +3761,7 @@
       {
         type: 'single', label: 'Excepción (NO)', title: 'Software de aplicación vs. de sistema',
         prompt: '¿Cuál de las siguientes opciones NO es software de aplicación?',
-        options: ['Un procesador de texto', 'Una hoja de cálculo', 'Una plataforma de videoconferencia', 'El programa que administra los recursos de hardware del equipo'], answer: 3,
+        options: ['Un programa para redactar documentos', 'Un programa para calcular', 'Un programa para comunicarse', 'El programa que administra los recursos de hardware del equipo'], answer: 3,
         explain: 'El software de aplicación se orienta a tareas concretas del usuario (redactar, calcular, comunicarse). El software de sistema administra los recursos de hardware y ofrece los servicios básicos.'
       },
       {
@@ -3846,8 +3781,8 @@
       {
         type: 'cloze', label: 'Completar con lista', title: 'Definición de procesador de texto',
         prompt: 'Completa el texto eligiendo la opción correcta en cada espacio.',
-        parts: ['Un procesador de texto es un programa ', { o: ['informático', 'de hardware', 'de red'], a: 0 }, ' que permite crear, ', { o: ['editar', 'imprimir', 'cifrar'], a: 0 }, ', modificar y procesar documentos de texto con ', { o: ['formato', 'voz', 'costo'], a: 0 }, '. A diferencia de los ', { o: ['editores', 'navegadores', 'sistemas'], a: 0 }, ' de texto, permite aplicar estilos e insertar imágenes, ', { o: ['tablas', 'virus', 'contraseñas'], a: 0 }, ' y otros elementos gráficos.'],
-        explain: 'Es un programa informático que permite crear, editar, modificar y procesar documentos con formato; a diferencia de los editores de texto, admite estilos, imágenes, tablas y otros elementos gráficos.'
+        parts: ['Un procesador de texto permite crear, ', { o: ['editar', 'imprimir', 'cifrar'], a: 0 }, ', modificar y procesar documentos con ', { o: ['formato', 'voz', 'costo'], a: 0 }, '. Según sus características y funcionalidades, se clasifican en ', { o: ['cuatro', 'dos', 'seis'], a: 0 }, ' clases. Es software de ', { o: ['aplicación', 'sistema', 'hardware'], a: 0 }, ' de ', { o: ['productividad', 'seguridad', 'red'], a: 0 }, '.'],
+        explain: 'Un procesador de texto permite crear, editar, modificar y procesar documentos con formato; se clasifica en cuatro clases y es software de aplicación de productividad.'
       }
     ];
 
@@ -3855,8 +3790,8 @@
       {
         type: 'cloze', variant: 'code', label: 'Completar código', title: 'Regla Si…Entonces…Sino…',
         prompt: 'Una organización envía anuncios distintos según la ubicación de cada miembro (Sudamérica u otras). Completa la configuración de la regla.',
-        parts: ['REGLA ........... ', { o: ['Si…Entonces…Sino…', 'Preguntar', 'Saltar registro si…', 'Combinar registro n.º'], a: 0 }, { br: 1 }, 'NOMBRE DEL CAMPO ', { o: ['Ubicación', 'Talla', 'Número de factura'], a: 0 }, { br: 1 }, 'COMPARACIÓN ...... ', { o: ['Igual a', 'Mayor que', 'Es nulo'], a: 0 }, { br: 1 }, 'COMPARAR CON ..... ', { o: ['Sudamérica', 'XL', 'Tokio'], a: 0 }, { br: 1 }, 'VER/OCULTAR CÓDIGOS DE CAMPO ', { o: ['ALT+F9', 'CTRL+A', 'CTRL+O'], a: 0 }],
-        explain: 'La regla Si…Entonces…Sino… compara el campo Ubicación con «Igual a» Sudamérica: si se cumple inserta un texto y si no, otro. ALT+F9 alterna los códigos de campo.'
+        parts: ['REGLA ........... ', { o: ['Si…Entonces…Sino…', 'Preguntar', 'Saltar registro si…', 'Combinar registro n.º'], a: 0 }, { br: 1 }, 'NOMBRE DEL CAMPO ', { o: ['Ubicación', 'Talla', 'Número de factura'], a: 0 }, { br: 1 }, 'COMPARAR CON ..... ', { o: ['Sudamérica', 'XL', 'Tokio'], a: 0 }, { br: 1 }, 'VER/OCULTAR CÓDIGOS DE CAMPO ', { o: ['ALT+F9', 'CTRL+A', 'CTRL+O'], a: 0 }],
+        explain: 'La regla Si…Entonces…Sino… evalúa la condición sobre la ubicación (Sudamérica): si se cumple inserta un texto y si no, otro. ALT+F9 alterna los códigos de campo.'
       },
       {
         type: 'dnd', multi: true, label: 'Clasificación', title: 'Ficha de cada comando',
@@ -3872,18 +3807,18 @@
         pairs: [['Plantilla', 'Documento con formato definido para documentos que se crean con frecuencia'],
         ['Marcador', 'Ubicación o texto con un nombre para futuras referencias'],
         ['Control de cambios', 'Marca y muestra los cambios hechos por cualquier usuario'],
-        ['Bloque de direcciones', 'Agrega de una vez todos los campos de dirección'],
+        ['Combinación de correspondencia', 'Crea varios documentos a la vez con diseño idéntico'],
         ['Lista desplegable', 'Control donde el usuario solo puede elegir de la lista de opciones'],
-        ['Documento principal', 'Contiene el texto y los gráficos idénticos para cada versión combinada']],
+        ['Cuadro combinado', 'Control para elegir de la lista o escribir información propia']],
         explain: 'Cada término se asocia con su definición del manual de Word 2016.'
       },
       {
         type: 'dnd', multi: false, label: 'Arrastrar y soltar', title: 'Controles de contenido',
         prompt: 'Une cada control de contenido con la situación en que se usa.',
         hint: 'Arrastra cada tarjeta a su situación (o toca la tarjeta y luego la situación).',
-        zones: [['z1', 'Permite negrita, cursiva y varios párrafos'], ['z2', 'Limita lo que el usuario puede agregar'], ['z3', 'El usuario elige de la lista o escribe su propia información'], ['z4', 'El usuario solo puede elegir una opción de la lista'], ['z5', 'El usuario elige un bloque de texto reutilizable (p. ej., contrato)'], ['z6', 'Se usa a menudo en plantillas para colocar una imagen']],
-        chips: [['k1', 'Texto enriquecido', 'z1'], ['k2', 'Texto sin formato', 'z2'], ['k3', 'Cuadro combinado', 'z3'], ['k4', 'Lista desplegable', 'z4'], ['k5', 'Bloque de creación', 'z5'], ['k6', 'Control de imagen', 'z6']],
-        explain: 'Texto enriquecido admite formato y varios párrafos; texto sin formato limita el contenido; el cuadro combinado también permite escribir; la lista desplegable solo permite elegir; el bloque de creación inserta textos reutilizables; el control de imagen se usa en plantillas.'
+        zones: [['z1', 'Permite negrita, cursiva y varios párrafos'], ['z2', 'Limita lo que el usuario puede agregar'], ['z3', 'El usuario elige de la lista o escribe su propia información'], ['z4', 'El usuario solo puede elegir una opción de la lista']],
+        chips: [['k1', 'Texto enriquecido', 'z1'], ['k2', 'Texto sin formato', 'z2'], ['k3', 'Cuadro combinado', 'z3'], ['k4', 'Lista desplegable', 'z4']],
+        explain: 'Texto enriquecido admite formato y varios párrafos; texto sin formato limita el contenido; el cuadro combinado también permite escribir; la lista desplegable solo permite elegir.'
       },
       {
         type: 'ws', label: 'Sopa de letras', title: 'Herramientas de Word 2016',
@@ -3895,7 +3830,7 @@
         type: 'dnd', multi: false, label: 'Estudio de caso', title: 'Caso: oficios de la unidad de talento humano',
         prompt: 'Caso: la unidad de talento humano de una entidad debe resolver cinco situaciones con Word 2016. Arrastra la solución adecuada a cada problema (sobra una tarjeta).',
         hint: 'Arrastra cada solución a su problema (o toca la solución y luego el problema).',
-        zones: [['p1', 'Debe elaborar 120 oficios iguales donde solo cambian el nombre y la dirección de cada servidor.'], ['p2', 'Cada semana repite el mismo formato de oficio con encabezado y pie de página.'], ['p3', 'El oficio solo debe enviarse a algunos servidores de la lista, no a todos.'], ['p4', 'Quiere ver qué cambió cada compañero en el borrador y aceptar o rechazar los cambios.'], ['p5', 'Necesita un formato de registro que se rellene sin poder alterar los controles.']],
+        zones: [['p1', 'Debe elaborar 120 oficios iguales donde solo cambian el nombre y la dirección de cada servidor.'], ['p2', 'Cada semana repite el mismo formato de oficio.'], ['p3', 'El oficio solo debe enviarse a algunos servidores de la lista, no a todos.'], ['p4', 'Quiere ver qué cambió cada compañero en el borrador y aceptar o rechazar los cambios.'], ['p5', 'Necesita un formato de registro que se rellene sin poder alterar los controles.']],
         chips: [['s1', 'Combinación de correspondencia', 'p1'], ['s2', 'Plantilla de Word', 'p2'], ['s3', 'Editar lista de destinatarios', 'p3'], ['s4', 'Control de cambios', 'p4'], ['s5', 'Formulario con controles de contenido', 'p5'], ['s6', 'Tabla de contenido', null]],
         explain: 'Varios documentos iguales con datos distintos: combinación de correspondencia. Formato repetido: plantilla. Limitar quién recibe: editar lista de destinatarios. Seguir cambios: control de cambios. Registro protegido: formulario con controles de contenido. La tabla de contenido no resuelve ninguna de las cinco situaciones.'
       },
@@ -3903,7 +3838,7 @@
         type: 'single', label: 'Excepción (NO)', title: 'Nombres de marcador',
         prompt: '¿Cuál de los siguientes NO es un nombre válido para un marcador?',
         options: ['Primer_titulo', 'Titulo2', 'Capitulo_Uno', 'Primer titulo'], answer: 3,
-        explain: 'El nombre de un marcador debe comenzar por una letra, puede incluir números y no puede contener espacios; para separar palabras se usa el guion bajo (por ejemplo, Primer_título).'
+        explain: 'El nombre de un marcador debe empezar por una letra y no lleva espacios; para separar palabras se usa el guion bajo (por ejemplo, Primer_titulo).'
       }
     ];
 
@@ -4491,7 +4426,7 @@
       REGISTRO = loadRegistro() || REGISTRO; const reg = REGISTRO || {};
       const setReg = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v || ''; };
       setReg('regNombre', reg.nombre); setReg('regDocumento', reg.documento); setReg('regFicha', reg.ficha);
-      setReg('regPrograma', reg.programa || REG_DEFAULTS.programa); setReg('regCentro', reg.centro || REG_DEFAULTS.centro); setReg('regRegional', reg.regional || REG_DEFAULTS.regional);
+      setReg('regPrograma', reg.programa || REG_DEFAULTS.programa); setReg('regCentro', reg.centro || REG_DEFAULTS.centro); setReg('regRegional', reg.regional || REG_DEFAULTS.regional); setReg('regInstructor', reg.instructor);
       const cw = document.getElementById('reportCharts');
       if (cw) cw.innerHTML = ['chartGameBar', 'chartEvalBar', 'chartGamePie', 'chartTypePie'].map(id => {
         const src = document.getElementById(id); const title = src && src.previousElementSibling ? src.previousElementSibling.textContent : '';

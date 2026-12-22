@@ -360,6 +360,70 @@
       background: #FBFAF7;
     }
 
+    .doc-card {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .doc-thumb {
+      position: relative;
+      display: block;
+      height: 190px;
+      overflow: hidden;
+      border: 1px solid var(--border-cool);
+      border-radius: 8px;
+      background: #FAFAF7;
+    }
+
+    .doc-thumb-icon {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+    }
+
+    .doc-thumb iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      border: none;
+      pointer-events: none;
+    }
+
+    .doc-frame-html {
+      width: 400%;
+      height: 400%;
+      transform: scale(0.25);
+      transform-origin: 0 0;
+    }
+
+    .doc-frame-pdf {
+      width: 100%;
+      height: 100%;
+    }
+
+    .doc-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .doc-actions .material-btn {
+      text-decoration: none;
+    }
+
+    .doc-card:hover .material-btn {
+      background: rgba(31, 122, 108, 0.1);
+      color: var(--teal);
+    }
+
+    .doc-card .material-btn:hover {
+      background: var(--teal);
+      color: #FFFFFF;
+    }
+
     .material-icon {
       font-size: 2.2rem;
       flex: 0 0 auto;
@@ -1246,19 +1310,11 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
         text-transform: uppercase;
-      }
-
-      .report-center {
-        font-size: 13pt;
-        font-weight: 900;
-        color: #14213D;
-        margin: 2px 0;
-        line-height: 1.15;
       }
 
       .report-competencia {
@@ -1515,45 +1571,6 @@
       .badge-low {
         background: #FEE2E2 !important;
         color: #991B1B !important;
-      }
-
-      .report-signatures {
-        margin-top: 14px;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-
-      .report-obs {
-        font-size: 8pt;
-        margin-bottom: 12px;
-      }
-
-      .obs-lines {
-        border-bottom: 1px dashed #999;
-        height: 16px;
-        margin-top: 4px;
-      }
-
-      .sig-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 24px;
-        margin-top: 16px;
-      }
-
-      .sig-box {
-        text-align: center;
-      }
-
-      .sig-line {
-        border-bottom: 1px solid #333;
-        margin-bottom: 4px;
-      }
-
-      .sig-label {
-        font-size: 8pt;
-        font-weight: 700;
-        color: #14213D;
       }
 
       /* Registro del aprendiz */
@@ -2169,16 +2186,16 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Clases de gestores</button>
         <button data-section="informatica">Funcionalidad PowerPoint</button>
+        <button data-section="powerbi">Funcionalidad Power Bi</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="practica">Práctica interactiva</button>
         <button data-section="talleres">Talleres</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2207,7 +2224,7 @@
           <div class="quick-links"><button data-goto="lucia">🤖 LucIA — Presentación del reto y documento oficial de
               Byteon</button>
             <button data-goto="principal">📖 Material Principal — Apunte PowerPoint 2016 (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 4 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — 7 documentos de referencia</button>
             <button data-goto="tipos">📚 Clases de gestores — tradicionales, en línea y especializados</button>
             <button data-goto="informatica">💻 Funcionalidad PowerPoint — patrones, transiciones, animaciones y
               más</button>
@@ -2216,10 +2233,72 @@
             <button data-goto="practica">🧩 Práctica interactiva — preguntas, arrastrar y soltar, tarjetas</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — versión física del juego</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental - Esquema conceptual de gestores de presentación</button>
             <button data-goto="aduana">🛃 Aduana — Control y verificación de aprendizajes</button>
           </div>
         </div>
+      </div>
+
+      <!-- MAPA MENTAL -->
+      <div style="margin-top:32px;">
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Gestores de Presentaciones</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Estructura visual de las clases (Tradicionales, En línea y Especializados) y tipos de gestores de
+            presentación, sus
+            caracter&iacute;sticas y relaciones.
+          </p>
+        </div>
+        <div class="mapamental-actions">
+          <a href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20600%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%3E%3Crect%20width%3D%221000%22%20height%3D%22600%22%20fill%3D%22%23F6F1E7%22/%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22223%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22200%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22220%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ETradicionales%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowerPoint%2C%20Corel%2C%20Harvard%20Graphics%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22323%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22300%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22320%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEn%20l%C3%ADnea%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EGoogle%20Slides%2C%20Prezi%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22423%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22400%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22420%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEspecializados%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22436%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ELaTeX%20Beamer%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22100%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%2277%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%2297%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractiva%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EAhaSlides%2C%20Mentimeter%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22192%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22169%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22189%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ENo%20lineal%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPrezi%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22284%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22261%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22281%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EVisual%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22297%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ECanva%2C%20Beautiful.ai%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22376%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22353%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22373%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ESimplista%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22389%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EZoho%20Show%2C%20Haiku%20Deck%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22468%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22445%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22465%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EDe%20video%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22481%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowtoon%2C%20VideoScribe%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22115%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractividad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22305%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EMultimedia%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22495%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFlexibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22685%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFacilidad%20de%20uso%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22875%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ECompatibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22115%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EUna%20idea%20por%20diapositiva%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22305%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFuente%20de%2024%20pts%20o%20m%C3%A1s%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22495%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEfectos%20con%20moderaci%C3%B3n%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22685%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFondo%20sutil%20y%20contraste%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22875%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EIA%20con%20revisi%C3%B3n%20humana%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22270%22%20y2%3D%22300%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22730%22%20y2%3D%22300%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22110%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22490%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%231F7A6C%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EClases%3C/text%3E%3Crect%20x%3D%22655%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23C68A2E%22/%3E%3Ctext%20x%3D%22730%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ETipos%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%2290%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23D65B4A%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22115%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ECaracter%C3%ADsticas%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%22470%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22495%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EBuenas%20pr%C3%A1cticas%3C/text%3E%3Cellipse%20cx%3D%22500%22%20cy%3D%22300%22%20rx%3D%22105%22%20ry%3D%2248%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22295%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EGestores%20de%3C/text%3E%3Ctext%20x%3D%22500%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3Epresentaciones%3C/text%3E%3C/svg%3E"
+            target="_blank" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            Abrir original
+          </a>
+          <a href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20600%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%3E%3Crect%20width%3D%221000%22%20height%3D%22600%22%20fill%3D%22%23F6F1E7%22/%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22223%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22200%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22220%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ETradicionales%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowerPoint%2C%20Corel%2C%20Harvard%20Graphics%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22323%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22300%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22320%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEn%20l%C3%ADnea%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EGoogle%20Slides%2C%20Prezi%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22423%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22400%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22420%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEspecializados%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22436%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ELaTeX%20Beamer%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22100%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%2277%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%2297%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractiva%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EAhaSlides%2C%20Mentimeter%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22192%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22169%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22189%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ENo%20lineal%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPrezi%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22284%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22261%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22281%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EVisual%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22297%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ECanva%2C%20Beautiful.ai%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22376%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22353%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22373%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ESimplista%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22389%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EZoho%20Show%2C%20Haiku%20Deck%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22468%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22445%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22465%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EDe%20video%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22481%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowtoon%2C%20VideoScribe%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22115%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractividad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22305%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EMultimedia%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22495%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFlexibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22685%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFacilidad%20de%20uso%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22875%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ECompatibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22115%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EUna%20idea%20por%20diapositiva%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22305%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFuente%20de%2024%20pts%20o%20m%C3%A1s%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22495%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEfectos%20con%20moderaci%C3%B3n%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22685%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFondo%20sutil%20y%20contraste%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22875%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EIA%20con%20revisi%C3%B3n%20humana%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22270%22%20y2%3D%22300%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22730%22%20y2%3D%22300%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22110%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22490%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%231F7A6C%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EClases%3C/text%3E%3Crect%20x%3D%22655%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23C68A2E%22/%3E%3Ctext%20x%3D%22730%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ETipos%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%2290%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23D65B4A%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22115%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ECaracter%C3%ADsticas%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%22470%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22495%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EBuenas%20pr%C3%A1cticas%3C/text%3E%3Cellipse%20cx%3D%22500%22%20cy%3D%22300%22%20rx%3D%22105%22%20ry%3D%2248%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22295%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EGestores%20de%3C/text%3E%3Ctext%20x%3D%22500%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3Epresentaciones%3C/text%3E%3C/svg%3E"
+            download="mapa-mental-gestores.svg" class="mapa-btn-dl" title="Descargar imagen">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar
+          </a>
+        </div>
+      </div>
+
+      <div class="mapamental-card">
+        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+          <img
+            src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20600%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%3E%3Crect%20width%3D%221000%22%20height%3D%22600%22%20fill%3D%22%23F6F1E7%22/%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22223%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22200%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22220%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ETradicionales%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowerPoint%2C%20Corel%2C%20Harvard%20Graphics%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22323%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22300%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22320%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEn%20l%C3%ADnea%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EGoogle%20Slides%2C%20Prezi%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22423%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22400%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22420%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEspecializados%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22436%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ELaTeX%20Beamer%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22100%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%2277%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%2297%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractiva%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EAhaSlides%2C%20Mentimeter%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22192%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22169%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22189%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ENo%20lineal%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPrezi%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22284%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22261%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22281%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EVisual%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22297%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ECanva%2C%20Beautiful.ai%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22376%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22353%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22373%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ESimplista%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22389%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EZoho%20Show%2C%20Haiku%20Deck%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22468%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22445%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22465%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EDe%20video%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22481%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowtoon%2C%20VideoScribe%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22115%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractividad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22305%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EMultimedia%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22495%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFlexibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22685%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFacilidad%20de%20uso%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22875%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ECompatibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22115%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EUna%20idea%20por%20diapositiva%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22305%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFuente%20de%2024%20pts%20o%20m%C3%A1s%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22495%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEfectos%20con%20moderaci%C3%B3n%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22685%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFondo%20sutil%20y%20contraste%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22875%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EIA%20con%20revisi%C3%B3n%20humana%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22270%22%20y2%3D%22300%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22730%22%20y2%3D%22300%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22110%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22490%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%231F7A6C%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EClases%3C/text%3E%3Crect%20x%3D%22655%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23C68A2E%22/%3E%3Ctext%20x%3D%22730%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ETipos%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%2290%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23D65B4A%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22115%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ECaracter%C3%ADsticas%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%22470%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22495%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EBuenas%20pr%C3%A1cticas%3C/text%3E%3Cellipse%20cx%3D%22500%22%20cy%3D%22300%22%20rx%3D%22105%22%20ry%3D%2248%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22295%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EGestores%20de%3C/text%3E%3Ctext%20x%3D%22500%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3Epresentaciones%3C/text%3E%3C/svg%3E"
+            alt="Mapa Mental - Gestores de Presentaciones" class="mapamental-img" id="mapaImg">
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
+          </div>
+        </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Tradicionales</span>
+            <span class="mapa-badge b-secondary">En línea</span>
+            <span class="mapa-badge b-tertiary">Especializados</span>
+          </div>
+          <span class="mapa-note">Mapa mental generado a partir de los PDF del reto</span>
+        </div>
+      </div>
       </div>
     </section>
 
@@ -2246,8 +2325,8 @@
     <section data-section="material">
       <img class="card-intro-img" src="gestor3.png" alt="Material de apoyo sobre gestores de presentaciones"
         style="width:240px;max-width:100%;height:auto;">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia sobre gestores de
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
+      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos de referencia sobre gestores de
         presentación, PowerPoint 2016 y visualización de datos.</p>
       <div class="material-grid"><a href="1558345397_0416_DEMO.pdf" target="_blank" class="material-card">
           <div class="material-icon">📄</div>
@@ -2284,7 +2363,32 @@
             <p>Material complementario sobre gestores de presentaciones y PowerPoint.</p><span
               class="material-btn">Abrir documento PDF ↗</span>
           </div>
-        </a></div>
+        </a>
+        <div class="material-card doc-card">
+          <a class="doc-thumb" href="Gestores%20de%20presentaciones%20%C2%B7%20Informe%20de%20investigaci%C3%B3n.html" target="_blank" rel="noopener" aria-label="Ampliar Gestores de presentaciones · Informe de investigación en una pestaña nueva">
+            <span class="doc-thumb-icon">📄</span>
+            <iframe class="doc-frame-html" src="Gestores%20de%20presentaciones%20%C2%B7%20Informe%20de%20investigaci%C3%B3n.html" title="Miniatura del informe de investigación" loading="lazy" sandbox="allow-scripts" scrolling="no" tabindex="-1"></iframe>
+          </a>
+          <div class="material-body"><span class="tag">DOCUMENTO 06</span>
+            <h3>Gestores de presentaciones · Informe de investigación</h3>
+            <p>Informe de investigación en formato web (HTML).</p>
+            <div class="doc-actions"><a class="material-btn" href="Gestores%20de%20presentaciones%20%C2%B7%20Informe%20de%20investigaci%C3%B3n.html" target="_blank" rel="noopener">Ampliar en pestaña ↗</a>
+              <a class="material-btn" href="Gestores%20de%20presentaciones%20%C2%B7%20Informe%20de%20investigaci%C3%B3n.html" download="Gestores de presentaciones · Informe de investigación.html">Descargar ⬇</a></div>
+          </div>
+        </div>
+        <div class="material-card doc-card">
+          <a class="doc-thumb" href="Gestores_de_Presentaciones.pdf" target="_blank" rel="noopener" aria-label="Ampliar Gestores de Presentaciones en una pestaña nueva">
+            <span class="doc-thumb-icon">📄</span>
+            <iframe class="doc-frame-pdf" src="Gestores_de_Presentaciones.pdf#toolbar=0&navpanes=0&view=FitH" title="Miniatura de Gestores de Presentaciones (PDF)" loading="lazy" tabindex="-1"></iframe>
+          </a>
+          <div class="material-body"><span class="tag">DOCUMENTO 07</span>
+            <h3>Gestores de Presentaciones</h3>
+            <p>Documento en formato PDF.</p>
+            <div class="doc-actions"><a class="material-btn" href="Gestores_de_Presentaciones.pdf" target="_blank" rel="noopener">Ampliar en pestaña ↗</a>
+              <a class="material-btn" href="Gestores_de_Presentaciones.pdf" download="Gestores_de_Presentaciones.pdf">Descargar ⬇</a></div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- LUCIA ASISTENTE IA -->
@@ -2547,6 +2651,261 @@
       </details>
     </section>
 
+    <!-- POWER BI -->
+    <section data-section="powerbi">
+      <span class="tag">INTELIGENCIA DE NEGOCIOS</span>
+      <h2 style="font-size:1.5rem;margin:4px 0 6px;">Power BI: instalación, uso y manejo</h2>
+      <p style="color:var(--ink-soft);margin-bottom:10px;">Power BI es la plataforma de Microsoft para conectar datos,
+        transformarlos, relacionarlos y convertirlos en informes y paneles interactivos que apoyan la toma de decisiones.
+        No es un gestor de presentaciones: es una herramienta de análisis cuyos resultados se pueden exponer ante una
+        audiencia.</p>
+
+      <h3 style="font-size:1.02rem;margin:22px 0 4px;">Flujo de trabajo</h3>
+      <div class="flow"><span class="flow-step">Obtener datos</span><span class="flow-arrow">→</span><span
+          class="flow-step">Transformar (Power Query)</span><span class="flow-arrow">→</span><span
+          class="flow-step">Modelar</span><span class="flow-arrow">→</span><span class="flow-step">Calcular
+          (DAX)</span><span class="flow-arrow">→</span><span class="flow-step">Visualizar</span><span
+          class="flow-arrow">→</span><span class="flow-step">Publicar y compartir</span></div>
+
+      <h3 style="font-size:1.02rem;margin:26px 0 4px;">Componentes</h3>
+      <div class="it-grid">
+        <div class="it-card">
+          <h4>Power BI Desktop</h4>
+          <p>Aplicación gratuita para Windows donde se preparan los datos, se crea el modelo y se diseñan los informes
+            (archivo .pbix).</p>
+        </div>
+        <div class="it-card">
+          <h4>Servicio Power BI</h4>
+          <p>Versión en la nube (app.powerbi.com) para publicar, compartir, crear paneles y programar la actualización de
+            datos.</p>
+        </div>
+        <div class="it-card">
+          <h4>Power BI Mobile</h4>
+          <p>Aplicaciones para teléfono y tableta que permiten consultar informes y paneles publicados.</p>
+        </div>
+        <div class="it-card">
+          <h4>Power BI Report Server</h4>
+          <p>Opción para publicar informes en servidores propios de la organización. Usa su propia versión de Desktop.</p>
+        </div>
+      </div>
+
+      <details class="deepen" open>
+        <summary>Instalación de Power BI Desktop</summary>
+        <div class="subgrid">
+          <div class="card-basic">
+            <h4 style="margin-bottom:6px;">Opción 1: Microsoft Store (recomendada)</h4>
+            <ol class="steps">
+              <li>Abre <strong>Microsoft Store</strong> en Windows.</li>
+              <li>Busca <strong>Power BI Desktop</strong> y verifica que el editor sea Microsoft Corporation.</li>
+              <li>Selecciona <strong>Obtener</strong> o <strong>Instalar</strong>.</li>
+              <li>Abre la aplicación. No pide permisos de administrador y se actualiza sola.</li>
+            </ol>
+          </div>
+          <div class="card-basic">
+            <h4 style="margin-bottom:6px;">Opción 2: instalador .exe</h4>
+            <ol class="steps">
+              <li>Entra al <a href="https://www.microsoft.com/download/details.aspx?id=58494" target="_blank"
+                  rel="noopener">Centro de descargas de Microsoft</a>.</li>
+              <li>Elige el idioma y descarga <strong>PBIDesktopSetup_x64.exe</strong>.</li>
+              <li>Ejecuta el archivo, acepta los términos y completa el asistente.</li>
+              <li>Actualízalo manualmente: Microsoft publica una versión cada mes y solo da soporte a la más reciente.</li>
+            </ol>
+          </div>
+        </div>
+        <table class="quality-table">
+          <thead>
+            <tr>
+              <th>Requisito</th>
+              <th>Mínimo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Sistema operativo</td>
+              <td>Windows 10 o Windows Server 2016, o posterior (solo 64 bits)</td>
+            </tr>
+            <tr>
+              <td>Memoria RAM</td>
+              <td>2 GB disponibles; se recomiendan 4 GB o más</td>
+            </tr>
+            <tr>
+              <td>Procesador</td>
+              <td>Se recomienda 1 GHz de 64 bits o superior</td>
+            </tr>
+            <tr>
+              <td>Pantalla</td>
+              <td>1440 × 900 o 1600 × 900</td>
+            </tr>
+            <tr>
+              <td>Componentes</td>
+              <td>.NET 4.7.2 o posterior, Microsoft Edge y WebView2 Runtime</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="color:var(--ink-soft);font-size:0.88rem;margin-top:10px;">En Mac o Linux no hay versión de Desktop: se
+          puede usar el servicio en el navegador (con funciones de creación más limitadas) o un equipo Windows virtual.</p>
+      </details>
+
+      <h3 style="font-size:1.02rem;margin:26px 0 4px;">La interfaz</h3>
+      <div class="it-grid">
+        <div class="it-card">
+          <h4>Vista de informe</h4>
+          <p>El lienzo donde se crean las páginas con gráficos, tarjetas, tablas, mapas y segmentadores.</p>
+        </div>
+        <div class="it-card">
+          <h4>Vista de tabla</h4>
+          <p>Muestra las filas y columnas cargadas para revisar datos, tipos y formatos.</p>
+        </div>
+        <div class="it-card">
+          <h4>Vista de modelo</h4>
+          <p>Diagrama de las tablas y sus relaciones.</p>
+        </div>
+        <div class="it-card">
+          <h4>Paneles laterales</h4>
+          <p><strong>Datos</strong> (campos), <strong>Visualizaciones</strong> (tipo y formato del gráfico) y
+            <strong>Filtros</strong> (por objeto, página o todo el informe).</p>
+        </div>
+      </div>
+
+      <details class="deepen" open>
+        <summary>Manejo paso a paso: tu primer informe</summary>
+        <ol class="steps">
+          <li><strong>Obtener datos:</strong> en Inicio, elige Excel, CSV, SQL Server, web u otro origen. Puedes practicar
+            con la base de Talento Humano de la pestaña Talleres.</li>
+          <li><strong>Transformar:</strong> en Power Query, asigna el tipo de dato correcto, quita duplicados y errores,
+            renombra columnas y aplica los cambios.</li>
+          <li><strong>Modelar:</strong> relaciona las tablas por una columna común (por ejemplo, el ID del empleado).
+            Conviene un modelo en estrella: una tabla de hechos rodeada de tablas descriptivas.</li>
+          <li><strong>Calcular:</strong> crea medidas con DAX.</li>
+          <li><strong>Visualizar:</strong> arrastra campos al lienzo, elige el gráfico y agrega segmentadores.</li>
+          <li><strong>Guardar:</strong> conserva el archivo .pbix.</li>
+          <li><strong>Publicar:</strong> inicia sesión, selecciona Publicar y elige un área de trabajo.</li>
+        </ol>
+        <div class="subgrid">
+          <div class="card-basic">
+            <h4 style="margin-bottom:6px;">Medidas DAX de ejemplo</h4>
+            <p>Ajusta los nombres de tabla y columna a tus datos.</p>
+            <p><code>Total empleados = COUNTROWS(Empleados)</code></p>
+            <p><code>Salario promedio = AVERAGE(Empleados[Salario])</code></p>
+            <p><code>Empleados activos = CALCULATE([Total empleados], Empleados[Estado] = "Activo")</code></p>
+            <p><code>% activos = DIVIDE([Empleados activos], [Total empleados])</code></p>
+          </div>
+          <div class="card-basic">
+            <h4 style="margin-bottom:6px;">Medida o columna calculada</h4>
+            <p><strong>Medida:</strong> se calcula al consultar y responde a los filtros. Úsala para totales, promedios y
+              porcentajes.</p>
+            <p><strong>Columna calculada:</strong> se calcula fila por fila al actualizar y ocupa espacio en el modelo.
+              Úsala para clasificar, como los rangos de edad.</p>
+          </div>
+        </div>
+      </details>
+
+      <h3 style="font-size:1.02rem;margin:26px 0 4px;">¿Qué visual usar?</h3>
+      <table class="quality-table">
+        <thead>
+          <tr>
+            <th>Pregunta</th>
+            <th>Visual recomendado</th>
+            <th>Ejemplo en Talento Humano</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>¿Cuánto es?</td>
+            <td>Tarjeta</td>
+            <td>Total de empleados</td>
+          </tr>
+          <tr>
+            <td>¿Quién tiene más?</td>
+            <td>Barras o columnas</td>
+            <td>Empleados por área</td>
+          </tr>
+          <tr>
+            <td>¿Cómo cambia en el tiempo?</td>
+            <td>Líneas</td>
+            <td>Ingresos de personal por mes</td>
+          </tr>
+          <tr>
+            <td>¿Qué parte del total?</td>
+            <td>Anillo, con pocas categorías</td>
+            <td>Distribución por tipo de contrato</td>
+          </tr>
+          <tr>
+            <td>¿Cuál es el detalle?</td>
+            <td>Tabla o matriz</td>
+            <td>Salario por cargo y área</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <details class="deepen">
+        <summary>Cuentas, licencias y compartir</summary>
+        <table class="quality-table">
+          <thead>
+            <tr>
+              <th>Licencia</th>
+              <th>Precio de lista (USD)</th>
+              <th>Para qué sirve</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gratuita</td>
+              <td>0</td>
+              <td>Crear informes en Desktop y trabajar en el área personal.</td>
+            </tr>
+            <tr>
+              <td>Pro</td>
+              <td>14 por usuario al mes (pago anual)</td>
+              <td>Publicar, compartir y colaborar.</td>
+            </tr>
+            <tr>
+              <td>Premium por usuario</td>
+              <td>24 por usuario al mes (pago anual)</td>
+              <td>Modelos más grandes, más actualizaciones diarias y funciones avanzadas.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="color:var(--ink-soft);font-size:0.88rem;margin-top:10px;">Precios consultados en diciembre de 2026;
+          pueden variar por país e impuestos. Para iniciar sesión en el servicio se requiere una cuenta laboral o
+          educativa, no una de correo personal.</p>
+      </details>
+
+      <details class="deepen">
+        <summary>Buenas prácticas, seguridad y errores frecuentes</summary>
+        <div class="subgrid">
+          <div class="card-basic">
+            <h4 style="margin-bottom:6px;">Buenas prácticas</h4>
+            <ul class="checklist">
+              <li>Define primero la pregunta que debe responder el informe.</li>
+              <li>Pon los indicadores principales arriba y pocos visuales por página.</li>
+              <li>Usa títulos claros, colores coherentes y texto alternativo.</li>
+              <li>Verifica los totales contra la fuente antes de publicar.</li>
+            </ul>
+          </div>
+          <div class="card-basic">
+            <h4 style="margin-bottom:6px;">Datos de personas</h4>
+            <ul class="checklist">
+              <li>La información de empleados está protegida (en Colombia, Ley 1581 de 2012).</li>
+              <li>No uses «Publicar en la web» con datos internos: deja el informe abierto a cualquier persona.</li>
+              <li>Limita el acceso por área de trabajo y aplica seguridad por filas cuando haga falta.</li>
+            </ul>
+          </div>
+          <div class="card-basic">
+            <h4 style="margin-bottom:6px;">Errores frecuentes</h4>
+            <p><strong>Totales repetidos o raros:</strong> revisa las relaciones y los duplicados.</p>
+            <p><strong>Fechas o números como texto:</strong> corrige el tipo de dato en Power Query.</p>
+            <p><strong>Falla la actualización:</strong> revisa la ruta del archivo, las credenciales y la puerta de enlace
+              si el origen está en un equipo local.</p>
+          </div>
+        </div>
+      </details>
+
+      <p style="margin-top:22px;font-size:0.88rem;">Para profundizar: <a
+          href="https://learn.microsoft.com/es-es/power-bi/" target="_blank" rel="noopener">documentación oficial de
+          Power BI en Microsoft Learn</a>.</p>
+    </section>
+
     <!-- EVALUADOR -->
     <section data-section="evaluador">
       <h2 style="font-size:1.5rem;margin-bottom:6px;">Evaluador de gestores y presentaciones</h2>
@@ -2592,7 +2951,7 @@
           </div>
           <div class="criteria">
             <h4>5. Flexibilidad y diseño</h4>
-            <p>¿Ofrece plantillas, temas y opciones para personalizar el diseño y la estructura?</p>
+            <p>¿Ofrece temas, patrones y diseños para personalizar el diseño y la estructura?</p>
             <div class="scale"><label><input type="radio" name="g5" value="0"> No</label><label><input type="radio"
                   name="g5" value="1"> Pocas opciones</label><label><input type="radio" name="g5" value="2"> Sí,
                 amplias</label></div>
@@ -2620,7 +2979,7 @@
         <form id="evalFormTecnico" data-max="14" data-kind="tecnico">
           <div class="criteria">
             <h4>1. Simplicidad</h4>
-            <p>¿Se eliminó la información superflua y se dejó espacio en blanco?</p>
+            <p>¿Se eliminó la información superflua, como logos, tablas o gráficos que no aportan?</p>
             <div class="scale"><label><input type="radio" name="t1" value="0"> No</label><label><input type="radio"
                   name="t1" value="1"> Parcialmente</label><label><input type="radio" name="t1" value="2"> Sí</label>
             </div>
@@ -2660,8 +3019,8 @@
             </div>
           </div>
           <div class="criteria">
-            <h4>7. Ortografía y peso del archivo</h4>
-            <p>¿Se revisó la ortografía y los objetos son pequeños para que la presentación sea liviana?</p>
+            <h4>7. Ortografía y accesibilidad</h4>
+            <p>¿Se revisó la ortografía y se incluyeron texto alternativo y subtítulos?</p>
             <div class="scale"><label><input type="radio" name="t7" value="0"> No</label><label><input type="radio"
                   name="t7" value="1"> Parcialmente</label><label><input type="radio" name="t7" value="2"> Sí</label>
             </div>
@@ -2863,69 +3222,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Gestores de Presentaciones</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual de las clases (Tradicionales, En línea y Especializados) y tipos de gestores de
-            presentación, sus
-            caracter&iacute;sticas y relaciones.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <a href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20600%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%3E%3Crect%20width%3D%221000%22%20height%3D%22600%22%20fill%3D%22%23F6F1E7%22/%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22223%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22200%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22220%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ETradicionales%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowerPoint%2C%20Corel%2C%20Harvard%20Graphics%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22323%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22300%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22320%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEn%20l%C3%ADnea%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EGoogle%20Slides%2C%20Prezi%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22423%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22400%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22420%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEspecializados%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22436%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ELaTeX%20Beamer%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22100%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%2277%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%2297%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractiva%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EAhaSlides%2C%20Mentimeter%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22192%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22169%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22189%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ENo%20lineal%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPrezi%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22284%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22261%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22281%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EVisual%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22297%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ECanva%2C%20Beautiful.ai%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22376%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22353%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22373%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ESimplista%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22389%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EZoho%20Show%2C%20Haiku%20Deck%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22468%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22445%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22465%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EDe%20video%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22481%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowtoon%2C%20VideoScribe%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22115%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractividad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22305%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EMultimedia%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22495%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFlexibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22685%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFacilidad%20de%20uso%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22875%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ECompatibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22115%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EUna%20idea%20por%20diapositiva%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22305%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFuente%20de%2024%20pts%20o%20m%C3%A1s%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22495%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEfectos%20con%20moderaci%C3%B3n%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22685%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFondo%20sutil%20y%20contraste%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22875%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EIA%20con%20revisi%C3%B3n%20humana%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22270%22%20y2%3D%22300%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22730%22%20y2%3D%22300%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22110%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22490%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%231F7A6C%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EClases%3C/text%3E%3Crect%20x%3D%22655%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23C68A2E%22/%3E%3Ctext%20x%3D%22730%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ETipos%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%2290%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23D65B4A%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22115%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ECaracter%C3%ADsticas%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%22470%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22495%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EBuenas%20pr%C3%A1cticas%3C/text%3E%3Cellipse%20cx%3D%22500%22%20cy%3D%22300%22%20rx%3D%22105%22%20ry%3D%2248%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22295%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EGestores%20de%3C/text%3E%3Ctext%20x%3D%22500%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3Epresentaciones%3C/text%3E%3C/svg%3E"
-            target="_blank" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original
-          </a>
-          <a href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20600%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%3E%3Crect%20width%3D%221000%22%20height%3D%22600%22%20fill%3D%22%23F6F1E7%22/%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22223%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22200%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22220%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ETradicionales%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowerPoint%2C%20Corel%2C%20Harvard%20Graphics%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22323%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22300%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22320%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEn%20l%C3%ADnea%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EGoogle%20Slides%2C%20Prezi%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22423%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22400%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22420%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEspecializados%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22436%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ELaTeX%20Beamer%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22100%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%2277%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%2297%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractiva%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EAhaSlides%2C%20Mentimeter%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22192%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22169%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22189%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ENo%20lineal%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPrezi%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22284%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22261%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22281%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EVisual%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22297%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ECanva%2C%20Beautiful.ai%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22376%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22353%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22373%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ESimplista%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22389%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EZoho%20Show%2C%20Haiku%20Deck%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22468%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22445%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22465%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EDe%20video%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22481%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowtoon%2C%20VideoScribe%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22115%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractividad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22305%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EMultimedia%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22495%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFlexibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22685%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFacilidad%20de%20uso%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22875%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ECompatibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22115%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EUna%20idea%20por%20diapositiva%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22305%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFuente%20de%2024%20pts%20o%20m%C3%A1s%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22495%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEfectos%20con%20moderaci%C3%B3n%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22685%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFondo%20sutil%20y%20contraste%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22875%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EIA%20con%20revisi%C3%B3n%20humana%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22270%22%20y2%3D%22300%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22730%22%20y2%3D%22300%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22110%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22490%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%231F7A6C%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EClases%3C/text%3E%3Crect%20x%3D%22655%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23C68A2E%22/%3E%3Ctext%20x%3D%22730%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ETipos%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%2290%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23D65B4A%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22115%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ECaracter%C3%ADsticas%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%22470%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22495%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EBuenas%20pr%C3%A1cticas%3C/text%3E%3Cellipse%20cx%3D%22500%22%20cy%3D%22300%22%20rx%3D%22105%22%20ry%3D%2248%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22295%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EGestores%20de%3C/text%3E%3Ctext%20x%3D%22500%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3Epresentaciones%3C/text%3E%3C/svg%3E"
-            download="mapa-mental-gestores.svg" class="mapa-btn-dl" title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar
-          </a>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <img
-            src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20600%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%3E%3Crect%20width%3D%221000%22%20height%3D%22600%22%20fill%3D%22%23F6F1E7%22/%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22223%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22200%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22220%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ETradicionales%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowerPoint%2C%20Corel%2C%20Harvard%20Graphics%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22323%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22300%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22320%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEn%20l%C3%ADnea%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22336%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EGoogle%20Slides%2C%20Prezi%3C/text%3E%3Cline%20x1%3D%22270%22%20y1%3D%22300%22%20x2%3D%22220%22%20y2%3D%22423%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2210%22%20y%3D%22400%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22420%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEspecializados%3C/text%3E%3Ctext%20x%3D%22115%22%20y%3D%22436%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ELaTeX%20Beamer%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22100%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%2277%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%2297%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractiva%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EAhaSlides%2C%20Mentimeter%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22192%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22169%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22189%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ENo%20lineal%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22205%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPrezi%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22284%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22261%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22281%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EVisual%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22297%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3ECanva%2C%20Beautiful.ai%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22376%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22353%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22373%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ESimplista%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22389%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EZoho%20Show%2C%20Haiku%20Deck%3C/text%3E%3Cline%20x1%3D%22730%22%20y1%3D%22300%22%20x2%3D%22780%22%20y2%3D%22468%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22780%22%20y%3D%22445%22%20width%3D%22210%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22885%22%20y%3D%22465%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EDe%20video%3C/text%3E%3Ctext%20x%3D%22885%22%20y%3D%22481%22%20text-anchor%3D%22middle%22%20font-size%3D%2210.5%22%20fill%3D%22%235B6472%22%3EPowtoon%2C%20VideoScribe%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22115%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EInteractividad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22305%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EMultimedia%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22495%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFlexibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22685%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFacilidad%20de%20uso%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22110%22%20x2%3D%22875%22%20y2%3D%2266%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%2220%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%2248%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3ECompatibilidad%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22115%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EUna%20idea%20por%20diapositiva%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22305%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22215%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22305%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFuente%20de%2024%20pts%20o%20m%C3%A1s%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22495%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22405%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22495%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EEfectos%20con%20moderaci%C3%B3n%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22685%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22595%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22685%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EFondo%20sutil%20y%20contraste%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22490%22%20x2%3D%22875%22%20y2%3D%22534%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22785%22%20y%3D%22534%22%20width%3D%22180%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22875%22%20y%3D%22562%22%20text-anchor%3D%22middle%22%20font-size%3D%2212.5%22%20font-weight%3D%22700%22%20fill%3D%22%2314213D%22%3EIA%20con%20revisi%C3%B3n%20humana%3C/text%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22270%22%20y2%3D%22300%22%20stroke%3D%22%231F7A6C%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22730%22%20y2%3D%22300%22%20stroke%3D%22%23C68A2E%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22110%22%20stroke%3D%22%23D65B4A%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22500%22%20y1%3D%22300%22%20x2%3D%22500%22%20y2%3D%22490%22%20stroke%3D%22%2314213D%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%231F7A6C%22/%3E%3Ctext%20x%3D%22270%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EClases%3C/text%3E%3Crect%20x%3D%22655%22%20y%3D%22280%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23C68A2E%22/%3E%3Ctext%20x%3D%22730%22%20y%3D%22305%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ETipos%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%2290%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23D65B4A%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22115%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3ECaracter%C3%ADsticas%3C/text%3E%3Crect%20x%3D%22425%22%20y%3D%22470%22%20width%3D%22150%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22495%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EBuenas%20pr%C3%A1cticas%3C/text%3E%3Cellipse%20cx%3D%22500%22%20cy%3D%22300%22%20rx%3D%22105%22%20ry%3D%2248%22%20fill%3D%22%2314213D%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%22295%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3EGestores%20de%3C/text%3E%3Ctext%20x%3D%22500%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-size%3D%2215%22%20font-weight%3D%22800%22%20fill%3D%22%23fff%22%3Epresentaciones%3C/text%3E%3C/svg%3E"
-            alt="Mapa Mental - Gestores de Presentaciones" class="mapamental-img" id="mapaImg">
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Tradicionales</span>
-            <span class="mapa-badge b-secondary">En línea</span>
-            <span class="mapa-badge b-tertiary">Especializados</span>
-          </div>
-          <span class="mapa-note">Mapa mental generado a partir de los PDF del reto</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA -->
     <section data-section="aduana">
       <div class="aduana-wrapper aduana-frame-wrapper" style="width: 100%; min-height: 860px; margin: 0 auto;">
@@ -2962,8 +3258,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON
             PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -2999,7 +3294,8 @@
               id="regNombre"></span></div>
           <div class="report-field"><span class="label">N&uacute;mero de documento:</span> <span class="reg-val"
               id="regDocumento"></span></div>
-          <div class="report-field"><span class="label">Ficha:</span> <span class="reg-val" id="regFicha"></span></div>
+          <div class="report-field"><span class="label">N&uacute;mero de ficha:</span> <span class="reg-val"
+              id="regFicha"></span></div>
           <div class="report-field report-field-wide"><span class="label">Programa:</span> <span class="reg-val"
               id="regPrograma"></span></div>
           <div class="report-field"><span class="label">Centro de formaci&oacute;n:</span> <span class="reg-val"
@@ -3008,7 +3304,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span>
           </div>
         </div>
       </div>
@@ -3061,24 +3358,6 @@
         <div id="reportGameTable"></div>
       </div>
 
-      <!-- FIRMAS Y OBSERVACIONES -->
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top: 6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
-      </div>
     </div><!-- /.report-body -->
   </div><!-- /#printReport -->
 
@@ -3121,10 +3400,10 @@
       { text: "Un gestor orientado a presentaciones con contenido numérico en el ámbito científico y técnico.", type: "especializado", explain: "Las presentaciones con contenido numérico científico y técnico son la clase especializada." },
       { text: "Harvard Graphics, gestor clásico usado en entornos empresariales y educativos.", type: "tradicional", explain: "Es un gestor tradicional, como PowerPoint y Corel Presentation." },
       { text: "Plataforma web donde varias personas editan a la vez la misma presentación y la consultan desde cualquier dispositivo con conexión.", type: "enlinea", explain: "La colaboración en tiempo real y el acceso desde cualquier lugar caracterizan a los gestores en línea." },
-      { text: "Programa de Office con Patrón de diapositivas, transiciones y animaciones, que puede guardar la presentación como .ppsx para que se ejecute al abrirla.", type: "tradicional", explain: "Son funciones de PowerPoint 2016, un gestor tradicional." },
-      { text: "Presentación para exponer resultados con fórmulas y datos técnicos dirigida a público científico.", type: "especializado", explain: "Ese uso corresponde a gestores especializados como LaTeX Beamer." },
+      { text: "Programa de Office con Patrón de diapositivas, transiciones y animaciones, que puede guardar la presentación como .pptx o .ppsx.", type: "tradicional", explain: "Son funciones de PowerPoint 2016, un gestor tradicional." },
+      { text: "Presentación para exponer resultados con contenido numérico y datos técnicos dirigida a público científico.", type: "especializado", explain: "Ese uso corresponde a gestores especializados como LaTeX Beamer." },
       { text: "Herramienta en línea ideal para trabajar en equipo sin depender de un solo computador.", type: "enlinea", explain: "Los gestores en línea permiten colaborar y acceder desde cualquier lugar." },
-      { text: "PowerPoint usado en una exposición con proyector, con notas para el orador y transiciones entre diapositivas.", type: "tradicional", explain: "Es un uso típico de un gestor tradicional instalado en el equipo." }
+      { text: "PowerPoint usado en una exposición que se inicia con F5 y avanza con transiciones entre diapositivas.", type: "tradicional", explain: "Es un uso típico de un gestor tradicional instalado en el equipo." }
     ];
 
     // ---------- Registro del aprendiz (capturado en index.html) ----------
@@ -3660,6 +3939,7 @@
       setReg('regPrograma', reg.programa || REG_DEFAULTS.programa);
       setReg('regCentro', reg.centro || REG_DEFAULTS.centro);
       setReg('regRegional', reg.regional || REG_DEFAULTS.regional);
+      setReg('regInstructor', reg.instructor);
 
       // Gráficos del dashboard
       const chartsWrap = document.getElementById('reportCharts');
