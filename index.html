@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 
 <head>
@@ -405,7 +405,9 @@
         .hz-rapnum{align-self:flex-start;background:#1e293b;color:#fff;font-size:.65rem;font-weight:900;letter-spacing:.1em;padding:.2rem .6rem;border-radius:.4rem}
         .hz-sub{align-self:flex-start;background:#fff;border:1px solid #cbd5e1;border-radius:.5rem;padding:.2rem .6rem;font-size:.72rem;font-weight:800;color:#78350f}.hz-sub i{color:#d97706}
         .hz-week{text-align:center;font-weight:800;color:#1e293b}
-        .hz-weekc1{background:#C4D7F2 !important}.hz-weekc2{background:#BFE5CE !important}
+        .hz-weekc1{background:#C4D7F2 !important}.hz-weekc2{background:#F3D5A5 !important}
+        .hz-weekc3{background:#C9E8D2 !important}.hz-weekc4{background:#DCCEF2 !important}
+        .hz-weekc5{background:#F2C9C9 !important}
         .hz-week span{display:block;font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;color:#475569;font-weight:700}
         .hz-week b{font-size:1.15rem;font-weight:900}
         .hz-tema{font-weight:700;color:#0f172a;line-height:1.5}
@@ -458,20 +460,9 @@
                             onerror="this.style.display='none'" />
                     </div>
                     <div>
-                        <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 mb-1">
-                            <span
-                                class="text-xs sm:text-sm font-black tracking-widest uppercase text-white/95 drop-shadow-sm">
-                                SERVICIO NACIONAL DE APRENDIZAJE SENA
-                            </span>
-                            <span class="text-xs sm:text-sm text-[#C68A2E] font-black hidden sm:inline">&bull;</span>
-                            <span
-                                class="text-xs sm:text-sm font-black tracking-wider uppercase text-emerald-300 drop-shadow-sm">
-                                REGIONAL DISTRITO CAPITAL
-                            </span>
-                        </div>
                         <h1
                             class="text-xl sm:text-2xl md:text-3xl font-black tracking-tight text-white leading-snug drop-shadow-md">
-                            CENTRO DE GESTI&Oacute;N ADMINISTRATIVA
+                            SERVICIO NACIONAL DE APRENDIZAJE SENA
                         </h1>
                     </div>
                 </div>
@@ -583,15 +574,15 @@
                 <i class="fas fa-trophy text-sm"></i>
                 <span>Recompensas</span>
             </button>
-            <button class="tab-btn" data-tab="retos"
-                style="--accent:#4338CA;--accent-border:#BDB9EC;--accent-glow:rgba(67,56,202,0.3);">
-                <i class="fas fa-rocket text-sm"></i>
-                <span>Retos Byteon</span>
-            </button>
             <button class="tab-btn" data-tab="horario"
                 style="--accent:#0F766E;--accent-border:#A9D2CD;--accent-glow:rgba(15,118,110,0.3);">
                 <i class="fas fa-calendar-alt text-sm"></i>
                 <span>Horario</span>
+            </button>
+            <button class="tab-btn" data-tab="retos"
+                style="--accent:#4338CA;--accent-border:#BDB9EC;--accent-glow:rgba(67,56,202,0.3);">
+                <i class="fas fa-rocket text-sm"></i>
+                <span>Retos Byteon</span>
             </button>
         </div>
     </div>
@@ -662,18 +653,24 @@
                         </div>
 
                         <div>
-                            <label class="reg-label" for="reg-centro"><i class="fas fa-lock text-[10px] mr-1"></i>Centro
-                                de
-                                formación</label>
-                            <input id="reg-centro" type="text" class="reg-input reg-locked"
-                                value="Centro de Gestión Administrativa" readonly tabindex="-1" />
+                            <label class="reg-label" for="reg-centro">Centro de formación</label>
+                            <input id="reg-centro" name="centro" type="text" class="reg-input"
+                                placeholder="Nombre del centro de formación" maxlength="100" />
+                            <p class="reg-error" data-error-for="reg-centro"></p>
                         </div>
 
                         <div>
-                            <label class="reg-label" for="reg-regional"><i
-                                    class="fas fa-lock text-[10px] mr-1"></i>Regional</label>
-                            <input id="reg-regional" type="text" class="reg-input reg-locked"
-                                value="Regional Distrito Capital" readonly tabindex="-1" />
+                            <label class="reg-label" for="reg-regional">Regional</label>
+                            <input id="reg-regional" name="regional" type="text" class="reg-input"
+                                placeholder="Nombre de la regional" maxlength="100" />
+                            <p class="reg-error" data-error-for="reg-regional"></p>
+                        </div>
+
+                        <div class="sm:col-span-2">
+                            <label class="reg-label" for="reg-instructor">Instructor</label>
+                            <input id="reg-instructor" name="instructor" type="text" class="reg-input"
+                                placeholder="Nombre completo del instructor" maxlength="100" />
+                            <p class="reg-error" data-error-for="reg-instructor"></p>
                         </div>
 
                         <div
@@ -682,7 +679,7 @@
                                 continuar.</p>
                             <button type="submit" id="reg-submit"
                                 class="go-btn px-6 py-2.5 rounded-lg font-semibold text-sm">
-                                Continuar a LucIA
+                                Ir a LucIA
                             </button>
                         </div>
                     </form>
@@ -1857,7 +1854,7 @@
                     <!-- MÉTRICAS -->
                     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-5">
                         <div class="hz-stat"><span><i class="fas fa-calendar-week text-teal-600"></i> Duraci&oacute;n</span><div><b>11</b><small>Semanas</small></div><em>Semanas 1 a 11</em></div>
-                        <div class="hz-stat"><span><i class="fas fa-certificate text-emerald-600"></i> Competencia</span><div><b>1</b><small>Clave</small></div><em>Herramientas inform&aacute;ticas</em></div>
+                        <div class="hz-stat"><span><i class="fas fa-certificate text-emerald-600"></i> Competencia</span><div><b>1</b><small>Operar</small></div><em>Herramientas inform&aacute;ticas</em></div>
                         <div class="hz-stat"><span><i class="fas fa-graduation-cap text-blue-600"></i> Resultados</span><div><b>2</b><small>RAPs</small></div><em>Sistemas de informaci&oacute;n y ofim&aacute;tica</em></div>
                         <div class="hz-stat"><span><i class="fas fa-medal text-amber-500"></i> Insignias</span><div><b>15</b><small>Gal&aacute;cticas</small></div><em>Detective &amp; Investigador</em></div>
                         <div class="hz-stat hz-stat-gold col-span-2 sm:col-span-1"><span><i class="fas fa-coins text-amber-600"></i> Total NEXs</span><div><b>1.640.000</b></div><em>Recompensas totales</em></div>
@@ -1871,8 +1868,8 @@
                         </div>
                         <div class="hz-bar"><div class="hz-bar1" style="width:36.59%">RAP 1 &bull; 600.000</div><div class="hz-bar2" style="width:63.41%">RAP 2 &bull; 1.040.000</div></div>
                         <div class="flex flex-wrap gap-x-5 gap-y-1 mt-2 text-[11px] text-slate-500 font-medium">
-                            <span><i class="fas fa-square" style="color:#6F9FE0"></i> RAP 1 &middot; Semanas 1 a 4</span>
-                            <span><i class="fas fa-square" style="color:#4FB083"></i> RAP 2 &middot; Semanas 5 a 11</span>
+                            <span><i class="fas fa-square" style="color:#6F9FE0"></i> RAP 1 &middot; Semanas 1 a 3</span>
+                            <span><i class="fas fa-square" style="color:#4FB083"></i> RAP 2 &middot; Semanas 3 a 11</span>
                         </div>
                     </div>
 
@@ -1912,25 +1909,21 @@
                                         <img src="sena.png" alt="SENA" class="max-h-full max-w-full object-contain" onerror="this.style.display='none'" />
                                     </div>
                                     <div>
-                                        <span class="text-[11px] font-black uppercase text-emerald-800 tracking-wider block">Servicio Nacional de Aprendizaje SENA &bull; Regional Distrito Capital</span>
+                                        <span class="text-[11px] font-black uppercase text-emerald-800 tracking-wider block">Servicio Nacional de Aprendizaje SENA &bull; <span id="hz-regional-titulo">Regional</span></span>
                                         <h4 class="text-base sm:text-lg font-black text-slate-800 leading-tight uppercase">Gestión del Talento Humano</h4>
                                         <p class="text-xs text-slate-600 font-semibold mt-0.5">Cronograma de formaci&oacute;n y distribuci&oacute;n de retos</p>
                                     </div>
                                 </div>
                                 <div class="text-right sm:border-l sm:border-slate-200 sm:pl-4">
                                     <span class="inline-block px-2.5 py-1 rounded-md bg-teal-50 text-teal-900 text-xs font-bold border border-teal-200">Fase: Análisis y planeación</span>
-                                    <p class="text-[11px] text-slate-500 font-medium mt-1">Jornada diurna</p>
                                 </div>
                             </div>
 
                             <!-- Datos generales (hoja) -->
                             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
-                                <div class="hz-info"><span><i class="fas fa-location-dot"></i> Regional</span><b>Distrito Capital</b></div>
+                                <div class="hz-info"><span><i class="fas fa-location-dot"></i> Regional</span><b id="hz-regional">—</b></div>
                                 <div class="hz-info"><span><i class="fas fa-sitemap"></i> Coordinación académica</span><b>Gestión del Talento Humano</b></div>
-                                <div class="hz-info"><span><i class="fas fa-sun"></i> Jornada</span><b>Diurna</b></div>
-                                <div class="hz-info"><span><i class="fas fa-user-tie"></i> Responsable</span><b>—</b></div>
-                                <div class="hz-info"><span><i class="fas fa-calendar-plus"></i> Vigencia · Fecha inicio</span><b>—</b></div>
-                                <div class="hz-info"><span><i class="fas fa-calendar-check"></i> Vigencia · Fecha fin</span><b>—</b></div>
+                                <div class="hz-info"><span><i class="fas fa-user-tie"></i> Responsable</span><b id="hz-responsable">—</b></div>
                                 <div class="hz-info"><span><i class="fas fa-layer-group"></i> Fase</span><b>Análisis y planeación</b></div>
                                 <div class="hz-info sm:col-span-2 lg:col-span-4"><span><i class="fas fa-diagram-project"></i> Nombre del proyecto</span><b>APOYO A LAS ACTIVIDADES DE TALENTO HUMANO, MEDIANTE EL USO DE HERRAMIENTAS TECNOLÓGICAS, PARA EL SECTOR PRODUCTIVO COLOMBIANO</b></div>
                             </div>
@@ -1959,19 +1952,19 @@
 </thead>
                                     <tbody>
 <tr class="hz-comp"><td colspan="14"><span class="hz-tag"><i class="fas fa-certificate"></i> Competencia</span> <strong>Operar herramientas informáticas y digitales de acuerdo con protocolos y manuales técnicos</strong></td></tr>
-<tr class="hz-r1 hz-row" data-rap="1"><td rowspan="8" class="hz-rap hz-rapc1"><div class="hz-sticky"><span class="hz-rapnum">RAP 1</span><p>Caracterizar sistemas de información de acuerdo a disponibilidad y necesidades de talento humano</p><span class="hz-sub"><i class="fas fa-coins"></i> 600.000 NEXs</span></div></td><td rowspan="2" class="hz-week hz-weekc1"><span>Semana</span><b>1</b></td><td class="hz-tema">Fuentes de información primarias, secundarias y terciarias: definición y características.</td><td class="hz-act">Realizar un recorrido por la aplicación: fuentes de información, Responde las dos evaluaciones del Evaluador de fuentes y el juego Clasifica la fuente, así mismo imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 1</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r1 hz-row" data-rap="1"><td rowspan="8" class="hz-rap hz-rapc1"><div class="hz-sticky"><span class="hz-rapnum">RAP 1</span><p>Caracterizar sistemas de información de acuerdo a disponibilidad y necesidades de talento humano</p><span class="hz-sub"><i class="fas fa-coins"></i> 600.000 NEXs</span></div></td><td rowspan="3" class="hz-week hz-weekc1"><span>Semana</span><b>1</b></td><td class="hz-tema">Fuentes de información primarias, secundarias y terciarias: definición y características.</td><td class="hz-act">Realizar un recorrido por la aplicación: fuentes de información, Responde las dos evaluaciones del Evaluador de fuentes y el juego Clasifica la fuente, así mismo imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 1</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
 <tr class="hz-r1 hz-row" data-rap="1"><td class="hz-tema">Datos, información y sistema de información: definición, características, ejemplos, sistema binario y ciclo de vida.</td><td class="hz-act">Realizar recorrido por la aplicación: Datos, información y sistemas de información, Responde las dos evaluaciones del Evaluador de calidad y el juego dato, información o conocimiento, además imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 2</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r1 hz-row" data-rap="1"><td rowspan="2" class="hz-week hz-weekc1"><span>Semana</span><b>2</b></td><td class="hz-tema">Sistemas de almacenamiento: definición, unidades y ejemplos.</td><td class="hz-act">Realizar un recorrido por la aplicación: Sistemas de almacenamiento, Responde las dos evaluaciones del Evaluador de almacenamiento y el juego clasifica el almacenamiento, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 3</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r1 hz-row" data-rap="1"><td class="hz-tema">Manual técnico: características, licenciamiento (concepto y normativa), modelos de interacción con plataformas, configuración de variables, almacenamiento y compatibilidad de las herramientas</td><td class="hz-act">Realizar un recorrido por la aplicación: Manuales técnicos, Responde las dos evaluaciones del Evaluador de almacenamiento y el juego clasifica la licencia, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 4</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r1 hz-row" data-rap="1"><td rowspan="2" class="hz-week hz-weekc1"><span>Semana</span><b>3</b></td><td class="hz-tema">Métodos para la recolección de información: primarios y secundarios.</td><td class="hz-act">Realizar un recorrido por la aplicación: Técnicas de recolección de información, Responde las dos evaluaciones del Evaluador de almacenamiento y el juego Clasifica la Técnica, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 5</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r1 hz-row" data-rap="1"><td class="hz-tema">Sistemas de almacenamiento: definición, unidades y ejemplos.</td><td class="hz-act">Realizar un recorrido por la aplicación: Sistemas de almacenamiento, Responde las dos evaluaciones del Evaluador de almacenamiento y el juego clasifica el almacenamiento, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 3</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r1 hz-row" data-rap="1"><td rowspan="3" class="hz-week hz-weekc2"><span>Semana</span><b>2</b></td><td class="hz-tema">Manual técnico: características, licenciamiento (concepto y normativa), modelos de interacción con plataformas, configuración de variables, almacenamiento y compatibilidad de las herramientas</td><td class="hz-act">Realizar un recorrido por la aplicación: Manuales técnicos, Responde las dos evaluaciones del Evaluador de almacenamiento y el juego clasifica la licencia, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 4</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r1 hz-row" data-rap="1"><td class="hz-tema">Métodos para la recolección de información: primarios y secundarios.</td><td class="hz-act">Realizar un recorrido por la aplicación: Técnicas de recolección de información, Responde las dos evaluaciones del Evaluador de almacenamiento y el juego Clasifica la Técnica, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 5</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
 <tr class="hz-r1 hz-row" data-rap="1"><td class="hz-tema">Instrumentos de recolección de información: Características, tipos, formatos</td><td class="hz-act">Realizar un recorrido por la aplicación: Técnicas de recolección de información, Responde las dos evaluaciones del Evaluador de instrumentos y el juego Clasifica el instrumento, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 6</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 50.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r1 hz-row" data-rap="1"><td rowspan="2" class="hz-week hz-weekc1"><span>Semana</span><b>4</b></td><td class="hz-tema">Seguridad de la información: normativa, criterios de manejo y confidencialidad de los datos.</td><td class="hz-act">Realizar un recorrido por la aplicación: Seguridad de la información, Responde las dos evaluaciones del Evaluador de conocimientos y el juego Clasifica la situación, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 7</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 100.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r1 hz-row" data-rap="1"><td rowspan="2" class="hz-week hz-weekc3"><span>Semana</span><b>3</b></td><td class="hz-tema">Seguridad de la información: normativa, criterios de manejo y confidencialidad de los datos.</td><td class="hz-act">Realizar un recorrido por la aplicación: Seguridad de la información, Responde las dos evaluaciones del Evaluador de conocimientos y el juego Clasifica la situación, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-sky-100 text-sky-900 border-sky-300"><i class="fas fa-user-secret"></i><span>Detective espacial · Grado 7</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 100.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
 <tr class="hz-r1 hz-row" data-rap="1"><td class="hz-tema">Hardware, Software, redes y configuraciones: conceptos y funcionalidad.</td><td class="hz-act">Realizar un recorrido por la aplicación: Infraestructura de Byteon, Responde las dos evaluaciones del Evaluador de conocimientos y el juego Clasifica el periférico, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-amber-100 text-amber-900 border-amber-300"><i class="fas fa-crown"></i><span>Detective supremo</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 200.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r2 hz-row" data-rap="2"><td rowspan="7" class="hz-rap hz-rapc2"><div class="hz-sticky"><span class="hz-rapnum">RAP 2</span><p>Tratar información de talento humano utilizando paquete básico de ofimática de acuerdo con recursos y requerimientos de la organización.</p><span class="hz-sub"><i class="fas fa-coins"></i> 1.040.000 NEXs</span></div></td><td rowspan="2" class="hz-week hz-weekc2"><span>Semana</span><b>5</b></td><td class="hz-tema">Clasificación de la información: (digital, física, pública, privada, confidencial, interna, externa, personal ejemplos)</td><td class="hz-act">Realizar un recorrido por la aplicación: Tratamiento y clasificación de la información, Responde las dos evaluaciones del Evaluador de conocimientos y el juego Clasifica la información, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 1</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 80.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r2 hz-row" data-rap="2"><td class="hz-tema">Tipos de procesamiento de datos: de clasificación, de ordenación, de operación.</td><td class="hz-act">Realizar un recorrido por la aplicación: Tipos de procesamiento de datos, Responde las dos evaluaciones del Evaluador de procesos y datos y el juego Practica con 12 retos, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 2</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 80.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r2 hz-row" data-rap="2"><td rowspan="1" class="hz-week hz-weekc2"><span>Semana</span><b>6</b></td><td class="hz-tema">Software de gestión, de programación, de sistemas: conceptos básicos.</td><td class="hz-act">Realizar un recorrido por la aplicación: Software de Gestión, de Programación y de Sistema, Responde las dos evaluaciones del Evaluador de software y el juego Resuelve los 12 retos de software, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 3</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 80.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r2 hz-row" data-rap="2"><td rowspan="4" class="hz-week hz-weekc2"><span>Semanas</span><b>7 - 11</b></td><td rowspan="4" class="hz-tema">Software de aplicación: conceptos, tipos, versiones y uso.</td><td class="hz-act">Realizar un recorrido por la aplicación: Software de aplicación, Responde las dos evaluaciones del Evaluador de conocimiento y el juego clasifica el componente, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 4</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 80.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
-<tr class="hz-r2 hz-row" data-rap="2"><td class="hz-act">Realizar un recorrido por la aplicación: Procesadores de texto, Responde las dos evaluaciones del Evaluador de procesadores de texto, Resuelve los dos talleres de Word en la pestaña talleres y el juego clasifica el procesador, entrega tus talleres al instructor así como la impresión de los RESULTADOS CONSOLIDADOS</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 5</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 240.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r2 hz-row" data-rap="2"><td rowspan="7" class="hz-rap hz-rapc2"><div class="hz-sticky"><span class="hz-rapnum">RAP 2</span><p>Tratar información de talento humano utilizando paquete básico de ofimática de acuerdo con recursos y requerimientos de la organización.</p><span class="hz-sub"><i class="fas fa-coins"></i> 1.040.000 NEXs</span></div></td><td rowspan="1" class="hz-week hz-weekc3"><span>Semana</span><b>3</b></td><td class="hz-tema">Clasificación de la información: (digital, física, pública, privada, confidencial, interna, externa, personal ejemplos)</td><td class="hz-act">Realizar un recorrido por la aplicación: Tratamiento y clasificación de la información, Responde las dos evaluaciones del Evaluador de conocimientos y el juego Clasifica la información, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 1</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 80.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r2 hz-row" data-rap="2"><td rowspan="3" class="hz-week hz-weekc4"><span>Semana</span><b>4</b></td><td class="hz-tema">Tipos de procesamiento de datos: de clasificación, de ordenación, de operación.</td><td class="hz-act">Realizar un recorrido por la aplicación: Tipos de procesamiento de datos, Responde las dos evaluaciones del Evaluador de procesos y datos y el juego Practica con 12 retos, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 2</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 80.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r2 hz-row" data-rap="2"><td class="hz-tema">Software de gestión, de programación, de sistemas: conceptos básicos.</td><td class="hz-act">Realizar un recorrido por la aplicación: Software de Gestión, de Programación y de Sistema, Responde las dos evaluaciones del Evaluador de software y el juego Resuelve los 12 retos de software, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 3</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 80.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r2 hz-row" data-rap="2"><td class="hz-tema">Software de aplicación: conceptos, tipos, versiones y uso.</td><td class="hz-act">Realizar un recorrido por la aplicación: Software de aplicación, Responde las dos evaluaciones del Evaluador de conocimiento y el juego clasifica el componente, imprime los RESULTADOS CONSOLIDADOS para tu instructor.</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 4</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 80.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
+<tr class="hz-r2 hz-row" data-rap="2"><td rowspan="3" class="hz-week hz-weekc5"><span>Semanas</span><b>5 - 11</b></td><td rowspan="3" class="hz-tema">Solución de talleres de ofimática.</td><td class="hz-act">Realizar un recorrido por la aplicación: Procesadores de texto, Responde las dos evaluaciones del Evaluador de procesadores de texto, Resuelve los dos talleres de Word en la pestaña talleres y el juego clasifica el procesador, entrega tus talleres al instructor así como la impresión de los RESULTADOS CONSOLIDADOS</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 5</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 240.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
 <tr class="hz-r2 hz-row" data-rap="2"><td class="hz-act">Realizar un recorrido por la aplicación: Hojas de cálculo, Responde las dos evaluaciones del Evaluador de hojas de cálculo, Resuelve los dos talleres de Excel en la pestaña talleres y el juego Pon a prueba lo aprendido, entrega tus talleres al instructor así como la impresión de los RESULTADOS CONSOLIDADOS</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 6</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 240.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
 <tr class="hz-r2 hz-row" data-rap="2"><td class="hz-act">Realizar un recorrido por la aplicación: gestores de presentación, Responde las dos evaluaciones del Evaluador de gestores y presentaciones, Resuelve los dos talleres de PowerPoint y dos de Power BI en la pestaña talleres y el juego clasifica el Gestor, entrega tus talleres al instructor así como la impresión de los RESULTADOS CONSOLIDADOS</td><td class="text-center"><span class="hz-badge inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold text-xs bg-emerald-100 text-emerald-900 border-emerald-300"><i class="fas fa-microscope"></i><span>Investigador galáctico · Grado 7</span></span></td><td class="text-center"><span class="hz-nex"><i class="fas fa-coins"></i> 240.000</span></td><td class="hz-chk text-center"><i class="fas fa-check-circle"></i></td><td class="hz-chk text-center"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td><td class="hz-blank"></td></tr>
                                     </tbody>
@@ -2017,7 +2010,7 @@
 
     <script>
         // Datos del aprendiz: el registro se pide cada vez que se abre la app.
-        // Al completarlo se comparte con datos-informacion-sistemas.html para incluirlo en el reporte impreso.
+        // Al completarlo se comparte con los módulos para incluirlo en sus reportes impresos.
         let aprendiz = null;
         const REG_KEY = 'sena_registro_aprendiz';
 
@@ -2104,11 +2097,24 @@
                 el: document.getElementById('reg-ficha'),
                 check: v => /^\d{5,10}$/.test(v),
                 msg: 'Solo números, entre 5 y 10 dígitos.'
+            },
+            centro: {
+                el: document.getElementById('reg-centro'),
+                check: v => v.length >= 3,
+                msg: 'Escribe el centro de formación.'
+            },
+            regional: {
+                el: document.getElementById('reg-regional'),
+                check: v => v.length >= 3,
+                msg: 'Escribe la regional.'
+            },
+            instructor: {
+                el: document.getElementById('reg-instructor'),
+                check: v => /^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ'.-]{2,}(\s+[A-Za-zÁÉÍÓÚÜÑáéíóúüñ'.-]{2,})+$/.test(v),
+                msg: 'Escribe el nombre completo del instructor.'
             }
         };
         const lockedTabs = () => document.querySelectorAll('.tab-btn[data-tab]:not([data-tab="registro"])');
-        let advanceTimer = null;
-
         // Las demás pestañas quedan bloqueadas (con candado) hasta completar el registro
         lockedTabs().forEach(b => {
             b.classList.add('locked');
@@ -2139,12 +2145,13 @@
                 documento: regFields.documento.el.value.trim(),
                 ficha: regFields.ficha.el.value.trim(),
                 programa: document.getElementById('reg-programa').value,
-                centro: document.getElementById('reg-centro').value,
-                regional: document.getElementById('reg-regional').value
+                centro: document.getElementById('reg-centro').value.trim(),
+                regional: document.getElementById('reg-regional').value.trim(),
+                instructor: regFields.instructor.el.value.trim().replace(/\s+/g, ' ')
             };
             // Compartir el registro con el dashboard (almacenamiento local + enlace)
             try { localStorage.setItem(REG_KEY, JSON.stringify(aprendiz)); } catch (e) { /* ignore */ }
-            document.querySelectorAll('a[href^="datos-informacion-sistemas.html"], a[href^="fuentes-de-informacion.html"], a[href^="sistemas-de-almacenamiento.html"], a[href^="manuales-tecnicos.html"], a[href^="tecnicas-recoleccion-informacion.html"], a[href^="instrumentos-recoleccion-informacion.html"], a[href^="seguridad-informacion.html"], a[href^="infraestructura-byteon.html"], a[href^="clasificacion-informacion.html"]').forEach(a => {
+            document.querySelectorAll('a[href^="datos-informacion-sistemas.html"], a[href^="fuentes-de-informacion.html"], a[href^="sistemas-de-almacenamiento.html"], a[href^="manuales-tecnicos.html"], a[href^="tecnicas-recoleccion-informacion.html"], a[href^="instrumentos-recoleccion-informacion.html"], a[href^="seguridad-informacion.html"], a[href^="infraestructura-byteon.html"], a[href^="clasificacion-informacion.html"], a[href^="gestores-de-presentaciones.html"]').forEach(a => {
                 const base = a.getAttribute('href').split('#')[0];
                 a.href = base + '#registro=' + encodeURIComponent(JSON.stringify(aprendiz));
             });
@@ -2154,12 +2161,20 @@
                 const lock = b.querySelector('.lock-icon');
                 if (lock) lock.remove();
             });
+            fillHorario(aprendiz);
             setRegStatus('Registro completo. Entrando a LucIA…', false);
             activateTab('lucia');
         }
 
+        // Regional e instructor del registro en la pestaña Horario
+        function fillHorario(datos) {
+            const regional = datos.regional.replace(/^regional\s+/i, '');
+            document.getElementById('hz-regional-titulo').textContent = 'Regional ' + regional;
+            document.getElementById('hz-regional').textContent = regional;
+            document.getElementById('hz-responsable').textContent = datos.instructor;
+        }
+
         function checkRegistration(showErrors) {
-            clearTimeout(advanceTimer);
             const results = Object.keys(regFields).map(k => validateField(k, showErrors));
             const allOk = results.every(Boolean);
             if (allOk) {
@@ -2171,25 +2186,17 @@
         Object.keys(regFields).forEach(key => {
             const el = regFields[key].el;
             el.addEventListener('input', () => {
-                if (key !== 'nombre') {
+                if (key === 'documento' || key === 'ficha') {
                     el.value = el.value.replace(/\D/g, '');
                 }
                 validateField(key, false);
-                clearTimeout(advanceTimer);
-                const allOk = Object.keys(regFields).every(k => regFields[k].check(regFields[k].el.value.trim()));
-                if (allOk && !aprendiz) {
-                    // Pequeña pausa para no saltar mientras aún se escribe el último dato
-                    setRegStatus('Registro completo. Entrando a LucIA…', false);
-                    advanceTimer = setTimeout(() => checkRegistration(true), 900);
-                } else if (!aprendiz) {
+                if (!aprendiz) {
                     setRegStatus('Completa los campos para continuar.', false);
                 }
             });
             el.addEventListener('blur', () => {
                 if (aprendiz) return;
                 validateField(key, true);
-                const allOk = Object.keys(regFields).every(k => regFields[k].check(regFields[k].el.value.trim()));
-                if (allOk) checkRegistration(true);
             });
         });
 
