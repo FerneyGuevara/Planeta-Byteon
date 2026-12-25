@@ -102,7 +102,7 @@
           TALLERES · BYTEON</span>
         <h3 style="color:#FFFFFF; margin:6px 0 8px 0; font-size:1.2rem;">📝 Entrega de Talleres</h3>
         <p style="font-size:0.9rem; color:#C9D3E6; margin-bottom:1.4rem;">
-          Algunos retos tienen 3 talleres (Básico, Intermedio y Avanzado). Cada taller que tu instructor apruebe suma
+          Algunos retos tienen 3 talleres (Básico, Medio y Avanzado). Cada taller que tu instructor apruebe suma
           <strong><span id="txtBonoTaller">5.000</span> NEXs</strong> a tu acumulado.
         </p>
 
@@ -165,7 +165,7 @@
 
     <script>
       const TOTAL_RETOS_MISION = 15;
-      const URL_APLICACION_WEB = "https://script.google.com/macros/s/AKfycbwnQK8JuhYINRQsTyY_Y5o7FngG-h5l_YGHGLH6jw3lmnvt8LQdf0B371EKuXNLrmfk/exec";
+      const URL_APLICACION_WEB = "https://script.google.com/macros/s/AKfycbyQhuqR88MxaSYrRYPThFZh0uFjH77RtNXCO9QsADyo_QvOTRFE1-NfWohvdEO0XpG-/exec";
 
       pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 
@@ -203,8 +203,6 @@
           const matchRetos = aprendiz.gradoActual.match(/\((\d+)\/(\d+)/);
           if (matchRetos) {
             retosCount = parseInt(matchRetos[1], 10);
-          } else if (aprendiz.puntosAcumulados > 0) {
-            retosCount = 1;
           }
 
           const porcentaje = Math.min(100, Math.round((retosCount / TOTAL_RETOS_MISION) * 100));
@@ -409,8 +407,8 @@
     <script>
       // Este bloque es independiente del flujo de reportes. Reutiliza URL_APLICACION_WEB del script de arriba.
       // Retos que tienen talleres. El texto es opcional: el tema del reto (ej: "Procesador de texto").
-      const RETOS_CON_TALLER = { 13: "", 14: "", 15: "" };
-      const NIVELES_TALLER = ["Básico", "Intermedio", "Avanzado"];
+      const RETOS_CON_TALLER = { 13: "Procesadores de Texto", 14: "Hojas de Cálculo", 15: "Gestores de Presentaciones" };
+      const NIVELES_TALLER = ["Básico", "Medio", "Avanzado"];
       const NEX_POR_TALLER = 5000;
       const MAX_MB_TALLER = 10;
 
@@ -425,7 +423,7 @@
 
       function etiquetaRetoTaller(n) {
         const tema = RETOS_CON_TALLER[n];
-        return "Reto " + n + (tema ? " — " + tema : "");
+        return n + ". " + tema;
       }
 
       function iniciarModuloTaller() {
@@ -519,6 +517,10 @@
 
         if (!numReto || !nivel) {
           msg.textContent = "❌ Selecciona el reto y el nivel del taller.";
+          return;
+        }
+        if (archivo && enlace) {
+          msg.textContent = "❌ Envía el archivo o el enlace, no los dos.";
           return;
         }
         if (!archivo && !enlace) {
